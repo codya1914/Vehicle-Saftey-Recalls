@@ -1,0 +1,6 @@
+# .gitignore
+# Ignore Python's cache files
+__pycache__/
+
+# Ignore my secrets file
+config.py
