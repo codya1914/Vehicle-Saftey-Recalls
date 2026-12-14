@@ -1,0 +1,7622 @@
+[
+    {
+        "make": "4 STAR",
+        "model": "HORSE TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "ABS REMORQUES",
+        "model": "LRC",
+        "year": 2020
+    },
+    {
+        "make": "ABS REMORQUES",
+        "model": "LWC",
+        "year": 2020
+    },
+    {
+        "make": "ABS REMORQUES",
+        "model": "RC",
+        "year": 2020
+    },
+    {
+        "make": "ABS REMORQUES",
+        "model": "WC",
+        "year": 2020
+    },
+    {
+        "make": "ACURA",
+        "model": "MDX HYBRID",
+        "year": 2020
+    },
+    {
+        "make": "ACURA",
+        "model": "NSX",
+        "year": 2020
+    },
+    {
+        "make": "AEV",
+        "model": "TRAUMAHAWK",
+        "year": 2020
+    },
+    {
+        "make": "AEV",
+        "model": "TYPE 1 F-SERIES AMBULANCE",
+        "year": 2020
+    },
+    {
+        "make": "AIRSTREAM",
+        "model": "CARAVEL",
+        "year": 2020
+    },
+    {
+        "make": "AIRSTREAM",
+        "model": "CLASSIC",
+        "year": 2020
+    },
+    {
+        "make": "AIRSTREAM",
+        "model": "GLOBETROTTER",
+        "year": 2020
+    },
+    {
+        "make": "AIRSTREAM",
+        "model": "NEST",
+        "year": 2020
+    },
+    {
+        "make": "AIRSTREAM",
+        "model": "RANGELINE",
+        "year": 2020
+    },
+    {
+        "make": "AIRSTREAM",
+        "model": "SPORT",
+        "year": 2020
+    },
+    {
+        "make": "AIRSTREAM",
+        "model": "TOMMY BAHAMA",
+        "year": 2020
+    },
+    {
+        "make": "ALAMO GROUP",
+        "model": "ALLJETVAC",
+        "year": 2020
+    },
+    {
+        "make": "ALEXANDER DENNIS",
+        "model": "ENVIRO 500",
+        "year": 2020
+    },
+    {
+        "make": "ALEXIS FIRE EQUIPMENT",
+        "model": "FIRE APPARATUS",
+        "year": 2020
+    },
+    {
+        "make": "ALFA ROMEO",
+        "model": "GIULIA",
+        "year": 2020
+    },
+    {
+        "make": "ALLVAC",
+        "model": "AVRB-18",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "AA SERIES AERIAL DEVICE",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "AA-CLASS",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "AERIAL DEVICE",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "AH125",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "AH150",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "AN-CLASS",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "AP SERIES",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "AT SERIES",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "AT200A",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "AT30-G",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "D2000",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "D3000",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "D4000",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "DIGGER DERRICK",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "DT65-E",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "DT65-H",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "EC505",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "EC655",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "L SERIES AERIAL DEVICE",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "LR SERIES AERIAL DEVICE",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "LS SERIES",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "SERVICE BODY",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "ST SPRAY TRUCK",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "TA CLASS",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "TA SERIES AERIAL DEVICE",
+        "year": 2020
+    },
+    {
+        "make": "ALTEC",
+        "model": "TDA58",
+        "year": 2020
+    },
+    {
+        "make": "APRILIA",
+        "model": "RSV4 RR",
+        "year": 2020
+    },
+    {
+        "make": "APRILIA",
+        "model": "TUONO RF",
+        "year": 2020
+    },
+    {
+        "make": "APRILIA",
+        "model": "TUONO RR",
+        "year": 2020
+    },
+    {
+        "make": "ARBOC",
+        "model": "SPIRIT OF AMERICA",
+        "year": 2020
+    },
+    {
+        "make": "ARBOC",
+        "model": "SPIRIT OF EQUESS",
+        "year": 2020
+    },
+    {
+        "make": "ARBOC",
+        "model": "SPIRIT OF INDEPENDENCE",
+        "year": 2020
+    },
+    {
+        "make": "ARBOC SPECIALTY VEHICLES",
+        "model": "SPIRIT OF FREEDOM",
+        "year": 2020
+    },
+    {
+        "make": "ARBOC SPECIALTY VEHICLES",
+        "model": "SPIRIT OF MOBILITY",
+        "year": 2020
+    },
+    {
+        "make": "ARCIMOTO",
+        "model": "DELIVERATOR",
+        "year": 2020
+    },
+    {
+        "make": "ARCIMOTO",
+        "model": "ROADSTER",
+        "year": 2020
+    },
+    {
+        "make": "ARROW MANUFACTURING",
+        "model": "RAM 4500",
+        "year": 2020
+    },
+    {
+        "make": "ARROW MANUFACTURING",
+        "model": "RAM 5500",
+        "year": 2020
+    },
+    {
+        "make": "ASTON MARTIN",
+        "model": "DBS SUPERLEGGERA",
+        "year": 2020
+    },
+    {
+        "make": "ASTON MARTIN",
+        "model": "VANTAGE",
+        "year": 2020
+    },
+    {
+        "make": "ATC",
+        "model": "CAR HAULER",
+        "year": 2020
+    },
+    {
+        "make": "ATC",
+        "model": "STACKER",
+        "year": 2020
+    },
+    {
+        "make": "ATC ARV",
+        "model": "GAMECHANGER",
+        "year": 2020
+    },
+    {
+        "make": "ATC ARV",
+        "model": "PRO BUMPER PULL",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "A5 CABRIOLET",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "A8",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "ALLROAD",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "E-TRON",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "E-TRON SPORTBACK",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "Q3",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "Q5",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "Q7",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "Q8",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "RS 3",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "RS 5",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "RS Q8",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "S3",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "S4",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "S5",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "S5 CABRIOLET",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "S6",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "S7",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "S8",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "SQ5",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "SQ7",
+        "year": 2020
+    },
+    {
+        "make": "AUDI",
+        "model": "SQ8",
+        "year": 2020
+    },
+    {
+        "make": "AUTOCAR",
+        "model": "LEGEND",
+        "year": 2020
+    },
+    {
+        "make": "AUTOCAR",
+        "model": "XPEDITOR",
+        "year": 2020
+    },
+    {
+        "make": "AUTOCAR",
+        "model": "XSPOTTER",
+        "year": 2020
+    },
+    {
+        "make": "BENTLEY",
+        "model": "BENTAYGA",
+        "year": 2020
+    },
+    {
+        "make": "BENTLEY",
+        "model": "CONTINENTAL GT",
+        "year": 2020
+    },
+    {
+        "make": "BENTLEY",
+        "model": "CONTINENTAL GT CABRIO",
+        "year": 2020
+    },
+    {
+        "make": "BENTLEY",
+        "model": "FLYING SPUR",
+        "year": 2020
+    },
+    {
+        "make": "BIG TEX",
+        "model": "16GN",
+        "year": 2020
+    },
+    {
+        "make": "BIGFOOT",
+        "model": "2500 SERIES",
+        "year": 2020
+    },
+    {
+        "make": "BLACK SERIES CAMPERS",
+        "model": "C13",
+        "year": 2020
+    },
+    {
+        "make": "BLACK SERIES CAMPERS",
+        "model": "C15",
+        "year": 2020
+    },
+    {
+        "make": "BLACK SERIES CAMPERS",
+        "model": "HQ12",
+        "year": 2020
+    },
+    {
+        "make": "BLACK SERIES CAMPERS",
+        "model": "HQ15",
+        "year": 2020
+    },
+    {
+        "make": "BLACK SERIES CAMPERS",
+        "model": "HQ17",
+        "year": 2020
+    },
+    {
+        "make": "BLACK SERIES CAMPERS",
+        "model": "HQ19",
+        "year": 2020
+    },
+    {
+        "make": "BLACK SERIES CAMPERS",
+        "model": "HQ19T",
+        "year": 2020
+    },
+    {
+        "make": "BLACK SERIES CAMPERS",
+        "model": "HQ21",
+        "year": 2020
+    },
+    {
+        "make": "BLACK SERIES CAMPERS",
+        "model": "HQ22T",
+        "year": 2020
+    },
+    {
+        "make": "BLACK TIE",
+        "model": "OPTIMUM RESTROOM TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "BLUE BIRD",
+        "model": "ALL AMERICAN SCHOOL BUS",
+        "year": 2020
+    },
+    {
+        "make": "BLUE BIRD",
+        "model": "ALL AMERICAN SCHOOL BUS (ELECTRIC)",
+        "year": 2020
+    },
+    {
+        "make": "BLUE BIRD",
+        "model": "ALL AMERICAN TRANSIT BUS",
+        "year": 2020
+    },
+    {
+        "make": "BLUE BIRD",
+        "model": "VISION SCHOOL BUS",
+        "year": 2020
+    },
+    {
+        "make": "BLUE BIRD",
+        "model": "VISION SCHOOL BUS (ELECTRIC)",
+        "year": 2020
+    },
+    {
+        "make": "BLUE BIRD",
+        "model": "VISION TRANSIT BUS",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "228I",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "230I",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "330E",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "330I",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "340I",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "340XI",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "430I",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "440I",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "530E IPERFORMANCE",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "530E XDRIVE IPERFORMANCE",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "530I",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "540I",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "550E",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "740I",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "740LE",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "740LI",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "740XI",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "745E",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "745LE",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "750I",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "750LI",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "840I",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "840I XDRIVE",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "B7 ALPINA",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "F 750 GS",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "F 850 GS",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "F 850 GS ADVENTURE",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "F 900 R",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "F 900 XR",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "G310 GS",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "G310R",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "I8",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "K 1600 B",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "K 1600 GRAND AMERICA",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "K 1600 GT",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "K 1600 GTL",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "K1600B",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "M2",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "M235I",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "M240I",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "M340I",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "M340XI",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "M4",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "M5",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "M550I",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "M760I",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "M760LI",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "M8",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "M8 GRAN COUPE",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "M850I",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "R 1250 GS",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "R 1250 GS ADVENTURE",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "R 1250 R",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "R 1250 RS",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "R 1250 RT",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "R NINE T",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "R NINE T PURE",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "R NINE T SCRAMBLER",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "S 1000 RR",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "S 1000 XR",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "S1000 R",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "S1000 RR",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "X1",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "X2",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "X3",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "X4",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "X5",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "X6",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "X6 M",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "X7",
+        "year": 2020
+    },
+    {
+        "make": "BMW",
+        "model": "Z4",
+        "year": 2020
+    },
+    {
+        "make": "BOLT CUSTOM TRUCKS",
+        "model": "CUSTOM SLEEPER",
+        "year": 2020
+    },
+    {
+        "make": "BRAUN",
+        "model": "TLC",
+        "year": 2020
+    },
+    {
+        "make": "BRAUN AMBULANCES",
+        "model": "CHIEF XL",
+        "year": 2020
+    },
+    {
+        "make": "BRAUN AMBULANCES",
+        "model": "CHIEF XL TYPE I",
+        "year": 2020
+    },
+    {
+        "make": "BRAUN AMBULANCES",
+        "model": "CHIEF XL TYPE III",
+        "year": 2020
+    },
+    {
+        "make": "BRAUN AMBULANCES",
+        "model": "EXPRESS",
+        "year": 2020
+    },
+    {
+        "make": "BRAUN AMBULANCES",
+        "model": "EXPRESS PLUS",
+        "year": 2020
+    },
+    {
+        "make": "BRAUN AMBULANCES",
+        "model": "EXPRESS PLUS TYPE I",
+        "year": 2020
+    },
+    {
+        "make": "BRAUN AMBULANCES",
+        "model": "EXPRESS TYPE III",
+        "year": 2020
+    },
+    {
+        "make": "BRAUN AMBULANCES",
+        "model": "LIBERTY",
+        "year": 2020
+    },
+    {
+        "make": "BRAUN AMBULANCES",
+        "model": "LIBERTY TYPE I",
+        "year": 2020
+    },
+    {
+        "make": "BRAUN AMBULANCES",
+        "model": "PATRIOT",
+        "year": 2020
+    },
+    {
+        "make": "BRAUN AMBULANCES",
+        "model": "SIGNATURE SERIES",
+        "year": 2020
+    },
+    {
+        "make": "BRAUN AMBULANCES",
+        "model": "SIGNATURE SERIES TYPE I",
+        "year": 2020
+    },
+    {
+        "make": "BRAUN AMBULANCES",
+        "model": "SIGNATURE SERIES TYPE III",
+        "year": 2020
+    },
+    {
+        "make": "BRAUN AMBULANCES",
+        "model": "SUPER CHIEF",
+        "year": 2020
+    },
+    {
+        "make": "BRAUN AMBULANCES",
+        "model": "SUPER CHIEF TYPE I",
+        "year": 2020
+    },
+    {
+        "make": "BRAUN AMBULANCES",
+        "model": "TLC",
+        "year": 2020
+    },
+    {
+        "make": "BRAXTON CREEK",
+        "model": "BUSHWACKER PLUS",
+        "year": 2020
+    },
+    {
+        "make": "BRAXTON CREEK",
+        "model": "BX",
+        "year": 2020
+    },
+    {
+        "make": "BRAXTON CREEK",
+        "model": "LX",
+        "year": 2020
+    },
+    {
+        "make": "BRENNER",
+        "model": "TKLQXDC",
+        "year": 2020
+    },
+    {
+        "make": "BUCHER",
+        "model": "V65T",
+        "year": 2020
+    },
+    {
+        "make": "BUGATTI",
+        "model": "CHIRON",
+        "year": 2020
+    },
+    {
+        "make": "BUGATTI",
+        "model": "CHIRON SPORT",
+        "year": 2020
+    },
+    {
+        "make": "BUGATTI",
+        "model": "DIVO",
+        "year": 2020
+    },
+    {
+        "make": "BULK TANK INTERNATIONAL",
+        "model": "TKLQXSR",
+        "year": 2020
+    },
+    {
+        "make": "BYD",
+        "model": "C10M",
+        "year": 2020
+    },
+    {
+        "make": "BYD",
+        "model": "K11M",
+        "year": 2020
+    },
+    {
+        "make": "BYD",
+        "model": "K7M",
+        "year": 2020
+    },
+    {
+        "make": "BYD",
+        "model": "K8M",
+        "year": 2020
+    },
+    {
+        "make": "BYD",
+        "model": "K9M",
+        "year": 2020
+    },
+    {
+        "make": "BYD",
+        "model": "K9MD",
+        "year": 2020
+    },
+    {
+        "make": "BYD",
+        "model": "K9S",
+        "year": 2020
+    },
+    {
+        "make": "CAKE",
+        "model": "KALK",
+        "year": 2020
+    },
+    {
+        "make": "CAKE",
+        "model": "OSA FLEX ELECTRIC MOPED",
+        "year": 2020
+    },
+    {
+        "make": "CAPACITY",
+        "model": "TJ 5000",
+        "year": 2020
+    },
+    {
+        "make": "CARGO EXPRESS",
+        "model": "CARGO TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "CARSON",
+        "model": "FUN RUNNER",
+        "year": 2020
+    },
+    {
+        "make": "CEMEN TECH",
+        "model": "C60 VOLUMETRIC MIXER",
+        "year": 2020
+    },
+    {
+        "make": "CEMEN TECH",
+        "model": "C60E VOLUMETRIC MIXER",
+        "year": 2020
+    },
+    {
+        "make": "CEMEN TECH",
+        "model": "M60 VOLUMETRIC MIXER",
+        "year": 2020
+    },
+    {
+        "make": "CHEVROLET",
+        "model": "4500HD",
+        "year": 2020
+    },
+    {
+        "make": "CHEVROLET",
+        "model": "4500XD",
+        "year": 2020
+    },
+    {
+        "make": "CHEVROLET",
+        "model": "5500HD",
+        "year": 2020
+    },
+    {
+        "make": "CHEVROLET",
+        "model": "5500XD",
+        "year": 2020
+    },
+    {
+        "make": "CHEVROLET",
+        "model": "6500HD",
+        "year": 2020
+    },
+    {
+        "make": "CHEVROLET",
+        "model": "6500XD",
+        "year": 2020
+    },
+    {
+        "make": "CHEVROLET",
+        "model": "CORVETTE",
+        "year": 2020
+    },
+    {
+        "make": "CHEVROLET",
+        "model": "EQUINOX",
+        "year": 2020
+    },
+    {
+        "make": "CHEVROLET",
+        "model": "EXPRESS",
+        "year": 2020
+    },
+    {
+        "make": "CHEVROLET",
+        "model": "EXPRESS CUTAWAY VAN",
+        "year": 2020
+    },
+    {
+        "make": "CHEVROLET",
+        "model": "LOW CAB FORWARD 4500",
+        "year": 2020
+    },
+    {
+        "make": "CHEVROLET",
+        "model": "MALIBU",
+        "year": 2020
+    },
+    {
+        "make": "CHEVROLET",
+        "model": "SILVERADO 1500",
+        "year": 2020
+    },
+    {
+        "make": "CHEVROLET",
+        "model": "SILVERADO 2500",
+        "year": 2020
+    },
+    {
+        "make": "CHEVROLET",
+        "model": "SILVERADO 3500",
+        "year": 2020
+    },
+    {
+        "make": "CHEVROLET",
+        "model": "SILVERADO 4500",
+        "year": 2020
+    },
+    {
+        "make": "CHEVROLET",
+        "model": "SILVERADO 5500",
+        "year": 2020
+    },
+    {
+        "make": "CHEVROLET",
+        "model": "SILVERADO 6500",
+        "year": 2020
+    },
+    {
+        "make": "CHEVROLET",
+        "model": "SUBURBAN",
+        "year": 2020
+    },
+    {
+        "make": "CHEVROLET",
+        "model": "TAHOE",
+        "year": 2020
+    },
+    {
+        "make": "CHEVROLET",
+        "model": "TRAVERSE",
+        "year": 2020
+    },
+    {
+        "make": "CHINOOK",
+        "model": "BAYSIDE",
+        "year": 2020
+    },
+    {
+        "make": "CHRYSLER",
+        "model": "PACIFICA PLUG-IN HYBRID",
+        "year": 2020
+    },
+    {
+        "make": "CIMARRON",
+        "model": "HORSE TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "COACH AND EQUIPMENT",
+        "model": "PHOENIX",
+        "year": 2020
+    },
+    {
+        "make": "COACH HOUSE",
+        "model": "PLATINUM II",
+        "year": 2020
+    },
+    {
+        "make": "COACHMEN",
+        "model": "ADRENALINE",
+        "year": 2020
+    },
+    {
+        "make": "COACHMEN",
+        "model": "BROOKSTONE",
+        "year": 2020
+    },
+    {
+        "make": "COACHMEN",
+        "model": "CATALINA",
+        "year": 2020
+    },
+    {
+        "make": "COACHMEN",
+        "model": "CHAPARRAL",
+        "year": 2020
+    },
+    {
+        "make": "COACHMEN",
+        "model": "CHAPARRAL X-LITE",
+        "year": 2020
+    },
+    {
+        "make": "COACHMEN",
+        "model": "CONCORD",
+        "year": 2020
+    },
+    {
+        "make": "COACHMEN",
+        "model": "CROSS TREK",
+        "year": 2020
+    },
+    {
+        "make": "COACHMEN",
+        "model": "CROSSFIT",
+        "year": 2020
+    },
+    {
+        "make": "COACHMEN",
+        "model": "FREELANDER",
+        "year": 2020
+    },
+    {
+        "make": "COACHMEN",
+        "model": "GALLERIA",
+        "year": 2020
+    },
+    {
+        "make": "COACHMEN",
+        "model": "ORION",
+        "year": 2020
+    },
+    {
+        "make": "COACHMEN",
+        "model": "PURSUIT",
+        "year": 2020
+    },
+    {
+        "make": "COACHMEN",
+        "model": "SPORTSCOACH",
+        "year": 2020
+    },
+    {
+        "make": "COACHMEN",
+        "model": "VIKING",
+        "year": 2020
+    },
+    {
+        "make": "COLLINS",
+        "model": "DE",
+        "year": 2020
+    },
+    {
+        "make": "COLLINS",
+        "model": "DH",
+        "year": 2020
+    },
+    {
+        "make": "COLLINS",
+        "model": "SH",
+        "year": 2020
+    },
+    {
+        "make": "COLLINS",
+        "model": "SL",
+        "year": 2020
+    },
+    {
+        "make": "COLLINS",
+        "model": "TH",
+        "year": 2020
+    },
+    {
+        "make": "COLLINS",
+        "model": "TL",
+        "year": 2020
+    },
+    {
+        "make": "CONCESSION NATION",
+        "model": "QUAT",
+        "year": 2020
+    },
+    {
+        "make": "COTTRELL",
+        "model": "1-CAR",
+        "year": 2020
+    },
+    {
+        "make": "CRANE",
+        "model": "LET2",
+        "year": 2020
+    },
+    {
+        "make": "CREATIVE MOBILE INTERIORS",
+        "model": "FORD TRANSIT",
+        "year": 2020
+    },
+    {
+        "make": "CREATIVE MOBILE INTERIORS",
+        "model": "RAM",
+        "year": 2020
+    },
+    {
+        "make": "CREATIVE MOBILE INTERIORS",
+        "model": "SPRINTER",
+        "year": 2020
+    },
+    {
+        "make": "CRESTLINE COACH",
+        "model": "CCL150 TYPE I",
+        "year": 2020
+    },
+    {
+        "make": "CRESTLINE COACH",
+        "model": "CCL150 TYPE III",
+        "year": 2020
+    },
+    {
+        "make": "CROSSROADS",
+        "model": "CAMEO",
+        "year": 2020
+    },
+    {
+        "make": "CROSSROADS",
+        "model": "CRUISER",
+        "year": 2020
+    },
+    {
+        "make": "CROSSROADS",
+        "model": "HAMPTON",
+        "year": 2020
+    },
+    {
+        "make": "CROSSROADS",
+        "model": "REDWOOD",
+        "year": 2020
+    },
+    {
+        "make": "CROSSROADS",
+        "model": "SUNSET",
+        "year": 2020
+    },
+    {
+        "make": "CROSSROADS",
+        "model": "VOLANTE",
+        "year": 2020
+    },
+    {
+        "make": "CRUISE CAR",
+        "model": "MOKE",
+        "year": 2020
+    },
+    {
+        "make": "CRUISER",
+        "model": "REDUNDANT SHADOW CRUISER",
+        "year": 2020
+    },
+    {
+        "make": "CRUISER RV",
+        "model": "SHADOW CRUISER ULTRA LITE",
+        "year": 2020
+    },
+    {
+        "make": "CRUISER RV",
+        "model": "SOUTH FORK",
+        "year": 2020
+    },
+    {
+        "make": "CUMMINS POWER GENERATION",
+        "model": "GENERATOR SET",
+        "year": 2020
+    },
+    {
+        "make": "CUSTOM FIRE",
+        "model": "KENWORTH T370",
+        "year": 2020
+    },
+    {
+        "make": "CUSTOM FIRE",
+        "model": "KENWORTH T880",
+        "year": 2020
+    },
+    {
+        "make": "CUSTOM FIRE",
+        "model": "PETERBILT 348",
+        "year": 2020
+    },
+    {
+        "make": "CUSTOM FIRE",
+        "model": "SPARTAN GLADIATOR",
+        "year": 2020
+    },
+    {
+        "make": "CUSTOM FIRE",
+        "model": "SPARTAN METROSTAR",
+        "year": 2020
+    },
+    {
+        "make": "CUSTOM TRUCK & BODY WORKS",
+        "model": "FORD F-550",
+        "year": 2020
+    },
+    {
+        "make": "DELCO TRAILERS",
+        "model": "BUMPER HORSE",
+        "year": 2020
+    },
+    {
+        "make": "DEMERS",
+        "model": "MXP170E",
+        "year": 2020
+    },
+    {
+        "make": "DEMERS",
+        "model": "TSE",
+        "year": 2020
+    },
+    {
+        "make": "DEMERS AMBULANCES",
+        "model": "EXE",
+        "year": 2020
+    },
+    {
+        "make": "DEMERS AMBULANCES",
+        "model": "MXP153 DODGE RAM",
+        "year": 2020
+    },
+    {
+        "make": "DEMERS AMBULANCES",
+        "model": "MXP153 FORD F-SERIES",
+        "year": 2020
+    },
+    {
+        "make": "DEMERS AMBULANCES",
+        "model": "TYPE I (MXP150E)",
+        "year": 2020
+    },
+    {
+        "make": "DEMERS AMBULANCES",
+        "model": "TYPE I (MXP170E)",
+        "year": 2020
+    },
+    {
+        "make": "DENNIS EAGLE",
+        "model": "ELITE",
+        "year": 2020
+    },
+    {
+        "make": "DENNIS EAGLE",
+        "model": "PROVIEW",
+        "year": 2020
+    },
+    {
+        "make": "DITCH WITCH",
+        "model": "025-1020",
+        "year": 2020
+    },
+    {
+        "make": "DITCH WITCH",
+        "model": "S4S",
+        "year": 2020
+    },
+    {
+        "make": "DITCH WITCH",
+        "model": "VT12",
+        "year": 2020
+    },
+    {
+        "make": "DITCH WITCH",
+        "model": "VT14",
+        "year": 2020
+    },
+    {
+        "make": "DITCH WITCH",
+        "model": "VT24",
+        "year": 2020
+    },
+    {
+        "make": "DOOSAN PORTABLE POWER",
+        "model": "AIR COMPRESSOR",
+        "year": 2020
+    },
+    {
+        "make": "DOOSAN PORTABLE POWER",
+        "model": "MOBILE GENERATOR",
+        "year": 2020
+    },
+    {
+        "make": "DOUBLE D",
+        "model": "HORSE TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "DRIVERGE",
+        "model": "FORD TRANSIT",
+        "year": 2020
+    },
+    {
+        "make": "DRV",
+        "model": "ELITE SUITE",
+        "year": 2020
+    },
+    {
+        "make": "DUCATI",
+        "model": "MONSTER 797",
+        "year": 2020
+    },
+    {
+        "make": "DUCATI",
+        "model": "MONSTER 821",
+        "year": 2020
+    },
+    {
+        "make": "DUCATI",
+        "model": "PANIGALE V4",
+        "year": 2020
+    },
+    {
+        "make": "DUCATI",
+        "model": "PANIGALE V4 R",
+        "year": 2020
+    },
+    {
+        "make": "DUCATI",
+        "model": "PANIGALE V4 S",
+        "year": 2020
+    },
+    {
+        "make": "DUCATI",
+        "model": "PANIGALE V4 SL",
+        "year": 2020
+    },
+    {
+        "make": "DUCATI",
+        "model": "STREETFIGHTER V4",
+        "year": 2020
+    },
+    {
+        "make": "DUCATI",
+        "model": "XDIAVEL",
+        "year": 2020
+    },
+    {
+        "make": "DUCATI",
+        "model": "XDIAVEL S",
+        "year": 2020
+    },
+    {
+        "make": "DUCATI",
+        "model": "XDIAVEL STD",
+        "year": 2020
+    },
+    {
+        "make": "DUTCHMEN",
+        "model": "ASPEN TRAIL",
+        "year": 2020
+    },
+    {
+        "make": "DUTCHMEN",
+        "model": "ATLAS",
+        "year": 2020
+    },
+    {
+        "make": "DUTCHMEN",
+        "model": "COLEMAN",
+        "year": 2020
+    },
+    {
+        "make": "DUTCHMEN",
+        "model": "VOLTAGE",
+        "year": 2020
+    },
+    {
+        "make": "DUTCHMEN",
+        "model": "YUKON",
+        "year": 2020
+    },
+    {
+        "make": "DYNAMAX",
+        "model": "DX3",
+        "year": 2020
+    },
+    {
+        "make": "DYNAMAX",
+        "model": "DYNAQUEST XL",
+        "year": 2020
+    },
+    {
+        "make": "DYNAMAX",
+        "model": "FORCE",
+        "year": 2020
+    },
+    {
+        "make": "DYNAMAX",
+        "model": "ISATA",
+        "year": 2020
+    },
+    {
+        "make": "E-ONE",
+        "model": "COMMERCIAL",
+        "year": 2020
+    },
+    {
+        "make": "E-ONE",
+        "model": "CYCLONE II",
+        "year": 2020
+    },
+    {
+        "make": "E-ONE",
+        "model": "CYCLONE N",
+        "year": 2020
+    },
+    {
+        "make": "E-ONE",
+        "model": "QUEST II",
+        "year": 2020
+    },
+    {
+        "make": "E-ONE",
+        "model": "TYPHOON",
+        "year": 2020
+    },
+    {
+        "make": "E-ONE",
+        "model": "TYPHOON N",
+        "year": 2020
+    },
+    {
+        "make": "EAST MANUFACTURING",
+        "model": "FRAME DUMP TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "EAST MANUFACTURING",
+        "model": "MMX",
+        "year": 2020
+    },
+    {
+        "make": "EAST TO WEST",
+        "model": "DELLA TERRA",
+        "year": 2020
+    },
+    {
+        "make": "EAST TO WEST",
+        "model": "SILVER LAKE",
+        "year": 2020
+    },
+    {
+        "make": "EBY",
+        "model": "DUMP BODY",
+        "year": 2020
+    },
+    {
+        "make": "EBY",
+        "model": "GENERATION",
+        "year": 2020
+    },
+    {
+        "make": "EBY",
+        "model": "MAVERICK",
+        "year": 2020
+    },
+    {
+        "make": "EBY",
+        "model": "MAVERICK LS",
+        "year": 2020
+    },
+    {
+        "make": "EBY",
+        "model": "RUFF NECK",
+        "year": 2020
+    },
+    {
+        "make": "EBY",
+        "model": "WRANGLER",
+        "year": 2020
+    },
+    {
+        "make": "ECLIPSE",
+        "model": "ICONIC",
+        "year": 2020
+    },
+    {
+        "make": "ECLIPSE",
+        "model": "STELLAR",
+        "year": 2020
+    },
+    {
+        "make": "ELDORADO",
+        "model": "ARRIVO",
+        "year": 2020
+    },
+    {
+        "make": "ELDORADO",
+        "model": "AXESS",
+        "year": 2020
+    },
+    {
+        "make": "ELDORADO",
+        "model": "E-Z RIDER II",
+        "year": 2020
+    },
+    {
+        "make": "ELDORADO",
+        "model": "EZR",
+        "year": 2020
+    },
+    {
+        "make": "ELDORADO",
+        "model": "EZRM",
+        "year": 2020
+    },
+    {
+        "make": "ELDORADO",
+        "model": "XHF",
+        "year": 2020
+    },
+    {
+        "make": "ELGIN",
+        "model": "REGENX",
+        "year": 2020
+    },
+    {
+        "make": "ELGIN SWEEPER",
+        "model": "CROSSWIND 1 (PB 220)",
+        "year": 2020
+    },
+    {
+        "make": "ELITE",
+        "model": "HORSE TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "ENTEGRA",
+        "model": "ACCOLADE XL",
+        "year": 2020
+    },
+    {
+        "make": "ENTEGRA",
+        "model": "ESTEEM",
+        "year": 2020
+    },
+    {
+        "make": "ENTEGRA",
+        "model": "INSIGNIA",
+        "year": 2020
+    },
+    {
+        "make": "ENTEGRA",
+        "model": "LAUNCH",
+        "year": 2020
+    },
+    {
+        "make": "ENTEGRA",
+        "model": "LAUNCH LE",
+        "year": 2020
+    },
+    {
+        "make": "ENTEGRA",
+        "model": "REATTA",
+        "year": 2020
+    },
+    {
+        "make": "ENTEGRA",
+        "model": "REATTA XL",
+        "year": 2020
+    },
+    {
+        "make": "ENTEGRA",
+        "model": "REDUNDANT EMBARK",
+        "year": 2020
+    },
+    {
+        "make": "ENTEGRA",
+        "model": "REDUNDANT ODYSSEY",
+        "year": 2020
+    },
+    {
+        "make": "ENTEGRA",
+        "model": "VISION XL",
+        "year": 2020
+    },
+    {
+        "make": "ESCAPE",
+        "model": "ESCAPE",
+        "year": 2020
+    },
+    {
+        "make": "ESCAPE",
+        "model": "ESCAPE 17",
+        "year": 2020
+    },
+    {
+        "make": "ESCAPE",
+        "model": "ESCAPE 19",
+        "year": 2020
+    },
+    {
+        "make": "ESCAPE",
+        "model": "ESCAPE 21",
+        "year": 2020
+    },
+    {
+        "make": "ESCAPE",
+        "model": "ESCAPE 5.0",
+        "year": 2020
+    },
+    {
+        "make": "ETI",
+        "model": "ETC 37 IH",
+        "year": 2020
+    },
+    {
+        "make": "ETI",
+        "model": "ETC 40 IH",
+        "year": 2020
+    },
+    {
+        "make": "EXPLORER VAN COMPANY",
+        "model": "FORD TRANSIT",
+        "year": 2020
+    },
+    {
+        "make": "EXPLORER VAN COMPANY",
+        "model": "GMC SAVANNA",
+        "year": 2020
+    },
+    {
+        "make": "FABFORM",
+        "model": "DBX",
+        "year": 2020
+    },
+    {
+        "make": "FABFORM",
+        "model": "FLR-D",
+        "year": 2020
+    },
+    {
+        "make": "FABFORM",
+        "model": "FLRR-D",
+        "year": 2020
+    },
+    {
+        "make": "FCCC",
+        "model": "M2",
+        "year": 2020
+    },
+    {
+        "make": "FCCC",
+        "model": "MBC",
+        "year": 2020
+    },
+    {
+        "make": "FCCC",
+        "model": "MC",
+        "year": 2020
+    },
+    {
+        "make": "FCCC",
+        "model": "MT45G",
+        "year": 2020
+    },
+    {
+        "make": "FCCC",
+        "model": "MT55",
+        "year": 2020
+    },
+    {
+        "make": "FCCC",
+        "model": "S2",
+        "year": 2020
+    },
+    {
+        "make": "FCCC",
+        "model": "S2C",
+        "year": 2020
+    },
+    {
+        "make": "FCCC",
+        "model": "S2G",
+        "year": 2020
+    },
+    {
+        "make": "FCCC",
+        "model": "S2RV",
+        "year": 2020
+    },
+    {
+        "make": "FCCC",
+        "model": "XB CHASSIS",
+        "year": 2020
+    },
+    {
+        "make": "FCCC",
+        "model": "XBA",
+        "year": 2020
+    },
+    {
+        "make": "FCCC",
+        "model": "XBP",
+        "year": 2020
+    },
+    {
+        "make": "FCCC",
+        "model": "XBR",
+        "year": 2020
+    },
+    {
+        "make": "FCCC",
+        "model": "XBS",
+        "year": 2020
+    },
+    {
+        "make": "FCCC",
+        "model": "XCL",
+        "year": 2020
+    },
+    {
+        "make": "FCCC",
+        "model": "XCM",
+        "year": 2020
+    },
+    {
+        "make": "FCCC",
+        "model": "XCP",
+        "year": 2020
+    },
+    {
+        "make": "FCCC",
+        "model": "XCR",
+        "year": 2020
+    },
+    {
+        "make": "FCCC",
+        "model": "XCS",
+        "year": 2020
+    },
+    {
+        "make": "FELLING",
+        "model": "AVTRON D40548",
+        "year": 2020
+    },
+    {
+        "make": "FERRARA",
+        "model": "AERIAL",
+        "year": 2020
+    },
+    {
+        "make": "FERRARA",
+        "model": "CINDER",
+        "year": 2020
+    },
+    {
+        "make": "FERRARA",
+        "model": "IGNITER",
+        "year": 2020
+    },
+    {
+        "make": "FERRARA",
+        "model": "INFERNO",
+        "year": 2020
+    },
+    {
+        "make": "FERRARI",
+        "model": "488 PISTA",
+        "year": 2020
+    },
+    {
+        "make": "FERRARI",
+        "model": "812",
+        "year": 2020
+    },
+    {
+        "make": "FERRARI",
+        "model": "812 SUPERFAST",
+        "year": 2020
+    },
+    {
+        "make": "FERRARI",
+        "model": "F8 SPIDER",
+        "year": 2020
+    },
+    {
+        "make": "FERRARI",
+        "model": "F8 TRIBUTO",
+        "year": 2020
+    },
+    {
+        "make": "FERRARI",
+        "model": "GTC4LUSSO",
+        "year": 2020
+    },
+    {
+        "make": "FERRARI",
+        "model": "PORTOFINO",
+        "year": 2020
+    },
+    {
+        "make": "FIELD VAN",
+        "model": "SPRINTER",
+        "year": 2020
+    },
+    {
+        "make": "FLEETWOOD",
+        "model": "PACE ARROW",
+        "year": 2020
+    },
+    {
+        "make": "FLEETWOOD",
+        "model": "PACE ARROW LXE",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "ESCAPE HYBRID",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "EXPLORER HYBRID",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "EXPLORER INTERCEPT HYBRID",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "EXPLORER PHEV",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "EXPLORER POLICE INTERCEPT",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "F-150",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "F-250 SD",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "F-350 SD",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "F-450",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "F-450 SD",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "F-53",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "F-550",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "F-550 SD",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "F-59",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "F-600 SD",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "F53",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "FUSION",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "MUSTANG",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "RANGER",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "REDUNDANT  F-250",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "REDUNDANT F-350",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "TRANSIT",
+        "year": 2020
+    },
+    {
+        "make": "FORD",
+        "model": "TRANSIT CONNECT",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "ARCTIC WOLF",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "AURORA",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "BATTISTI",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "CARGO MATE",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "CASCADE",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "COLUMBUS",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "CONTINENTAL CARGO",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "CROSS BOW",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "CRUSADER",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "EAST TO WEST",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "FORESTER",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "FR3",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "FREEDOM EXPRESS",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "FREELANDER",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "GEORGETOWN",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "INDEPENDENCE",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "LEGACY",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "LEPRECHAUN",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "NO BOUNDARIES",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "PALOMINO",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "PUMA",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "R-POD",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "RIVERSTONE",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "ROCKPORT",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "ROCKWOOD",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "SABRE",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "SALEM",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "SHASTA",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "SHOCKWAVE TOYHAULER",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "SONOMA",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "STEALTH EVO",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "SUNSEEKER",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "SURVEYOR",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "VENGEANCE",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "VIBE",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "WILDCAT MAXX",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "WILDWOOD",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "WORK AND PLAY",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "XLR",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "XLR MICRO BOOST",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER",
+        "model": "XLR TOYHAULER",
+        "year": 2020
+    },
+    {
+        "make": "FOREST RIVER BUS",
+        "model": "LONE STAR VAN",
+        "year": 2020
+    },
+    {
+        "make": "FORETRAVEL",
+        "model": "IC-37",
+        "year": 2020
+    },
+    {
+        "make": "FORETRAVEL",
+        "model": "IH-45",
+        "year": 2020
+    },
+    {
+        "make": "FOUR DEGREE",
+        "model": "IPT-EOT",
+        "year": 2020
+    },
+    {
+        "make": "FOUR DEGREE",
+        "model": "LO-LAL",
+        "year": 2020
+    },
+    {
+        "make": "FRAZER",
+        "model": "RAM 4500 CHASSIS",
+        "year": 2020
+    },
+    {
+        "make": "FREIGHTLINER",
+        "model": "114SD",
+        "year": 2020
+    },
+    {
+        "make": "FREIGHTLINER",
+        "model": "122SD",
+        "year": 2020
+    },
+    {
+        "make": "FREIGHTLINER",
+        "model": "CLASSIC CASCADIA",
+        "year": 2020
+    },
+    {
+        "make": "FREIGHTLINER",
+        "model": "COLUMBIA",
+        "year": 2020
+    },
+    {
+        "make": "FREIGHTLINER",
+        "model": "CORONADO",
+        "year": 2020
+    },
+    {
+        "make": "FREIGHTLINER",
+        "model": "E-CASCADIA",
+        "year": 2020
+    },
+    {
+        "make": "FREIGHTLINER",
+        "model": "ECONIC SD",
+        "year": 2020
+    },
+    {
+        "make": "FREIGHTLINER",
+        "model": "M2",
+        "year": 2020
+    },
+    {
+        "make": "FREIGHTLINER",
+        "model": "NEW CASCADIA",
+        "year": 2020
+    },
+    {
+        "make": "FREIGHTLINER",
+        "model": "SPRINTER (VS30)",
+        "year": 2020
+    },
+    {
+        "make": "FREIGHTLINER",
+        "model": "SPRINTER 1500",
+        "year": 2020
+    },
+    {
+        "make": "FREIGHTLINER",
+        "model": "SPRINTER 2500",
+        "year": 2020
+    },
+    {
+        "make": "FREIGHTLINER",
+        "model": "SPRINTER 3500",
+        "year": 2020
+    },
+    {
+        "make": "FREIGHTLINER",
+        "model": "SPRINTER 4500",
+        "year": 2020
+    },
+    {
+        "make": "FRONTLINE",
+        "model": "TYPE I",
+        "year": 2020
+    },
+    {
+        "make": "GENESIS",
+        "model": "GV80",
+        "year": 2020
+    },
+    {
+        "make": "GENESIS SUPREME",
+        "model": "VORTEX",
+        "year": 2020
+    },
+    {
+        "make": "GENESIS SUPREME",
+        "model": "WANDERER",
+        "year": 2020
+    },
+    {
+        "make": "GENIE",
+        "model": "TZ-34",
+        "year": 2020
+    },
+    {
+        "make": "GENIE",
+        "model": "TZ-50",
+        "year": 2020
+    },
+    {
+        "make": "GENUINE SCOOTER",
+        "model": "ROYAL ALLOY",
+        "year": 2020
+    },
+    {
+        "make": "GILLIG",
+        "model": "BRT",
+        "year": 2020
+    },
+    {
+        "make": "GILLIG",
+        "model": "LOW FLOOR",
+        "year": 2020
+    },
+    {
+        "make": "GILLIG",
+        "model": "LOW FLOOR 29 FOOT",
+        "year": 2020
+    },
+    {
+        "make": "GILLIG",
+        "model": "LOW FLOOR ELECTRIC",
+        "year": 2020
+    },
+    {
+        "make": "GLAVAL BUS",
+        "model": "UNIVERSAL",
+        "year": 2020
+    },
+    {
+        "make": "GMC",
+        "model": "SAVANA",
+        "year": 2020
+    },
+    {
+        "make": "GMC",
+        "model": "SIERRA 3500",
+        "year": 2020
+    },
+    {
+        "make": "GMC",
+        "model": "TERRAIN",
+        "year": 2020
+    },
+    {
+        "make": "GMC",
+        "model": "YUKON",
+        "year": 2020
+    },
+    {
+        "make": "GMC",
+        "model": "YUKON XL",
+        "year": 2020
+    },
+    {
+        "make": "GREAT DANE",
+        "model": "CHAMPION",
+        "year": 2020
+    },
+    {
+        "make": "GREAT DANE",
+        "model": "EVEREST",
+        "year": 2020
+    },
+    {
+        "make": "GREAT DANE",
+        "model": "FREEDOM",
+        "year": 2020
+    },
+    {
+        "make": "GREAT DANE",
+        "model": "TRUCK BODY",
+        "year": 2020
+    },
+    {
+        "make": "GRECH",
+        "model": "STRADA",
+        "year": 2020
+    },
+    {
+        "make": "GREENPOWER",
+        "model": "EV STAR BUS",
+        "year": 2020
+    },
+    {
+        "make": "GREENPOWER",
+        "model": "EV STAR MOBILITY PLUS BUS",
+        "year": 2020
+    },
+    {
+        "make": "GREENPOWER",
+        "model": "NANO BEAST SCHOOL BUS",
+        "year": 2020
+    },
+    {
+        "make": "GULF STREAM",
+        "model": "AMERILITE",
+        "year": 2020
+    },
+    {
+        "make": "GULF STREAM",
+        "model": "CONQUEST",
+        "year": 2020
+    },
+    {
+        "make": "GULF STREAM",
+        "model": "ENLIGHTEN",
+        "year": 2020
+    },
+    {
+        "make": "GULF STREAM",
+        "model": "GRAND RIVER",
+        "year": 2020
+    },
+    {
+        "make": "GULF STREAM",
+        "model": "INNSBRUCK",
+        "year": 2020
+    },
+    {
+        "make": "GULF STREAM",
+        "model": "KINGSPORT",
+        "year": 2020
+    },
+    {
+        "make": "GULF STREAM",
+        "model": "SUPER-LITE",
+        "year": 2020
+    },
+    {
+        "make": "GULF STREAM",
+        "model": "TRAILMASTER",
+        "year": 2020
+    },
+    {
+        "make": "HARLEY-DAVIDSON",
+        "model": "FLHC",
+        "year": 2020
+    },
+    {
+        "make": "HARLEY-DAVIDSON",
+        "model": "FLHP",
+        "year": 2020
+    },
+    {
+        "make": "HARLEY-DAVIDSON",
+        "model": "FLHRXS",
+        "year": 2020
+    },
+    {
+        "make": "HARLEY-DAVIDSON",
+        "model": "FLHT",
+        "year": 2020
+    },
+    {
+        "make": "HARLEY-DAVIDSON",
+        "model": "FLHTCUTGSE",
+        "year": 2020
+    },
+    {
+        "make": "HARLEY-DAVIDSON",
+        "model": "FLHTKSE",
+        "year": 2020
+    },
+    {
+        "make": "HARLEY-DAVIDSON",
+        "model": "FLTRK",
+        "year": 2020
+    },
+    {
+        "make": "HARLEY-DAVIDSON",
+        "model": "FLTRX",
+        "year": 2020
+    },
+    {
+        "make": "HARLEY-DAVIDSON",
+        "model": "FLTRXS",
+        "year": 2020
+    },
+    {
+        "make": "HARLEY-DAVIDSON",
+        "model": "FLTRXSE",
+        "year": 2020
+    },
+    {
+        "make": "HARLEY-DAVIDSON",
+        "model": "FXLRS",
+        "year": 2020
+    },
+    {
+        "make": "HARLEY-DAVIDSON",
+        "model": "XL1200CX",
+        "year": 2020
+    },
+    {
+        "make": "HARLEY-DAVIDSON",
+        "model": "XL1200NS",
+        "year": 2020
+    },
+    {
+        "make": "HARLEY-DAVIDSON",
+        "model": "XL1200X",
+        "year": 2020
+    },
+    {
+        "make": "HARLEY-DAVIDSON",
+        "model": "XL883N",
+        "year": 2020
+    },
+    {
+        "make": "HARLEY-DAVIDSON/LIVEWIRE",
+        "model": "ELW (LIVEWIRE)",
+        "year": 2020
+    },
+    {
+        "make": "HAULIN'",
+        "model": "CARGO TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "HEARTLAND",
+        "model": "BIGHORN TRAVELER",
+        "year": 2020
+    },
+    {
+        "make": "HEARTLAND",
+        "model": "ELKRIDGE",
+        "year": 2020
+    },
+    {
+        "make": "HEARTLAND",
+        "model": "LITHIUM",
+        "year": 2020
+    },
+    {
+        "make": "HEARTLAND",
+        "model": "MALLARD",
+        "year": 2020
+    },
+    {
+        "make": "HEARTLAND",
+        "model": "MILESTONE",
+        "year": 2020
+    },
+    {
+        "make": "HEARTLAND",
+        "model": "NORTH TRAIL",
+        "year": 2020
+    },
+    {
+        "make": "HEARTLAND",
+        "model": "PROWLER",
+        "year": 2020
+    },
+    {
+        "make": "HEARTLAND",
+        "model": "ROAD WARRIOR",
+        "year": 2020
+    },
+    {
+        "make": "HEARTLAND",
+        "model": "SUNDANCE",
+        "year": 2020
+    },
+    {
+        "make": "HEARTLAND",
+        "model": "WILDERNESS",
+        "year": 2020
+    },
+    {
+        "make": "HEIL",
+        "model": "AJB9-1040 HYBRID",
+        "year": 2020
+    },
+    {
+        "make": "HEIL",
+        "model": "FRONT END LOADER GARBAGE",
+        "year": 2020
+    },
+    {
+        "make": "HEIL",
+        "model": "SIDE LOADER GARBAGE TRUCK",
+        "year": 2020
+    },
+    {
+        "make": "HELIO",
+        "model": "O2",
+        "year": 2020
+    },
+    {
+        "make": "HI-TECH E.V.S.",
+        "model": "SPARTAN GLADIATOR",
+        "year": 2020
+    },
+    {
+        "make": "HI-TECH E.V.S.",
+        "model": "SPARTAN METROSTAR",
+        "year": 2020
+    },
+    {
+        "make": "HIGH ALTITUDE TRAILER",
+        "model": "XT50",
+        "year": 2020
+    },
+    {
+        "make": "HIGHLAND RIDGE FW",
+        "model": "HIGHLANDER",
+        "year": 2020
+    },
+    {
+        "make": "HIGHLAND RIDGE FW",
+        "model": "SILVERSTAR",
+        "year": 2020
+    },
+    {
+        "make": "HIGHLAND RIDGE TT",
+        "model": "MESA RIDGE",
+        "year": 2020
+    },
+    {
+        "make": "HIGHLAND RIDGE TT",
+        "model": "OPEN RANGE",
+        "year": 2020
+    },
+    {
+        "make": "HINO",
+        "model": "CONVENTIONAL MODELS",
+        "year": 2020
+    },
+    {
+        "make": "HINO",
+        "model": "NE8A",
+        "year": 2020
+    },
+    {
+        "make": "HINO",
+        "model": "NE8C",
+        "year": 2020
+    },
+    {
+        "make": "HINO",
+        "model": "NE8G",
+        "year": 2020
+    },
+    {
+        "make": "HINO",
+        "model": "NE8J",
+        "year": 2020
+    },
+    {
+        "make": "HINO",
+        "model": "NH1A",
+        "year": 2020
+    },
+    {
+        "make": "HINO",
+        "model": "NJ8A",
+        "year": 2020
+    },
+    {
+        "make": "HINO",
+        "model": "NJ8C",
+        "year": 2020
+    },
+    {
+        "make": "HINO",
+        "model": "NJ8J",
+        "year": 2020
+    },
+    {
+        "make": "HINO",
+        "model": "NV1A",
+        "year": 2020
+    },
+    {
+        "make": "HINO",
+        "model": "NV8A",
+        "year": 2020
+    },
+    {
+        "make": "HINO",
+        "model": "NV8G",
+        "year": 2020
+    },
+    {
+        "make": "HINO",
+        "model": "NV8J",
+        "year": 2020
+    },
+    {
+        "make": "HINO",
+        "model": "TH1A",
+        "year": 2020
+    },
+    {
+        "make": "HME",
+        "model": "1871",
+        "year": 2020
+    },
+    {
+        "make": "HME",
+        "model": "AF1",
+        "year": 2020
+    },
+    {
+        "make": "HME",
+        "model": "RAM 5500",
+        "year": 2020
+    },
+    {
+        "make": "HME",
+        "model": "SFO",
+        "year": 2020
+    },
+    {
+        "make": "HME AHRENS-FOX",
+        "model": "AERIAL",
+        "year": 2020
+    },
+    {
+        "make": "HME AHRENS-FOX",
+        "model": "COMMFOX",
+        "year": 2020
+    },
+    {
+        "make": "HME AHRENS-FOX",
+        "model": "PUMPER",
+        "year": 2020
+    },
+    {
+        "make": "HME AHRENS-FOX",
+        "model": "RESCUE",
+        "year": 2020
+    },
+    {
+        "make": "HME AHRENS-FOX",
+        "model": "TANKER",
+        "year": 2020
+    },
+    {
+        "make": "HME AHRENS-FOX",
+        "model": "TYPE-3",
+        "year": 2020
+    },
+    {
+        "make": "HME AHRENS-FOX",
+        "model": "WOLF SA TANKER",
+        "year": 2020
+    },
+    {
+        "make": "HOLIDAY HOUSE",
+        "model": "24TB",
+        "year": 2020
+    },
+    {
+        "make": "HOLIDAY HOUSE",
+        "model": "27RQ",
+        "year": 2020
+    },
+    {
+        "make": "HOLIDAY RAMBLER",
+        "model": "ADMIRAL",
+        "year": 2020
+    },
+    {
+        "make": "HOLIDAY RAMBLER",
+        "model": "ENDEAVOR",
+        "year": 2020
+    },
+    {
+        "make": "HOLIDAY RAMBLER",
+        "model": "NAVIGATOR",
+        "year": 2020
+    },
+    {
+        "make": "HOLIDAY RAMBLER",
+        "model": "VACATIONER",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "CB300R",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "CB500X",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "CB650R",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "CBR300R",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "CBR500R",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "CBR600RR",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "CBR650R",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "CIVIC TYPE R",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "CR-V",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "CR-V HYBRID",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "CRF1100 AFRICA TWIN",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "CRF250L",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "FIT",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "GOLD WING TOUR",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "GROM125",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "HR-V",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "INSIGHT",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "METROPOLITAN",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "MONKEY125",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "ODYSSEY",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "PASSPORT",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "PILOT",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "REBEL 300",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "REBEL 500",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "RIDGELINE",
+        "year": 2020
+    },
+    {
+        "make": "HONDA",
+        "model": "SUPER CUB C125",
+        "year": 2020
+    },
+    {
+        "make": "HORTON",
+        "model": "TYPE III",
+        "year": 2020
+    },
+    {
+        "make": "HOST CAMPERS",
+        "model": "CASCADE",
+        "year": 2020
+    },
+    {
+        "make": "HOST CAMPERS",
+        "model": "MAMMOTH",
+        "year": 2020
+    },
+    {
+        "make": "HOST CAMPERS",
+        "model": "RAINIER",
+        "year": 2020
+    },
+    {
+        "make": "HOST CAMPERS",
+        "model": "TAHOE",
+        "year": 2020
+    },
+    {
+        "make": "HUSQVARNA",
+        "model": "701 ENDURO",
+        "year": 2020
+    },
+    {
+        "make": "HUSQVARNA",
+        "model": "701 SUPERMOTO",
+        "year": 2020
+    },
+    {
+        "make": "HUSQVARNA",
+        "model": "ENDURO",
+        "year": 2020
+    },
+    {
+        "make": "HUSQVARNA",
+        "model": "FE 350S",
+        "year": 2020
+    },
+    {
+        "make": "HUSQVARNA",
+        "model": "FE 501S",
+        "year": 2020
+    },
+    {
+        "make": "HYUNDAI",
+        "model": "GENESIS G70",
+        "year": 2020
+    },
+    {
+        "make": "HYUNDAI",
+        "model": "SONATA HYBRID",
+        "year": 2020
+    },
+    {
+        "make": "HYUNDAI",
+        "model": "TUCSON",
+        "year": 2020
+    },
+    {
+        "make": "HYUNDAI",
+        "model": "VELOSTER",
+        "year": 2020
+    },
+    {
+        "make": "HYUNDAI",
+        "model": "VELOSTER N",
+        "year": 2020
+    },
+    {
+        "make": "HYUNDAI",
+        "model": "VENUE",
+        "year": 2020
+    },
+    {
+        "make": "HYUNDAI TRANSLEAD",
+        "model": "DRY VAN TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "HYUNDAI TRANSLEAD",
+        "model": "REEFER TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "IC BUS",
+        "model": "CE",
+        "year": 2020
+    },
+    {
+        "make": "IC BUS",
+        "model": "RECB",
+        "year": 2020
+    },
+    {
+        "make": "IC BUS",
+        "model": "RESB",
+        "year": 2020
+    },
+    {
+        "make": "IC BUS",
+        "model": "TC",
+        "year": 2020
+    },
+    {
+        "make": "INDEPENDENCE TRAIL TRAILE",
+        "model": "NTT262BH",
+        "year": 2020
+    },
+    {
+        "make": "INDEPENDENCE TRAIL TRAILE",
+        "model": "NTT262DBS",
+        "year": 2020
+    },
+    {
+        "make": "INDIAN",
+        "model": "CHALLENGER LIMITED",
+        "year": 2020
+    },
+    {
+        "make": "INDIAN",
+        "model": "CHIEF VINTAGE",
+        "year": 2020
+    },
+    {
+        "make": "INDIAN",
+        "model": "FTR 1200 RALLY",
+        "year": 2020
+    },
+    {
+        "make": "INDIAN",
+        "model": "FTR 1200 S",
+        "year": 2020
+    },
+    {
+        "make": "INDIAN",
+        "model": "FTR1200",
+        "year": 2020
+    },
+    {
+        "make": "INDIAN",
+        "model": "SCOUT BOBBER SIXTY",
+        "year": 2020
+    },
+    {
+        "make": "INDIAN",
+        "model": "SPRINGFIELD",
+        "year": 2020
+    },
+    {
+        "make": "INTERNATIONAL",
+        "model": "1300FBC",
+        "year": 2020
+    },
+    {
+        "make": "INTERNATIONAL",
+        "model": "DURASTAR",
+        "year": 2020
+    },
+    {
+        "make": "INTERNATIONAL",
+        "model": "HX",
+        "year": 2020
+    },
+    {
+        "make": "INTERNATIONAL",
+        "model": "LS",
+        "year": 2020
+    },
+    {
+        "make": "INTERNATIONAL",
+        "model": "RH",
+        "year": 2020
+    },
+    {
+        "make": "INTERNATIONAL",
+        "model": "WORKSTAR",
+        "year": 2020
+    },
+    {
+        "make": "INTERNATIONAL MOTORS",
+        "model": "CHEVY 4500HD",
+        "year": 2020
+    },
+    {
+        "make": "INTERNATIONAL MOTORS",
+        "model": "CHEVY 5500HD",
+        "year": 2020
+    },
+    {
+        "make": "INTERNATIONAL MOTORS",
+        "model": "CHEVY 6500HD",
+        "year": 2020
+    },
+    {
+        "make": "INTERNATIONAL MOTORS",
+        "model": "CHEVY SILVERADO MEDIUM DUTY",
+        "year": 2020
+    },
+    {
+        "make": "ISUZU",
+        "model": "NPR HD",
+        "year": 2020
+    },
+    {
+        "make": "ISUZU",
+        "model": "NPR XD",
+        "year": 2020
+    },
+    {
+        "make": "ISUZU",
+        "model": "NQR",
+        "year": 2020
+    },
+    {
+        "make": "ISUZU",
+        "model": "NRR",
+        "year": 2020
+    },
+    {
+        "make": "ITASCA",
+        "model": "NAVION",
+        "year": 2020
+    },
+    {
+        "make": "JAGUAR",
+        "model": "F-PACE",
+        "year": 2020
+    },
+    {
+        "make": "JAYCO",
+        "model": "GREYHAWK PRESTIGE",
+        "year": 2020
+    },
+    {
+        "make": "JAYCO",
+        "model": "MELBOURNE PRESTIGE",
+        "year": 2020
+    },
+    {
+        "make": "JAYCO",
+        "model": "PRECEPT PRESTIGE",
+        "year": 2020
+    },
+    {
+        "make": "JAYCO",
+        "model": "REDHAWK",
+        "year": 2020
+    },
+    {
+        "make": "JAYCO",
+        "model": "REDHAWK SE",
+        "year": 2020
+    },
+    {
+        "make": "JAYCO",
+        "model": "REDUNDANT SEISMIC",
+        "year": 2020
+    },
+    {
+        "make": "JAYCO",
+        "model": "SENECA PRESTIGE",
+        "year": 2020
+    },
+    {
+        "make": "JAYCO",
+        "model": "TERRAIN",
+        "year": 2020
+    },
+    {
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "EAGLE",
+        "year": 2020
+    },
+    {
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "EAGLE HT",
+        "year": 2020
+    },
+    {
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "NORTH POINT",
+        "year": 2020
+    },
+    {
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "PINNACLE",
+        "year": 2020
+    },
+    {
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "SEISMIC",
+        "year": 2020
+    },
+    {
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "TALON",
+        "year": 2020
+    },
+    {
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "JAY FEATHER",
+        "year": 2020
+    },
+    {
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "JAY FLIGHT",
+        "year": 2020
+    },
+    {
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "JAY FLIGHT SLX",
+        "year": 2020
+    },
+    {
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "OCTANE",
+        "year": 2020
+    },
+    {
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "OCTANE SUPER LITE",
+        "year": 2020
+    },
+    {
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "WHITE HAWK",
+        "year": 2020
+    },
+    {
+        "make": "JEEP",
+        "model": "WRANGLER 4XE",
+        "year": 2020
+    },
+    {
+        "make": "JOHNSTON",
+        "model": "VS651",
+        "year": 2020
+    },
+    {
+        "make": "JOHNSTON",
+        "model": "VS652",
+        "year": 2020
+    },
+    {
+        "make": "JOHNSTON",
+        "model": "VS802",
+        "year": 2020
+    },
+    {
+        "make": "JOHNSTON",
+        "model": "VT651",
+        "year": 2020
+    },
+    {
+        "make": "JOHNSTON",
+        "model": "VT652",
+        "year": 2020
+    },
+    {
+        "make": "JOHNSTON",
+        "model": "VT801",
+        "year": 2020
+    },
+    {
+        "make": "KALMAR",
+        "model": "OTTAWA T2",
+        "year": 2020
+    },
+    {
+        "make": "KARMA",
+        "model": "REVERO GS-6",
+        "year": 2020
+    },
+    {
+        "make": "KARMA",
+        "model": "REVERO GT",
+        "year": 2020
+    },
+    {
+        "make": "KARMA",
+        "model": "REVERO GTS",
+        "year": 2020
+    },
+    {
+        "make": "KAUFMAN",
+        "model": "FXSG-10K-20D",
+        "year": 2020
+    },
+    {
+        "make": "KAUFMAN",
+        "model": "FXSG-10K-20D-SC",
+        "year": 2020
+    },
+    {
+        "make": "KAWASAKI",
+        "model": "LX230A",
+        "year": 2020
+    },
+    {
+        "make": "KAWASAKI",
+        "model": "NINJA",
+        "year": 2020
+    },
+    {
+        "make": "KAWASAKI",
+        "model": "NINJA H2",
+        "year": 2020
+    },
+    {
+        "make": "KAWASAKI",
+        "model": "NINJA H2 SX",
+        "year": 2020
+    },
+    {
+        "make": "KAWASAKI",
+        "model": "W800",
+        "year": 2020
+    },
+    {
+        "make": "KAWASAKI",
+        "model": "Z H2",
+        "year": 2020
+    },
+    {
+        "make": "KAWASAKI",
+        "model": "ZX1002A",
+        "year": 2020
+    },
+    {
+        "make": "KAWASAKI",
+        "model": "ZX1002B",
+        "year": 2020
+    },
+    {
+        "make": "KAWASAKI",
+        "model": "ZX1002E",
+        "year": 2020
+    },
+    {
+        "make": "KAWASAKI",
+        "model": "ZX1002F",
+        "year": 2020
+    },
+    {
+        "make": "KAWASAKI",
+        "model": "ZX1002G",
+        "year": 2020
+    },
+    {
+        "make": "KENTUCKY TRAILER",
+        "model": "MV",
+        "year": 2020
+    },
+    {
+        "make": "KENTUCKY TRAILER",
+        "model": "PV",
+        "year": 2020
+    },
+    {
+        "make": "KENTUCKY TRAILER",
+        "model": "XL-12",
+        "year": 2020
+    },
+    {
+        "make": "KENWORTH",
+        "model": "C500",
+        "year": 2020
+    },
+    {
+        "make": "KENWORTH",
+        "model": "K270",
+        "year": 2020
+    },
+    {
+        "make": "KENWORTH",
+        "model": "T270",
+        "year": 2020
+    },
+    {
+        "make": "KENWORTH",
+        "model": "T370",
+        "year": 2020
+    },
+    {
+        "make": "KENWORTH",
+        "model": "T440",
+        "year": 2020
+    },
+    {
+        "make": "KENWORTH",
+        "model": "T470",
+        "year": 2020
+    },
+    {
+        "make": "KENWORTH",
+        "model": "T480",
+        "year": 2020
+    },
+    {
+        "make": "KENWORTH",
+        "model": "T660",
+        "year": 2020
+    },
+    {
+        "make": "KENWORTH",
+        "model": "T800",
+        "year": 2020
+    },
+    {
+        "make": "KENWORTH",
+        "model": "T880",
+        "year": 2020
+    },
+    {
+        "make": "KENWORTH",
+        "model": "W900",
+        "year": 2020
+    },
+    {
+        "make": "KENWORTH",
+        "model": "W990",
+        "year": 2020
+    },
+    {
+        "make": "KEYSTONE",
+        "model": "AVALANCHE",
+        "year": 2020
+    },
+    {
+        "make": "KEYSTONE",
+        "model": "CROSSROADS ZINGER",
+        "year": 2020
+    },
+    {
+        "make": "KEYSTONE",
+        "model": "LAREDO",
+        "year": 2020
+    },
+    {
+        "make": "KEYSTONE",
+        "model": "MONTANA",
+        "year": 2020
+    },
+    {
+        "make": "KEYSTONE",
+        "model": "OUTBACK",
+        "year": 2020
+    },
+    {
+        "make": "KEYSTONE",
+        "model": "PASSPORT",
+        "year": 2020
+    },
+    {
+        "make": "KEYSTONE",
+        "model": "RAPTOR",
+        "year": 2020
+    },
+    {
+        "make": "KEYSTONE",
+        "model": "SPRINGDALE",
+        "year": 2020
+    },
+    {
+        "make": "KEYSTONE",
+        "model": "SPRINTER",
+        "year": 2020
+    },
+    {
+        "make": "KEYSTONE COACHWORKS",
+        "model": "MERCEDES METRIS",
+        "year": 2020
+    },
+    {
+        "make": "KIA",
+        "model": "CADENZA",
+        "year": 2020
+    },
+    {
+        "make": "KIA",
+        "model": "K900",
+        "year": 2020
+    },
+    {
+        "make": "KIA",
+        "model": "NIRO",
+        "year": 2020
+    },
+    {
+        "make": "KIA",
+        "model": "NIRO EV",
+        "year": 2020
+    },
+    {
+        "make": "KIA",
+        "model": "NIRO PHEV",
+        "year": 2020
+    },
+    {
+        "make": "KIA",
+        "model": "TELLURIDE",
+        "year": 2020
+    },
+    {
+        "make": "KIDRON",
+        "model": "REFRIGERATED BODIES",
+        "year": 2020
+    },
+    {
+        "make": "KME",
+        "model": "AERIAL FIRE APPARATUS",
+        "year": 2020
+    },
+    {
+        "make": "KME",
+        "model": "COMMERCIAL PUMPER",
+        "year": 2020
+    },
+    {
+        "make": "KME",
+        "model": "CUSTOM CHASSIS",
+        "year": 2020
+    },
+    {
+        "make": "KME",
+        "model": "PREDATOR",
+        "year": 2020
+    },
+    {
+        "make": "KME",
+        "model": "PREDATOR PANTHER",
+        "year": 2020
+    },
+    {
+        "make": "KME",
+        "model": "PREDATOR PANTHER PUMPER",
+        "year": 2020
+    },
+    {
+        "make": "KME",
+        "model": "PREDATOR PANTHER TANKER",
+        "year": 2020
+    },
+    {
+        "make": "KME",
+        "model": "PREDATOR PUMPER",
+        "year": 2020
+    },
+    {
+        "make": "KME",
+        "model": "PREDATOR SS",
+        "year": 2020
+    },
+    {
+        "make": "KME",
+        "model": "PREDATOR SS AERIAL",
+        "year": 2020
+    },
+    {
+        "make": "KME",
+        "model": "PREDATOR SS PUMPER",
+        "year": 2020
+    },
+    {
+        "make": "KME",
+        "model": "PREDATOR SS RESCUE",
+        "year": 2020
+    },
+    {
+        "make": "KME",
+        "model": "SEVERE SERVICE",
+        "year": 2020
+    },
+    {
+        "make": "KME",
+        "model": "TDA",
+        "year": 2020
+    },
+    {
+        "make": "KTM",
+        "model": "350 EXC-F",
+        "year": 2020
+    },
+    {
+        "make": "KTM",
+        "model": "500 EXC-F",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "CONFLUENCE",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "CONNECT",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "CONNECT LITE",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "CONNECT SE",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "DURANGO",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "DURANGO 1500",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "DURANGO GOLD",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "DURANGO HALF TON",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "DURANGO SPORT",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "QUICKSILVER",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "SONIC",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "SONIC X",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "SPORTSMEN FW",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "SPORTSMEN LE",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "SPORTSMEN SE",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "SPORTSMEN SPORTSTER",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "SPORTSTER",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "SPORTTREK",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "SPORTTREK TOURING",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "SPREE",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "STRATUS",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "VENOM",
+        "year": 2020
+    },
+    {
+        "make": "KZRV",
+        "model": "VENOM V SERIES",
+        "year": 2020
+    },
+    {
+        "make": "LAKOTA",
+        "model": "CHARGER",
+        "year": 2020
+    },
+    {
+        "make": "LAKOTA",
+        "model": "COLT",
+        "year": 2020
+    },
+    {
+        "make": "LAMBORGHINI",
+        "model": "AVENTADOR SVJ",
+        "year": 2020
+    },
+    {
+        "make": "LAMBORGHINI",
+        "model": "AVENTADOR SVJ COUPE",
+        "year": 2020
+    },
+    {
+        "make": "LAMBORGHINI",
+        "model": "AVENTADOR SVJ ROADSTER",
+        "year": 2020
+    },
+    {
+        "make": "LAMBORGHINI",
+        "model": "URUS",
+        "year": 2020
+    },
+    {
+        "make": "LANCE CAMPER",
+        "model": "TRUCK CAMPER (855S)",
+        "year": 2020
+    },
+    {
+        "make": "LAND ROVER",
+        "model": "RANGE ROVER",
+        "year": 2020
+    },
+    {
+        "make": "LAND ROVER",
+        "model": "RANGE ROVER EVOQUE",
+        "year": 2020
+    },
+    {
+        "make": "LAND ROVER",
+        "model": "RANGE ROVER PHEV",
+        "year": 2020
+    },
+    {
+        "make": "LAND ROVER",
+        "model": "RANGE ROVER SPORT PHEV",
+        "year": 2020
+    },
+    {
+        "make": "LEXUS",
+        "model": "ES HYBRID",
+        "year": 2020
+    },
+    {
+        "make": "LEXUS",
+        "model": "ES350",
+        "year": 2020
+    },
+    {
+        "make": "LEXUS",
+        "model": "GS",
+        "year": 2020
+    },
+    {
+        "make": "LEXUS",
+        "model": "LC HYBRID",
+        "year": 2020
+    },
+    {
+        "make": "LEXUS",
+        "model": "LC500",
+        "year": 2020
+    },
+    {
+        "make": "LEXUS",
+        "model": "LS",
+        "year": 2020
+    },
+    {
+        "make": "LEXUS",
+        "model": "LS HYBRID",
+        "year": 2020
+    },
+    {
+        "make": "LEXUS",
+        "model": "LS500",
+        "year": 2020
+    },
+    {
+        "make": "LEXUS",
+        "model": "RC",
+        "year": 2020
+    },
+    {
+        "make": "LEXUS",
+        "model": "RC F",
+        "year": 2020
+    },
+    {
+        "make": "LEXUS",
+        "model": "RX",
+        "year": 2020
+    },
+    {
+        "make": "LEXUS",
+        "model": "RX HYBRID",
+        "year": 2020
+    },
+    {
+        "make": "LEXUS",
+        "model": "RX350",
+        "year": 2020
+    },
+    {
+        "make": "LEXUS",
+        "model": "RX350L",
+        "year": 2020
+    },
+    {
+        "make": "LGS INDUSTRIES",
+        "model": "AFTERSHOCK",
+        "year": 2020
+    },
+    {
+        "make": "LGS INDUSTRIES",
+        "model": "CARGO SPORT",
+        "year": 2020
+    },
+    {
+        "make": "LGS INDUSTRIES",
+        "model": "JOURNEY",
+        "year": 2020
+    },
+    {
+        "make": "LGS INDUSTRIES",
+        "model": "PREMIER RACE",
+        "year": 2020
+    },
+    {
+        "make": "LGS INDUSTRIES",
+        "model": "SHADOW",
+        "year": 2020
+    },
+    {
+        "make": "LIFELINE",
+        "model": "RAM 5500",
+        "year": 2020
+    },
+    {
+        "make": "LIGHT BOY",
+        "model": "GBX12SK",
+        "year": 2020
+    },
+    {
+        "make": "LIGHTNING EMOTORS",
+        "model": "FE4-129",
+        "year": 2020
+    },
+    {
+        "make": "LIGHTNING EMOTORS",
+        "model": "FE4-86",
+        "year": 2020
+    },
+    {
+        "make": "LIGHTNING EMOTORS",
+        "model": "FT3-43",
+        "year": 2020
+    },
+    {
+        "make": "LIGHTNING EMOTORS",
+        "model": "FT3-86",
+        "year": 2020
+    },
+    {
+        "make": "LINCOLN",
+        "model": "MKX",
+        "year": 2020
+    },
+    {
+        "make": "LION",
+        "model": "360",
+        "year": 2020
+    },
+    {
+        "make": "LION",
+        "model": "LION6",
+        "year": 2020
+    },
+    {
+        "make": "LION",
+        "model": "LION8",
+        "year": 2020
+    },
+    {
+        "make": "LION",
+        "model": "LIONC",
+        "year": 2020
+    },
+    {
+        "make": "LODE KING",
+        "model": "PRESTIGE",
+        "year": 2020
+    },
+    {
+        "make": "LODE KING",
+        "model": "SDF50-3",
+        "year": 2020
+    },
+    {
+        "make": "LODE KING",
+        "model": "SDF53-3",
+        "year": 2020
+    },
+    {
+        "make": "LODE KING",
+        "model": "SDG53-3",
+        "year": 2020
+    },
+    {
+        "make": "LONE STAR HANDICAP VANS",
+        "model": "L1 VAN",
+        "year": 2020
+    },
+    {
+        "make": "LOOK",
+        "model": "CARGO TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "MACK",
+        "model": "GRANITE (GU)",
+        "year": 2020
+    },
+    {
+        "make": "MACK",
+        "model": "LR",
+        "year": 2020
+    },
+    {
+        "make": "MACK",
+        "model": "LRBE (ELECTRIC)",
+        "year": 2020
+    },
+    {
+        "make": "MACK",
+        "model": "MD",
+        "year": 2020
+    },
+    {
+        "make": "MACK",
+        "model": "PINNACLE (CXU)",
+        "year": 2020
+    },
+    {
+        "make": "MACK",
+        "model": "PINNACLE (PI/PN)",
+        "year": 2020
+    },
+    {
+        "make": "MACK",
+        "model": "TE",
+        "year": 2020
+    },
+    {
+        "make": "MACK",
+        "model": "TERRAPRO (TE)",
+        "year": 2020
+    },
+    {
+        "make": "MAINTAINER",
+        "model": "CRANE W/ SERVICE BODY",
+        "year": 2020
+    },
+    {
+        "make": "MAINTAINER",
+        "model": "SERVICE/MECHANICS BODY",
+        "year": 2020
+    },
+    {
+        "make": "MAN CAVE",
+        "model": "TOY HAULER",
+        "year": 2020
+    },
+    {
+        "make": "MANAC",
+        "model": "FLATBED",
+        "year": 2020
+    },
+    {
+        "make": "MARION",
+        "model": "AERIAL",
+        "year": 2020
+    },
+    {
+        "make": "MARION",
+        "model": "PUMPER",
+        "year": 2020
+    },
+    {
+        "make": "MARION",
+        "model": "RESCUE",
+        "year": 2020
+    },
+    {
+        "make": "MARION",
+        "model": "RPM",
+        "year": 2020
+    },
+    {
+        "make": "MARQUE",
+        "model": "TYPE I",
+        "year": 2020
+    },
+    {
+        "make": "MAXI-METAL",
+        "model": "FREIGHTLINER",
+        "year": 2020
+    },
+    {
+        "make": "MAXI-METAL",
+        "model": "KENWORTH",
+        "year": 2020
+    },
+    {
+        "make": "MAXVAN",
+        "model": "PATHWAY",
+        "year": 2020
+    },
+    {
+        "make": "MAZDA",
+        "model": "MAZDA2",
+        "year": 2020
+    },
+    {
+        "make": "MCCOY MILLER",
+        "model": "TYPE I",
+        "year": 2020
+    },
+    {
+        "make": "MCELRATH TRAILERS",
+        "model": "VX30-800",
+        "year": 2020
+    },
+    {
+        "make": "MCELRATH TRAILERS",
+        "model": "VX50-800",
+        "year": 2020
+    },
+    {
+        "make": "MCELRATH TRAILERS",
+        "model": "VX75 XCEL",
+        "year": 2020
+    },
+    {
+        "make": "MCI",
+        "model": "D4000",
+        "year": 2020
+    },
+    {
+        "make": "MCI",
+        "model": "D4000 ISTV",
+        "year": 2020
+    },
+    {
+        "make": "MCI",
+        "model": "D4000ISTV",
+        "year": 2020
+    },
+    {
+        "make": "MCI",
+        "model": "D4005",
+        "year": 2020
+    },
+    {
+        "make": "MCI",
+        "model": "D45 CRT LE",
+        "year": 2020
+    },
+    {
+        "make": "MCI",
+        "model": "D4500",
+        "year": 2020
+    },
+    {
+        "make": "MCI",
+        "model": "D4505",
+        "year": 2020
+    },
+    {
+        "make": "MCI",
+        "model": "D4520",
+        "year": 2020
+    },
+    {
+        "make": "MCI",
+        "model": "D45CRTLE",
+        "year": 2020
+    },
+    {
+        "make": "MCI",
+        "model": "J3500",
+        "year": 2020
+    },
+    {
+        "make": "MCI",
+        "model": "J4500",
+        "year": 2020
+    },
+    {
+        "make": "MCI",
+        "model": "J4500E",
+        "year": 2020
+    },
+    {
+        "make": "MCLAREN",
+        "model": "720S",
+        "year": 2020
+    },
+    {
+        "make": "MCLAREN",
+        "model": "720S SPIDER",
+        "year": 2020
+    },
+    {
+        "make": "MCLAREN",
+        "model": "ARTURA",
+        "year": 2020
+    },
+    {
+        "make": "MCLAREN",
+        "model": "GTS",
+        "year": 2020
+    },
+    {
+        "make": "MCLAUGHLIN",
+        "model": "VACUUM EXCAVATOR",
+        "year": 2020
+    },
+    {
+        "make": "MCNEILUS",
+        "model": "BRIDGEMASTER",
+        "year": 2020
+    },
+    {
+        "make": "MCNEILUS",
+        "model": "BRIDGEMASTER V MIXER",
+        "year": 2020
+    },
+    {
+        "make": "MCNEILUS",
+        "model": "REAR LOADER",
+        "year": 2020
+    },
+    {
+        "make": "MCNEILUS",
+        "model": "STANDARD MIXER",
+        "year": 2020
+    },
+    {
+        "make": "MCNEILUS",
+        "model": "ZERO RADIUS",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "A 220",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "A 220 4MATIC",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG A35",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG C43",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG C63",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG C63 S",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG CLA35",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG CLA45",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG CLS53",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG E53",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG E63",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG E63S",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG G63",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG GLA45",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG GLC43",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG GLC63",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG GLC63 S",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG GLE63",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG GLS63",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG GT",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG GT C",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG GT R",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG GT53",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG GT63",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG GT63S",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG S63",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG S65",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG SL63",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "AMG SLC43",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "C 300",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "C 350 E",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "CLA 250",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "CLA 250 4MATIC",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "CLS 450",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "E 350",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "E 450",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "E 450 4MATIC CABRIOLET",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "E 450 4MATIC COUPE",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "E 450 4MATIC WAGON",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "E63 AMG",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "G 550",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "G63",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "GLA 250",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "GLB 250",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "GLB 250 4MATIC",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "GLC 300",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "GLC 350",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "GLC 350 E",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "GLE 350",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "GLE 450",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "GLE 580",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "GLS 450",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "GLS 580 4MATIC",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "GLS450",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "METRIS",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "S 450",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "S 450 4MATIC",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "S 560",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "S 560 4MATIC",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "S 560 4MATIC COUPE",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "S 560 E",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "SL 450",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "SL 550",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "SLC 300",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "SPRINTER (VS30)",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "SPRINTER 1500",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "SPRINTER 2500",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "SPRINTER 3500",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-BENZ",
+        "model": "SPRINTER 4500",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-MAYBACH",
+        "model": "S 560 4MATIC",
+        "year": 2020
+    },
+    {
+        "make": "MERCEDES-MAYBACH",
+        "model": "S 650",
+        "year": 2020
+    },
+    {
+        "make": "MICKEY TRUCK BODIES",
+        "model": "FREIGHTLINER M2",
+        "year": 2020
+    },
+    {
+        "make": "MICKEY TRUCK BODIES",
+        "model": "ISUZU NQR",
+        "year": 2020
+    },
+    {
+        "make": "MICRO BIRD",
+        "model": "G5 SCHOOL BUS",
+        "year": 2020
+    },
+    {
+        "make": "MICRO BIRD",
+        "model": "G5 TRANSIT BUS",
+        "year": 2020
+    },
+    {
+        "make": "MICRO BIRD",
+        "model": "MB II SCHOOL BUS",
+        "year": 2020
+    },
+    {
+        "make": "MICRO BIRD",
+        "model": "T-SERIES SCHOOL BUS",
+        "year": 2020
+    },
+    {
+        "make": "MICRO BIRD",
+        "model": "T-SERIES TRANSIT BUS",
+        "year": 2020
+    },
+    {
+        "make": "MIDWEST AUTOMOTIVE DESIGN",
+        "model": "DAYCRUISER",
+        "year": 2020
+    },
+    {
+        "make": "MIDWEST AUTOMOTIVE DESIGN",
+        "model": "LUXE CRUISER",
+        "year": 2020
+    },
+    {
+        "make": "MIDWEST AUTOMOTIVE DESIGN",
+        "model": "PASSAGE",
+        "year": 2020
+    },
+    {
+        "make": "MIDWEST AUTOMOTIVE DESIGN",
+        "model": "ULTIMATE CLUB J",
+        "year": 2020
+    },
+    {
+        "make": "MIDWEST AUTOMOTIVE DESIGN",
+        "model": "ULTIMATE PRESIDENTIAL",
+        "year": 2020
+    },
+    {
+        "make": "MIDWEST AUTOMOTIVE DESIGN",
+        "model": "WEEKENDER",
+        "year": 2020
+    },
+    {
+        "make": "MINI",
+        "model": "COOPER SE",
+        "year": 2020
+    },
+    {
+        "make": "MINI",
+        "model": "JCW",
+        "year": 2020
+    },
+    {
+        "make": "MITSUBISHI",
+        "model": "OUTLANDER PHEV",
+        "year": 2020
+    },
+    {
+        "make": "MITSUBISHI FUSO",
+        "model": "FEC52",
+        "year": 2020
+    },
+    {
+        "make": "MITSUBISHI FUSO",
+        "model": "FEC72",
+        "year": 2020
+    },
+    {
+        "make": "MITSUBISHI FUSO",
+        "model": "FEC7T",
+        "year": 2020
+    },
+    {
+        "make": "MITSUBISHI FUSO",
+        "model": "FEC92",
+        "year": 2020
+    },
+    {
+        "make": "MITSUBISHI FUSO",
+        "model": "FEC9T",
+        "year": 2020
+    },
+    {
+        "make": "MITSUBISHI FUSO",
+        "model": "FECZT",
+        "year": 2020
+    },
+    {
+        "make": "MORBARK",
+        "model": "EEGER BEEVER 1821",
+        "year": 2020
+    },
+    {
+        "make": "MORBARK",
+        "model": "EEGER BEEVER 2131",
+        "year": 2020
+    },
+    {
+        "make": "MORBARK",
+        "model": "EEGER BEEVER 2230",
+        "year": 2020
+    },
+    {
+        "make": "MORBARK",
+        "model": "M20",
+        "year": 2020
+    },
+    {
+        "make": "MOTIV",
+        "model": "E-450 BEV CHASSIS",
+        "year": 2020
+    },
+    {
+        "make": "MOTIV",
+        "model": "E-450 BEV CHASSIS SCHOOL BUS",
+        "year": 2020
+    },
+    {
+        "make": "MOTIV",
+        "model": "F-53 BEV CHASSIS",
+        "year": 2020
+    },
+    {
+        "make": "MOTIV",
+        "model": "F-53 SCHOOL BUS",
+        "year": 2020
+    },
+    {
+        "make": "MOTIV",
+        "model": "F-59 BEV CHASSIS",
+        "year": 2020
+    },
+    {
+        "make": "MOTIV",
+        "model": "F-59 BEV CHASSIS SCHOOL BUS",
+        "year": 2020
+    },
+    {
+        "make": "NEW FLYER",
+        "model": "XCELSIOR",
+        "year": 2020
+    },
+    {
+        "make": "NEW FLYER",
+        "model": "XD35",
+        "year": 2020
+    },
+    {
+        "make": "NEW FLYER",
+        "model": "XD40",
+        "year": 2020
+    },
+    {
+        "make": "NEW FLYER",
+        "model": "XD60",
+        "year": 2020
+    },
+    {
+        "make": "NEW FLYER",
+        "model": "XDE35",
+        "year": 2020
+    },
+    {
+        "make": "NEW FLYER",
+        "model": "XDE40",
+        "year": 2020
+    },
+    {
+        "make": "NEW FLYER",
+        "model": "XDE60",
+        "year": 2020
+    },
+    {
+        "make": "NEW FLYER",
+        "model": "XE35",
+        "year": 2020
+    },
+    {
+        "make": "NEW FLYER",
+        "model": "XE40",
+        "year": 2020
+    },
+    {
+        "make": "NEW FLYER",
+        "model": "XE60",
+        "year": 2020
+    },
+    {
+        "make": "NEW FLYER",
+        "model": "XHE60",
+        "year": 2020
+    },
+    {
+        "make": "NEW FLYER",
+        "model": "XN35",
+        "year": 2020
+    },
+    {
+        "make": "NEW FLYER",
+        "model": "XN40",
+        "year": 2020
+    },
+    {
+        "make": "NEW FLYER",
+        "model": "XN60",
+        "year": 2020
+    },
+    {
+        "make": "NEW FLYER",
+        "model": "XT40",
+        "year": 2020
+    },
+    {
+        "make": "NEW FLYER",
+        "model": "XT60",
+        "year": 2020
+    },
+    {
+        "make": "NEWELL",
+        "model": "P50",
+        "year": 2020
+    },
+    {
+        "make": "NEWMAR",
+        "model": "BAY STAR SPORT",
+        "year": 2020
+    },
+    {
+        "make": "NEWMAR",
+        "model": "CANYON STAR",
+        "year": 2020
+    },
+    {
+        "make": "NEWMAR",
+        "model": "ESSEX",
+        "year": 2020
+    },
+    {
+        "make": "NEWMAR",
+        "model": "MOUNTAIN AIRE",
+        "year": 2020
+    },
+    {
+        "make": "NEWMAR",
+        "model": "SUPER STAR",
+        "year": 2020
+    },
+    {
+        "make": "NEWMAR",
+        "model": "SUPREME AIRE",
+        "year": 2020
+    },
+    {
+        "make": "NEXUS",
+        "model": "BENTLEY",
+        "year": 2020
+    },
+    {
+        "make": "NEXUS",
+        "model": "BENTLEY DIAMOND",
+        "year": 2020
+    },
+    {
+        "make": "NEXUS",
+        "model": "EVOQUE",
+        "year": 2020
+    },
+    {
+        "make": "NEXUS",
+        "model": "GHOST",
+        "year": 2020
+    },
+    {
+        "make": "NEXUS",
+        "model": "MAYBACH",
+        "year": 2020
+    },
+    {
+        "make": "NEXUS",
+        "model": "PHANTOM",
+        "year": 2020
+    },
+    {
+        "make": "NEXUS",
+        "model": "VIPER",
+        "year": 2020
+    },
+    {
+        "make": "NEXUS",
+        "model": "WRAITH",
+        "year": 2020
+    },
+    {
+        "make": "NISSAN",
+        "model": "FRONTIER",
+        "year": 2020
+    },
+    {
+        "make": "NISSAN",
+        "model": "NV200",
+        "year": 2020
+    },
+    {
+        "make": "NISSAN",
+        "model": "ROGUE",
+        "year": 2020
+    },
+    {
+        "make": "NISSAN",
+        "model": "ROGUE SPORT",
+        "year": 2020
+    },
+    {
+        "make": "NISSAN",
+        "model": "SENTRA",
+        "year": 2020
+    },
+    {
+        "make": "NISSAN",
+        "model": "TITAN",
+        "year": 2020
+    },
+    {
+        "make": "NISSAN",
+        "model": "TITAN XD",
+        "year": 2020
+    },
+    {
+        "make": "NISSAN",
+        "model": "VERSA",
+        "year": 2020
+    },
+    {
+        "make": "NORTHSTAR",
+        "model": "AMBULANCE",
+        "year": 2020
+    },
+    {
+        "make": "NOVA BUS",
+        "model": "LFS",
+        "year": 2020
+    },
+    {
+        "make": "NOVA BUS",
+        "model": "LFS ARTIC",
+        "year": 2020
+    },
+    {
+        "make": "NRC",
+        "model": "MOTOR HOME",
+        "year": 2020
+    },
+    {
+        "make": "OFF GRID TRAILERS",
+        "model": "EXPEDITION",
+        "year": 2020
+    },
+    {
+        "make": "OFF GRID TRAILERS",
+        "model": "PANDO",
+        "year": 2020
+    },
+    {
+        "make": "OFF GRID TRAILERS",
+        "model": "SWITCHBACK",
+        "year": 2020
+    },
+    {
+        "make": "OLD DOMINION BRUSH CO.",
+        "model": "TOW BEHIND UNIT",
+        "year": 2020
+    },
+    {
+        "make": "OLD DOMINION BRUSH CO.",
+        "model": "TRAILER MOUNT UNIT",
+        "year": 2020
+    },
+    {
+        "make": "OLIVER TRAVEL TRAILERS",
+        "model": "LEGACY ELITE",
+        "year": 2020
+    },
+    {
+        "make": "OLIVER TRAVEL TRAILERS",
+        "model": "LEGACY ELITE II",
+        "year": 2020
+    },
+    {
+        "make": "ORANGE EV",
+        "model": "T-SERIES ELECTRIC TRUCK",
+        "year": 2020
+    },
+    {
+        "make": "OSHKOSH",
+        "model": "S-SERIES",
+        "year": 2020
+    },
+    {
+        "make": "OUTDOORS RV",
+        "model": "TRAIL SERIES",
+        "year": 2020
+    },
+    {
+        "make": "OX BODIES",
+        "model": "ALUMINIUM",
+        "year": 2020
+    },
+    {
+        "make": "OX BODIES",
+        "model": "CHIPPER",
+        "year": 2020
+    },
+    {
+        "make": "OX BODIES",
+        "model": "CHISHOLM",
+        "year": 2020
+    },
+    {
+        "make": "OX BODIES",
+        "model": "CHISHOLM LITE",
+        "year": 2020
+    },
+    {
+        "make": "OX BODIES",
+        "model": "FLAT DUMP",
+        "year": 2020
+    },
+    {
+        "make": "OX BODIES",
+        "model": "FRONTIER",
+        "year": 2020
+    },
+    {
+        "make": "OX BODIES",
+        "model": "LOAD KING",
+        "year": 2020
+    },
+    {
+        "make": "OX BODIES",
+        "model": "MAVERICK",
+        "year": 2020
+    },
+    {
+        "make": "OX BODIES",
+        "model": "STAMPEDE",
+        "year": 2020
+    },
+    {
+        "make": "OX BODIES",
+        "model": "STOCK YARD",
+        "year": 2020
+    },
+    {
+        "make": "OX BODIES",
+        "model": "TRAILMAKER",
+        "year": 2020
+    },
+    {
+        "make": "OX BODIES",
+        "model": "TRASH BODY",
+        "year": 2020
+    },
+    {
+        "make": "PACE",
+        "model": "CARGO TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "PALFINGER",
+        "model": "AMERICAN ROLL OFF",
+        "year": 2020
+    },
+    {
+        "make": "PALFINGER",
+        "model": "CABLE HOIST",
+        "year": 2020
+    },
+    {
+        "make": "PALFINGER",
+        "model": "FHS 55 FORKLIFT",
+        "year": 2020
+    },
+    {
+        "make": "PALFINGER",
+        "model": "GLS 55 FORKLIFT",
+        "year": 2020
+    },
+    {
+        "make": "PALFINGER",
+        "model": "HOOK LIFT",
+        "year": 2020
+    },
+    {
+        "make": "PALFINGER",
+        "model": "MATERIAL HANDLING CRANES",
+        "year": 2020
+    },
+    {
+        "make": "PALOMINO",
+        "model": "REAL-LITE CAMPER",
+        "year": 2020
+    },
+    {
+        "make": "PALOMINO",
+        "model": "SOLAIRE",
+        "year": 2020
+    },
+    {
+        "make": "PETERBILT",
+        "model": "220",
+        "year": 2020
+    },
+    {
+        "make": "PETERBILT",
+        "model": "320",
+        "year": 2020
+    },
+    {
+        "make": "PETERBILT",
+        "model": "337",
+        "year": 2020
+    },
+    {
+        "make": "PETERBILT",
+        "model": "348",
+        "year": 2020
+    },
+    {
+        "make": "PETERBILT",
+        "model": "367",
+        "year": 2020
+    },
+    {
+        "make": "PETERBILT",
+        "model": "389",
+        "year": 2020
+    },
+    {
+        "make": "PETERBILT",
+        "model": "536",
+        "year": 2020
+    },
+    {
+        "make": "PETERBILT",
+        "model": "548",
+        "year": 2020
+    },
+    {
+        "make": "PETERBILT",
+        "model": "567",
+        "year": 2020
+    },
+    {
+        "make": "PIAGGIO",
+        "model": "MP3 500",
+        "year": 2020
+    },
+    {
+        "make": "PIERCE",
+        "model": "ARROW XT",
+        "year": 2020
+    },
+    {
+        "make": "PIERCE",
+        "model": "DASH",
+        "year": 2020
+    },
+    {
+        "make": "PIERCE",
+        "model": "DASH CF",
+        "year": 2020
+    },
+    {
+        "make": "PIERCE",
+        "model": "ENFORCER",
+        "year": 2020
+    },
+    {
+        "make": "PIERCE",
+        "model": "FREIGHTLINER",
+        "year": 2020
+    },
+    {
+        "make": "PIERCE",
+        "model": "IMPEL",
+        "year": 2020
+    },
+    {
+        "make": "PIERCE",
+        "model": "INTERNATIONAL",
+        "year": 2020
+    },
+    {
+        "make": "PIERCE",
+        "model": "LADDER AND PLATFORM",
+        "year": 2020
+    },
+    {
+        "make": "PIERCE",
+        "model": "QUANTUM",
+        "year": 2020
+    },
+    {
+        "make": "PIERCE",
+        "model": "SABER",
+        "year": 2020
+    },
+    {
+        "make": "PIERCE",
+        "model": "VELOCITY",
+        "year": 2020
+    },
+    {
+        "make": "PJ TRAILERS",
+        "model": "DE",
+        "year": 2020
+    },
+    {
+        "make": "PL CUSTOM",
+        "model": "TYPE I",
+        "year": 2020
+    },
+    {
+        "make": "PL CUSTOM",
+        "model": "TYPE III",
+        "year": 2020
+    },
+    {
+        "make": "PLATINUM",
+        "model": "HORSE TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "PLAY-MOR",
+        "model": "2 ROOM TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "PLAY-MOR",
+        "model": "3 ROOM TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "PLAY-MOR",
+        "model": "HAIR AND MAKEUP TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "PLAY-MOR",
+        "model": "MOTORSPORT SUV TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "PLAY-MOR",
+        "model": "RESTROOM TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "PLAY-MOR",
+        "model": "SINGLE ROOM TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "PLEASURE WAY",
+        "model": "ASCENT",
+        "year": 2020
+    },
+    {
+        "make": "PLEASURE WAY",
+        "model": "LEXOR",
+        "year": 2020
+    },
+    {
+        "make": "PLEASURE WAY",
+        "model": "PLATEAU",
+        "year": 2020
+    },
+    {
+        "make": "PLEASURE WAY",
+        "model": "TOFINO",
+        "year": 2020
+    },
+    {
+        "make": "POLARIS",
+        "model": "SLINGSHOT GT",
+        "year": 2020
+    },
+    {
+        "make": "POLESTAR",
+        "model": "POLESTAR 1",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "911",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "CAYENNE",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "CAYENNE S",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "CAYENNE S E-HYBRID",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "CAYENNE TURBO",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "CAYENNE TURBO COUPE",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "CAYENNE TURBO S E-HYBRID",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "CAYENNE TURBO S HYB COUPE",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "MACAN",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "MACAN S",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "MACAN TURBO",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "PANAMERA",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "PANAMERA 4",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "PANAMERA 4 EXECUTIVE",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "PANAMERA 4 SPORT TURISMO",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "PANAMERA 4S",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "PANAMERA 4S EXECUTIVE",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "PANAMERA 4S SPORT TURISMO",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "PANAMERA GTS",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "PANAMERA GTS SPORT TURISM",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "PANAMERA TURBO",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "PANAMERA TURBO EXECUTIVE",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "PANAMERA TURBO SPORT TURI",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "REDUNDANT CAYENNE E-HYBRID",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "TAYCAN",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "TAYCAN 4S",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "TAYCAN TURBO",
+        "year": 2020
+    },
+    {
+        "make": "PORSCHE",
+        "model": "TAYCAN TURBO S",
+        "year": 2020
+    },
+    {
+        "make": "PREVOST",
+        "model": "H3",
+        "year": 2020
+    },
+    {
+        "make": "PREVOST",
+        "model": "H3-45",
+        "year": 2020
+    },
+    {
+        "make": "PREVOST",
+        "model": "H3-45 VIP",
+        "year": 2020
+    },
+    {
+        "make": "PREVOST",
+        "model": "X3",
+        "year": 2020
+    },
+    {
+        "make": "PREVOST",
+        "model": "X3 COACH",
+        "year": 2020
+    },
+    {
+        "make": "PREVOST",
+        "model": "X3 COM",
+        "year": 2020
+    },
+    {
+        "make": "PREVOST",
+        "model": "X3-45",
+        "year": 2020
+    },
+    {
+        "make": "PREVOST",
+        "model": "X3-45 COMMUTER",
+        "year": 2020
+    },
+    {
+        "make": "PREVOST",
+        "model": "X3-45 VIP",
+        "year": 2020
+    },
+    {
+        "make": "PROTERRA",
+        "model": "CATALYST",
+        "year": 2020
+    },
+    {
+        "make": "PROTERRA",
+        "model": "ZX5",
+        "year": 2020
+    },
+    {
+        "make": "RAM",
+        "model": "PROMASTER CITY",
+        "year": 2020
+    },
+    {
+        "make": "RANGER TRAIL",
+        "model": "BOAT TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "READING TRUCK",
+        "model": "MARAUDER DUMP",
+        "year": 2020
+    },
+    {
+        "make": "READING TRUCK",
+        "model": "MASTER MECHANIC CRANE",
+        "year": 2020
+    },
+    {
+        "make": "RENEGADE",
+        "model": "CLASSIC",
+        "year": 2020
+    },
+    {
+        "make": "RENEGADE",
+        "model": "GARAGE",
+        "year": 2020
+    },
+    {
+        "make": "RENEGADE",
+        "model": "IKON",
+        "year": 2020
+    },
+    {
+        "make": "RENEGADE",
+        "model": "TOTERS",
+        "year": 2020
+    },
+    {
+        "make": "RENEGADE",
+        "model": "VALENCIA",
+        "year": 2020
+    },
+    {
+        "make": "RENEGADE",
+        "model": "VERONA LE",
+        "year": 2020
+    },
+    {
+        "make": "RENEGADE",
+        "model": "VIENNA",
+        "year": 2020
+    },
+    {
+        "make": "RENEGADE",
+        "model": "VILLAGIO",
+        "year": 2020
+    },
+    {
+        "make": "RICH SPECIALITY TRAILERS",
+        "model": "BUNK HOUSE",
+        "year": 2020
+    },
+    {
+        "make": "RICH SPECIALITY TRAILERS",
+        "model": "MOVIE",
+        "year": 2020
+    },
+    {
+        "make": "RICH SPECIALITY TRAILERS",
+        "model": "OFFICE",
+        "year": 2020
+    },
+    {
+        "make": "RICH SPECIALITY TRAILERS",
+        "model": "SANITATION",
+        "year": 2020
+    },
+    {
+        "make": "ROAD RESCUE",
+        "model": "TYPE I",
+        "year": 2020
+    },
+    {
+        "make": "ROAD RESCUE",
+        "model": "TYPE III",
+        "year": 2020
+    },
+    {
+        "make": "ROADTREK",
+        "model": "PLAY",
+        "year": 2020
+    },
+    {
+        "make": "ROADTREK",
+        "model": "SLUMBER",
+        "year": 2020
+    },
+    {
+        "make": "ROADTREK",
+        "model": "SS AGILE",
+        "year": 2020
+    },
+    {
+        "make": "ROADTREK",
+        "model": "ZION",
+        "year": 2020
+    },
+    {
+        "make": "ROADTREK",
+        "model": "ZION SRT",
+        "year": 2020
+    },
+    {
+        "make": "ROLLS-ROYCE",
+        "model": "CULLINAN",
+        "year": 2020
+    },
+    {
+        "make": "ROLLS-ROYCE",
+        "model": "PHANTOM",
+        "year": 2020
+    },
+    {
+        "make": "ROSENBAUER",
+        "model": "AERIAL",
+        "year": 2020
+    },
+    {
+        "make": "ROSENBAUER",
+        "model": "AVENGER",
+        "year": 2020
+    },
+    {
+        "make": "ROSENBAUER",
+        "model": "COMMANDER",
+        "year": 2020
+    },
+    {
+        "make": "ROSENBAUER",
+        "model": "COMMERCIAL 114SD",
+        "year": 2020
+    },
+    {
+        "make": "ROSENBAUER",
+        "model": "COMMERCIAL F-550",
+        "year": 2020
+    },
+    {
+        "make": "ROSENBAUER",
+        "model": "COMMERCIAL M2-106",
+        "year": 2020
+    },
+    {
+        "make": "ROSENBAUER",
+        "model": "WARRIOR",
+        "year": 2020
+    },
+    {
+        "make": "ROUSH CLEANTECH",
+        "model": "FORD E-350",
+        "year": 2020
+    },
+    {
+        "make": "ROUSH CLEANTECH",
+        "model": "FORD E-450",
+        "year": 2020
+    },
+    {
+        "make": "ROUSH CLEANTECH",
+        "model": "FORD F-450",
+        "year": 2020
+    },
+    {
+        "make": "ROUSH CLEANTECH",
+        "model": "FORD F-53",
+        "year": 2020
+    },
+    {
+        "make": "ROUSH CLEANTECH",
+        "model": "FORD F-550",
+        "year": 2020
+    },
+    {
+        "make": "ROUSH CLEANTECH",
+        "model": "FORD F-59",
+        "year": 2020
+    },
+    {
+        "make": "ROUSH CLEANTECH",
+        "model": "FORD F-650",
+        "year": 2020
+    },
+    {
+        "make": "ROUSH CLEANTECH",
+        "model": "FORD F-750",
+        "year": 2020
+    },
+    {
+        "make": "ROYAL ENFIELD",
+        "model": "CONTINENTAL GT 650",
+        "year": 2020
+    },
+    {
+        "make": "ROYAL ENFIELD",
+        "model": "INT 650",
+        "year": 2020
+    },
+    {
+        "make": "SAFARI CONDO",
+        "model": "ALTO",
+        "year": 2020
+    },
+    {
+        "make": "SCHWARZE",
+        "model": "A7 CNG STREET SWEEPER",
+        "year": 2020
+    },
+    {
+        "make": "SCHWARZE",
+        "model": "A8 CNG STREET SWEEPER",
+        "year": 2020
+    },
+    {
+        "make": "SCHWARZE",
+        "model": "A9 CNG STREET SWEEPER",
+        "year": 2020
+    },
+    {
+        "make": "SCHWARZE",
+        "model": "M6 AVALANCHE CNG",
+        "year": 2020
+    },
+    {
+        "make": "SCHWARZE",
+        "model": "M6 AVALANCHE STREET SWEEP",
+        "year": 2020
+    },
+    {
+        "make": "SEA ELECTRIC",
+        "model": "FORD F59",
+        "year": 2020
+    },
+    {
+        "make": "SEA ELECTRIC",
+        "model": "HINO 195",
+        "year": 2020
+    },
+    {
+        "make": "SEAGRAVE",
+        "model": "ATTACKER",
+        "year": 2020
+    },
+    {
+        "make": "SEAGRAVE",
+        "model": "CAPITAL",
+        "year": 2020
+    },
+    {
+        "make": "SEAGRAVE",
+        "model": "MARAUDER",
+        "year": 2020
+    },
+    {
+        "make": "SERENITY",
+        "model": "S24CB",
+        "year": 2020
+    },
+    {
+        "make": "SETRA",
+        "model": "S417",
+        "year": 2020
+    },
+    {
+        "make": "SETRA",
+        "model": "S417 TC",
+        "year": 2020
+    },
+    {
+        "make": "SHADOW",
+        "model": "LIVING QUARTER",
+        "year": 2020
+    },
+    {
+        "make": "SHASTA",
+        "model": "PHOENIX",
+        "year": 2020
+    },
+    {
+        "make": "SHOWHAULER",
+        "model": "GARAGE COACH",
+        "year": 2020
+    },
+    {
+        "make": "SHOWHAULER",
+        "model": "MOTORHOME",
+        "year": 2020
+    },
+    {
+        "make": "SHOWHAULER",
+        "model": "TOTER COACH",
+        "year": 2020
+    },
+    {
+        "make": "SKEETER",
+        "model": "BOAT TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "SMC",
+        "model": "LARAMIE",
+        "year": 2020
+    },
+    {
+        "make": "SMEAL",
+        "model": "AERIAL",
+        "year": 2020
+    },
+    {
+        "make": "SMEAL",
+        "model": "PUMPER",
+        "year": 2020
+    },
+    {
+        "make": "SPACE CRAFT",
+        "model": "FIFTH WHEEL",
+        "year": 2020
+    },
+    {
+        "make": "SPACE CRAFT",
+        "model": "SEMI TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "SPACE CRAFT",
+        "model": "TRAVEL TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "SPARTAN",
+        "model": "K1",
+        "year": 2020
+    },
+    {
+        "make": "SPARTAN",
+        "model": "K3",
+        "year": 2020
+    },
+    {
+        "make": "SPARTAN",
+        "model": "K4",
+        "year": 2020
+    },
+    {
+        "make": "SPARTAN",
+        "model": "METROSTAR",
+        "year": 2020
+    },
+    {
+        "make": "SPARTAN FIRE",
+        "model": "GLADIATOR",
+        "year": 2020
+    },
+    {
+        "make": "SPARTAN FIRE",
+        "model": "LADDER TOWER APPARATUS",
+        "year": 2020
+    },
+    {
+        "make": "SPARTAN FIRE",
+        "model": "METROSTAR",
+        "year": 2020
+    },
+    {
+        "make": "SPARTAN FIRE",
+        "model": "S-180 PUMPER",
+        "year": 2020
+    },
+    {
+        "make": "SPARTAN FIRE",
+        "model": "STAR SERIES",
+        "year": 2020
+    },
+    {
+        "make": "SPARTAN FIRE",
+        "model": "UST BODY",
+        "year": 2020
+    },
+    {
+        "make": "SPENCER",
+        "model": "PUMPER",
+        "year": 2020
+    },
+    {
+        "make": "STARCRAFT BUS",
+        "model": "ALLSTAR",
+        "year": 2020
+    },
+    {
+        "make": "STARCRAFT BUS",
+        "model": "PRODIGY",
+        "year": 2020
+    },
+    {
+        "make": "STARCRAFT BUS",
+        "model": "QUEST",
+        "year": 2020
+    },
+    {
+        "make": "STARCRAFT BUS",
+        "model": "SENATOR II",
+        "year": 2020
+    },
+    {
+        "make": "STARCRAFT RV FW",
+        "model": "TELLURIDE",
+        "year": 2020
+    },
+    {
+        "make": "STARCRAFT RV TT",
+        "model": "AUTUMN RIDGE",
+        "year": 2020
+    },
+    {
+        "make": "STARCRAFT RV TT",
+        "model": "AUTUMN RIDGE OUTFITTER",
+        "year": 2020
+    },
+    {
+        "make": "STARCRAFT RV TT",
+        "model": "GPS",
+        "year": 2020
+    },
+    {
+        "make": "STARCRAFT RV TT",
+        "model": "LAUNCH OUTFITTER",
+        "year": 2020
+    },
+    {
+        "make": "STARCRAFT RV TT",
+        "model": "MOSSY OAK",
+        "year": 2020
+    },
+    {
+        "make": "STARCRAFT RV TT",
+        "model": "MOSSY OAK LITE",
+        "year": 2020
+    },
+    {
+        "make": "STARCRAFT RV TT",
+        "model": "MOSSY OAK ULTRA LITE",
+        "year": 2020
+    },
+    {
+        "make": "STARCRAFT RV TT",
+        "model": "SUPER LITE",
+        "year": 2020
+    },
+    {
+        "make": "STARTRANS",
+        "model": "PS2",
+        "year": 2020
+    },
+    {
+        "make": "STE",
+        "model": "WURL TURNER",
+        "year": 2020
+    },
+    {
+        "make": "SUBARU",
+        "model": "CROSSTREK HYBRID",
+        "year": 2020
+    },
+    {
+        "make": "SUMMIT BODYWORKS",
+        "model": "FORD TRANSIT 350",
+        "year": 2020
+    },
+    {
+        "make": "SUPREME",
+        "model": "DRY FREIGHT BODY",
+        "year": 2020
+    },
+    {
+        "make": "SUTPHEN",
+        "model": "FIRE TRUCK",
+        "year": 2020
+    },
+    {
+        "make": "SUZUKI",
+        "model": "BURGMAN 200",
+        "year": 2020
+    },
+    {
+        "make": "SUZUKI",
+        "model": "GSX-S1000",
+        "year": 2020
+    },
+    {
+        "make": "SUZUKI",
+        "model": "V-STROM 1050",
+        "year": 2020
+    },
+    {
+        "make": "SVI TRUCKS",
+        "model": "RESCUE TRUCK",
+        "year": 2020
+    },
+    {
+        "make": "SVI TRUCKS",
+        "model": "SVI TRUCKS",
+        "year": 2020
+    },
+    {
+        "make": "TEMP AIR",
+        "model": "EBB-60",
+        "year": 2020
+    },
+    {
+        "make": "TEMSA",
+        "model": "TS35C",
+        "year": 2020
+    },
+    {
+        "make": "TEMSA",
+        "model": "TS35E",
+        "year": 2020
+    },
+    {
+        "make": "TEMSA",
+        "model": "TS45",
+        "year": 2020
+    },
+    {
+        "make": "TEREX",
+        "model": "C4000",
+        "year": 2020
+    },
+    {
+        "make": "TEREX",
+        "model": "C5000",
+        "year": 2020
+    },
+    {
+        "make": "TEREX",
+        "model": "C6000",
+        "year": 2020
+    },
+    {
+        "make": "TEREX",
+        "model": "GENERAL 65",
+        "year": 2020
+    },
+    {
+        "make": "TEREX",
+        "model": "GENERAL 80",
+        "year": 2020
+    },
+    {
+        "make": "TEREX",
+        "model": "GENERAL 95",
+        "year": 2020
+    },
+    {
+        "make": "TEREX",
+        "model": "OM",
+        "year": 2020
+    },
+    {
+        "make": "TEREX",
+        "model": "OPTIMA HRX",
+        "year": 2020
+    },
+    {
+        "make": "TEREX",
+        "model": "OPTIMA TCX",
+        "year": 2020
+    },
+    {
+        "make": "TEREX",
+        "model": "TL",
+        "year": 2020
+    },
+    {
+        "make": "TEREX",
+        "model": "TL100",
+        "year": 2020
+    },
+    {
+        "make": "TEREX",
+        "model": "TL80",
+        "year": 2020
+    },
+    {
+        "make": "TEREX",
+        "model": "TL80/112",
+        "year": 2020
+    },
+    {
+        "make": "TEREX",
+        "model": "TM-SERIES",
+        "year": 2020
+    },
+    {
+        "make": "TEREX",
+        "model": "XT PRO",
+        "year": 2020
+    },
+    {
+        "make": "TEREX ADVANCE",
+        "model": "FD4000",
+        "year": 2020
+    },
+    {
+        "make": "TEREX ADVANCE",
+        "model": "FD5000GL",
+        "year": 2020
+    },
+    {
+        "make": "TEREX ADVANCE",
+        "model": "FD7000B",
+        "year": 2020
+    },
+    {
+        "make": "TEREX ADVANCE",
+        "model": "FDC300",
+        "year": 2020
+    },
+    {
+        "make": "TEREX ADVANCE",
+        "model": "FRONT DISCHARGE MIXER",
+        "year": 2020
+    },
+    {
+        "make": "TESLA",
+        "model": "MODEL S",
+        "year": 2020
+    },
+    {
+        "make": "TESLA",
+        "model": "MODEL X",
+        "year": 2020
+    },
+    {
+        "make": "THOMAS BUILT BUSES",
+        "model": "MINOTOUR",
+        "year": 2020
+    },
+    {
+        "make": "THOMAS BUILT BUSES",
+        "model": "MINOTOUR DRW",
+        "year": 2020
+    },
+    {
+        "make": "THOMAS BUILT BUSES",
+        "model": "MINOTOUR SRW",
+        "year": 2020
+    },
+    {
+        "make": "THOMAS BUILT BUSES",
+        "model": "SAF-T-LINER C2 JOULEY",
+        "year": 2020
+    },
+    {
+        "make": "THOMAS BUILT BUSES",
+        "model": "SAF-T-LINER EFX",
+        "year": 2020
+    },
+    {
+        "make": "THOMAS BUILT BUSES",
+        "model": "SAF-T-LINER HDX",
+        "year": 2020
+    },
+    {
+        "make": "THOR",
+        "model": "DAYBREAK",
+        "year": 2020
+    },
+    {
+        "make": "THOR",
+        "model": "SEQUENCE",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "ACE",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "CHATEAU",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "CHATEAU CITATION",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "CITATION",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "COMPASS",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "DAYBREAK",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "DELANO",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "FOUR WINDS SIESTA",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "GEMINI",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "HURRICANE",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "MAJESTIC",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "OUTLAW",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "PALAZZO",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "QUANTUM",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT CHATEAU",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT FOUR WINDS",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT MAGNITUDE",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT MIRAMAR",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT OMNI",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT OUTLAW",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT PALAZZO",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT QUANTUM",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT SYNERGY",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "SEQUENCE",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "SIESTA",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "SYNERGY",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "TELLARO",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "TIBURON",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "TUSCANY",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "VEGAS",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "VENETIAN",
+        "year": 2020
+    },
+    {
+        "make": "THOR MOTOR COACH",
+        "model": "WINDSPORT",
+        "year": 2020
+    },
+    {
+        "make": "TICO",
+        "model": "PRO SPOTTER TANDEM",
+        "year": 2020
+    },
+    {
+        "make": "TIFFIN",
+        "model": "ALLEGRO BREEZE",
+        "year": 2020
+    },
+    {
+        "make": "TIFFIN",
+        "model": "ALLEGRO OPEN ROAD",
+        "year": 2020
+    },
+    {
+        "make": "TIFFIN",
+        "model": "ZEPHYR",
+        "year": 2020
+    },
+    {
+        "make": "TIGER",
+        "model": "BENGAL TX",
+        "year": 2020
+    },
+    {
+        "make": "TITAN BUS",
+        "model": "CHEVROLET EXPRESS 3500",
+        "year": 2020
+    },
+    {
+        "make": "TITAN BUS",
+        "model": "DRW",
+        "year": 2020
+    },
+    {
+        "make": "TITAN BUS",
+        "model": "SRW",
+        "year": 2020
+    },
+    {
+        "make": "TOR",
+        "model": "DR-106100",
+        "year": 2020
+    },
+    {
+        "make": "TORO",
+        "model": "LOG SPLITTER",
+        "year": 2020
+    },
+    {
+        "make": "TOYOTA",
+        "model": "COROLLA HATCHBACK",
+        "year": 2020
+    },
+    {
+        "make": "TOYOTA",
+        "model": "PRIUS PRIME",
+        "year": 2020
+    },
+    {
+        "make": "TOYOTA",
+        "model": "RAV4",
+        "year": 2020
+    },
+    {
+        "make": "TOYOTA",
+        "model": "RAV4 HYBRID",
+        "year": 2020
+    },
+    {
+        "make": "TOYOTA",
+        "model": "SEQUOIA",
+        "year": 2020
+    },
+    {
+        "make": "TOYOTA",
+        "model": "SIENNA",
+        "year": 2020
+    },
+    {
+        "make": "TOYOTA",
+        "model": "SUPRA",
+        "year": 2020
+    },
+    {
+        "make": "TOYOTA",
+        "model": "TACOMA",
+        "year": 2020
+    },
+    {
+        "make": "TOYOTA",
+        "model": "TUNDRA",
+        "year": 2020
+    },
+    {
+        "make": "TOYOTA",
+        "model": "YARIS",
+        "year": 2020
+    },
+    {
+        "make": "TRAIL KING",
+        "model": "AACS",
+        "year": 2020
+    },
+    {
+        "make": "TRAIL KING",
+        "model": "AB",
+        "year": 2020
+    },
+    {
+        "make": "TRAIL KING",
+        "model": "AB EXT",
+        "year": 2020
+    },
+    {
+        "make": "TRAIL KING",
+        "model": "ACS",
+        "year": 2020
+    },
+    {
+        "make": "TRAIL KING",
+        "model": "TKAHG",
+        "year": 2020
+    },
+    {
+        "make": "TRAIL KING",
+        "model": "TKAMG",
+        "year": 2020
+    },
+    {
+        "make": "TRAIL KING",
+        "model": "TKFA",
+        "year": 2020
+    },
+    {
+        "make": "TRAIL KING",
+        "model": "TKHDG",
+        "year": 2020
+    },
+    {
+        "make": "TRAIL KING",
+        "model": "TKHG",
+        "year": 2020
+    },
+    {
+        "make": "TRAIL KING",
+        "model": "TKHT",
+        "year": 2020
+    },
+    {
+        "make": "TRAIL KING",
+        "model": "TKLPSD",
+        "year": 2020
+    },
+    {
+        "make": "TRAIL KING",
+        "model": "TKMB",
+        "year": 2020
+    },
+    {
+        "make": "TRAIL KING",
+        "model": "TKMG",
+        "year": 2020
+    },
+    {
+        "make": "TRAIL KING",
+        "model": "TKOLB",
+        "year": 2020
+    },
+    {
+        "make": "TRAIL KING",
+        "model": "TKPA",
+        "year": 2020
+    },
+    {
+        "make": "TRAILS WEST",
+        "model": "CLASSIC",
+        "year": 2020
+    },
+    {
+        "make": "TRAILS WEST",
+        "model": "FREERIDE",
+        "year": 2020
+    },
+    {
+        "make": "TRAILS WEST",
+        "model": "SANTA FE",
+        "year": 2020
+    },
+    {
+        "make": "TRAILS WEST",
+        "model": "SIERRA",
+        "year": 2020
+    },
+    {
+        "make": "TRAILSTAR",
+        "model": "BOAT TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "TRANS TECH",
+        "model": "CST",
+        "year": 2020
+    },
+    {
+        "make": "TRANS TECH",
+        "model": "CSTFLR",
+        "year": 2020
+    },
+    {
+        "make": "TRANS TECH",
+        "model": "ROADSTAR",
+        "year": 2020
+    },
+    {
+        "make": "TRANS TECH",
+        "model": "SST",
+        "year": 2020
+    },
+    {
+        "make": "TRANS TECH",
+        "model": "SSTFLR",
+        "year": 2020
+    },
+    {
+        "make": "TRANS TECH",
+        "model": "ST AERO",
+        "year": 2020
+    },
+    {
+        "make": "TRANSCRAFT",
+        "model": "PLATFORM TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "TREMCAR",
+        "model": "406 SEMI-TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "TREMCAR",
+        "model": "407 SEMI-TRAILER",
+        "year": 2020
+    },
+    {
+        "make": "TRIPLE E",
+        "model": "SERENITY",
+        "year": 2020
+    },
+    {
+        "make": "TRIUMPH",
+        "model": "ROCKET 3 GT",
+        "year": 2020
+    },
+    {
+        "make": "TRIUMPH",
+        "model": "ROCKET 3 R",
+        "year": 2020
+    },
+    {
+        "make": "TRIUMPH",
+        "model": "SPEED TRIPLE S",
+        "year": 2020
+    },
+    {
+        "make": "TRIUMPH",
+        "model": "SPEED TWIN",
+        "year": 2020
+    },
+    {
+        "make": "TRIUMPH",
+        "model": "STREET SCRAMBLER",
+        "year": 2020
+    },
+    {
+        "make": "TRIUMPH",
+        "model": "STREET TRIPLE RS",
+        "year": 2020
+    },
+    {
+        "make": "TRIUMPH",
+        "model": "STREET TWIN",
+        "year": 2020
+    },
+    {
+        "make": "TRIUMPH",
+        "model": "THRUXTON TFC",
+        "year": 2020
+    },
+    {
+        "make": "TRIUMPH",
+        "model": "TIGER 1200 ALPINE EDITION",
+        "year": 2020
+    },
+    {
+        "make": "TRIUMPH",
+        "model": "TIGER 1200 DESERT EDITION",
+        "year": 2020
+    },
+    {
+        "make": "TRIUMPH",
+        "model": "TIGER 1200 XCA",
+        "year": 2020
+    },
+    {
+        "make": "TRIUMPH",
+        "model": "TIGER 1200 XCX",
+        "year": 2020
+    },
+    {
+        "make": "TRIUMPH",
+        "model": "TIGER 900 GT",
+        "year": 2020
+    },
+    {
+        "make": "TRIUMPH",
+        "model": "TIGER 900 GT LOW",
+        "year": 2020
+    },
+    {
+        "make": "TRIUMPH",
+        "model": "TIGER 900 GT PRO",
+        "year": 2020
+    },
+    {
+        "make": "TRIUMPH",
+        "model": "TIGER 900 RALLY",
+        "year": 2020
+    },
+    {
+        "make": "TRIUMPH",
+        "model": "TIGER 900 RALLY PRO",
+        "year": 2020
+    },
+    {
+        "make": "TROPOS",
+        "model": "ABLE",
+        "year": 2020
+    },
+    {
+        "make": "TUSCANY MOTOR CO",
+        "model": "CHEVROLET SILVERADO 1500",
+        "year": 2020
+    },
+    {
+        "make": "TUSCANY MOTOR CO",
+        "model": "GMC SIERRA 1500",
+        "year": 2020
+    },
+    {
+        "make": "UNITY",
+        "model": "U24CB",
+        "year": 2020
+    },
+    {
+        "make": "UNITY",
+        "model": "U24FX",
+        "year": 2020
+    },
+    {
+        "make": "UNITY",
+        "model": "U24IB",
+        "year": 2020
+    },
+    {
+        "make": "UNITY",
+        "model": "U24MB",
+        "year": 2020
+    },
+    {
+        "make": "UNITY",
+        "model": "U24RL",
+        "year": 2020
+    },
+    {
+        "make": "UNITY",
+        "model": "U24TB",
+        "year": 2020
+    },
+    {
+        "make": "US CARGO",
+        "model": "TRAIL & SPORT",
+        "year": 2020
+    },
+    {
+        "make": "UTILIMASTER",
+        "model": "METRIS",
+        "year": 2020
+    },
+    {
+        "make": "UTILIMASTER",
+        "model": "TRUCK BODY",
+        "year": 2020
+    },
+    {
+        "make": "UTILIMASTER",
+        "model": "UPFIT",
+        "year": 2020
+    },
+    {
+        "make": "UTILIMASTER",
+        "model": "WALK-IN VAN",
+        "year": 2020
+    },
+    {
+        "make": "UTILITY BODYWERKS",
+        "model": "RAM 4500",
+        "year": 2020
+    },
+    {
+        "make": "UTILITY BODYWERKS",
+        "model": "RAM 5500",
+        "year": 2020
+    },
+    {
+        "make": "UTILITY TRAILER",
+        "model": "VS2DC",
+        "year": 2020
+    },
+    {
+        "make": "UTILITY TRAILER",
+        "model": "VS2DX",
+        "year": 2020
+    },
+    {
+        "make": "UTILITY TRAILER",
+        "model": "VS3DX",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "AIRSDT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "CS 1270 GT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "CS 1270 SGT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "CS 1273 GT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "CS 500 DT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "CS 570 GT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "CS 573 GT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "CS 800 DT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "CS 800 GT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "CS 870 GT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "CS 873 GT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "CV 1273 GT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "CV 1273 SGT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "CVGT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "CVGTLC",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "CVSGT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "HTV 373 PTO",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "HTV 573 PTO",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "HTV 873 PTO",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "JTV 873 PTO",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "LP 1273 XDT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "LP 873 SGT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "LP 873 XDT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "LP MINI 373 DT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "LP MINI 373 GT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "LPSDT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "LPSGT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "LPXDT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "MC 533 SDT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "MC 535",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "MC 555 SDT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "MC 573 SDT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "MC 833 SDT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "MC 835 SDT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "MC 855 SDT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "MC 873 SDT",
+        "year": 2020
+    },
+    {
+        "make": "VAC-TRON",
+        "model": "MINICOMBO",
+        "year": 2020
+    },
+    {
+        "make": "VACTOR",
+        "model": "2100I",
+        "year": 2020
+    },
+    {
+        "make": "VAN HOOL",
+        "model": "CX35",
+        "year": 2020
+    },
+    {
+        "make": "VAN HOOL",
+        "model": "CX45",
+        "year": 2020
+    },
+    {
+        "make": "VAN HOOL",
+        "model": "TDX25",
+        "year": 2020
+    },
+    {
+        "make": "VAN HOOL",
+        "model": "TX45",
+        "year": 2020
+    },
+    {
+        "make": "VANCRAFT",
+        "model": "LWB",
+        "year": 2020
+    },
+    {
+        "make": "VANCRAFT",
+        "model": "SWB",
+        "year": 2020
+    },
+    {
+        "make": "VANLEIGH",
+        "model": "VILANO",
+        "year": 2020
+    },
+    {
+        "make": "VERMEER",
+        "model": "AX19",
+        "year": 2020
+    },
+    {
+        "make": "VERMEER",
+        "model": "BC1000XL",
+        "year": 2020
+    },
+    {
+        "make": "VERMEER",
+        "model": "BC1200XL",
+        "year": 2020
+    },
+    {
+        "make": "VERMEER",
+        "model": "BC1500",
+        "year": 2020
+    },
+    {
+        "make": "VERMEER",
+        "model": "BC1800XL",
+        "year": 2020
+    },
+    {
+        "make": "VERMEER",
+        "model": "BC900XL",
+        "year": 2020
+    },
+    {
+        "make": "VERMEER",
+        "model": "LPSDT",
+        "year": 2020
+    },
+    {
+        "make": "VERMEER",
+        "model": "LPSGT",
+        "year": 2020
+    },
+    {
+        "make": "VERMEER",
+        "model": "LPXDT",
+        "year": 2020
+    },
+    {
+        "make": "VERMEER",
+        "model": "VACUUM EXCAVATOR",
+        "year": 2020
+    },
+    {
+        "make": "VESPA",
+        "model": "GTS 300",
+        "year": 2020
+    },
+    {
+        "make": "VESPA",
+        "model": "GTS 300 HPE",
+        "year": 2020
+    },
+    {
+        "make": "VESPA",
+        "model": "GTV 300",
+        "year": 2020
+    },
+    {
+        "make": "VICINITY",
+        "model": "VI38",
+        "year": 2020
+    },
+    {
+        "make": "VIKING TOWABLE",
+        "model": "VWT262BHS",
+        "year": 2020
+    },
+    {
+        "make": "VIKING TOWABLE",
+        "model": "VWT26SBHSAGA",
+        "year": 2020
+    },
+    {
+        "make": "VOLKSWAGEN",
+        "model": "GTI",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO",
+        "model": "S60",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO",
+        "model": "S60L",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO",
+        "model": "S60PHEV",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO",
+        "model": "S90",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO",
+        "model": "S90PHEV",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO",
+        "model": "V60",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO",
+        "model": "V60PHEV",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO",
+        "model": "V90",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO",
+        "model": "V90CC",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO",
+        "model": "VAH",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO",
+        "model": "VHD",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO",
+        "model": "VN",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO",
+        "model": "VNL",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO",
+        "model": "VNR",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO",
+        "model": "VNRE (ELECTRIC)",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO",
+        "model": "VNX",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO",
+        "model": "XC40",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO",
+        "model": "XC60",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO",
+        "model": "XC60PHEV",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO",
+        "model": "XC90",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO",
+        "model": "XC90PHEV",
+        "year": 2020
+    },
+    {
+        "make": "VOLVO BUS",
+        "model": "9700",
+        "year": 2020
+    },
+    {
+        "make": "WABASH NATIONAL",
+        "model": "RFALHSA",
+        "year": 2020
+    },
+    {
+        "make": "WABASH NATIONAL",
+        "model": "VAN",
+        "year": 2020
+    },
+    {
+        "make": "WAYFARER",
+        "model": "WAYFARER",
+        "year": 2020
+    },
+    {
+        "make": "WESTERN STAR",
+        "model": "47X",
+        "year": 2020
+    },
+    {
+        "make": "WESTERN STAR",
+        "model": "49X",
+        "year": 2020
+    },
+    {
+        "make": "WESTERN STAR",
+        "model": "WJ121",
+        "year": 2020
+    },
+    {
+        "make": "WHEELED COACH",
+        "model": "TYPE I",
+        "year": 2020
+    },
+    {
+        "make": "WHEELED COACH",
+        "model": "TYPE III",
+        "year": 2020
+    },
+    {
+        "make": "WHEELED COACH",
+        "model": "TYPE IX",
+        "year": 2020
+    },
+    {
+        "make": "WILSON",
+        "model": "SILVERSTAR",
+        "year": 2020
+    },
+    {
+        "make": "WILSON",
+        "model": "STOCKMASTER",
+        "year": 2020
+    },
+    {
+        "make": "WINNEBAGO",
+        "model": "COMMERCIAL VEHICLE",
+        "year": 2020
+    },
+    {
+        "make": "WINNEBAGO",
+        "model": "ERA",
+        "year": 2020
+    },
+    {
+        "make": "WINNEBAGO",
+        "model": "INTENT",
+        "year": 2020
+    },
+    {
+        "make": "WINNEBAGO",
+        "model": "MINNIE",
+        "year": 2020
+    },
+    {
+        "make": "WINNEBAGO",
+        "model": "MINNIE PLUS5",
+        "year": 2020
+    },
+    {
+        "make": "WINNEBAGO",
+        "model": "PORTO",
+        "year": 2020
+    },
+    {
+        "make": "WINNEBAGO",
+        "model": "SHELL",
+        "year": 2020
+    },
+    {
+        "make": "WINNEBAGO",
+        "model": "SOLIS",
+        "year": 2020
+    },
+    {
+        "make": "WINNEBAGO",
+        "model": "SPIRIT",
+        "year": 2020
+    },
+    {
+        "make": "WINNEBAGO",
+        "model": "SUNSTAR",
+        "year": 2020
+    },
+    {
+        "make": "WINNEBAGO",
+        "model": "TRAVATO",
+        "year": 2020
+    },
+    {
+        "make": "WINNEBAGO",
+        "model": "VIEW",
+        "year": 2020
+    },
+    {
+        "make": "WINNEBAGO",
+        "model": "VISTA",
+        "year": 2020
+    },
+    {
+        "make": "WINNEBAGO",
+        "model": "VITA",
+        "year": 2020
+    },
+    {
+        "make": "WONDER",
+        "model": "W24FTB",
+        "year": 2020
+    },
+    {
+        "make": "WONDER",
+        "model": "W24MB",
+        "year": 2020
+    },
+    {
+        "make": "WONDER",
+        "model": "W24RTB",
+        "year": 2020
+    },
+    {
+        "make": "WORKHORSE MOTOR WORKS",
+        "model": "C1000M",
+        "year": 2020
+    },
+    {
+        "make": "WORKHORSE MOTOR WORKS",
+        "model": "C1000S",
+        "year": 2020
+    },
+    {
+        "make": "WORKHORSE MOTOR WORKS",
+        "model": "C650",
+        "year": 2020
+    },
+    {
+        "make": "XTREME OUTDOORS",
+        "model": "LITTLE GUY MINI MAX",
+        "year": 2020
+    },
+    {
+        "make": "YAMAHA",
+        "model": "BOLT R-SPEC XVS950",
+        "year": 2020
+    },
+    {
+        "make": "YAMAHA",
+        "model": "CZD300",
+        "year": 2020
+    },
+    {
+        "make": "YAMAHA",
+        "model": "FJR1300",
+        "year": 2020
+    },
+    {
+        "make": "YAMAHA",
+        "model": "MT-03",
+        "year": 2020
+    },
+    {
+        "make": "YAMAHA",
+        "model": "MT-10",
+        "year": 2020
+    },
+    {
+        "make": "YAMAHA",
+        "model": "SMAX",
+        "year": 2020
+    },
+    {
+        "make": "YAMAHA",
+        "model": "STAR VENTURE",
+        "year": 2020
+    },
+    {
+        "make": "YAMAHA",
+        "model": "SUPER TENERE",
+        "year": 2020
+    },
+    {
+        "make": "YAMAHA",
+        "model": "TRACER 900",
+        "year": 2020
+    },
+    {
+        "make": "YAMAHA",
+        "model": "XMAX",
+        "year": 2020
+    },
+    {
+        "make": "YAMAHA",
+        "model": "YZF-R3",
+        "year": 2020
+    },
+    {
+        "make": "YETTI",
+        "model": "ANGLER",
+        "year": 2020
+    },
+    {
+        "make": "YETTI",
+        "model": "GRAND ESCAPE",
+        "year": 2020
+    },
+    {
+        "make": "YETTI",
+        "model": "TRAXX",
+        "year": 2020
+    }
+]

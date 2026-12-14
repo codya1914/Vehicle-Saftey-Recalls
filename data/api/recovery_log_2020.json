@@ -1,0 +1,1296 @@
+[
+    {
+        "year": 2020,
+        "make": "AIRSTREAM",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "MERCEDES-BENZ SPRINTER"
+    },
+    {
+        "year": 2020,
+        "make": "AMERICAN COACH",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "AMERICAN DREAM"
+    },
+    {
+        "year": 2020,
+        "make": "AUDI",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "A3 CABRIOLET"
+    },
+    {
+        "year": 2020,
+        "make": "AUDI",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "A3 ETRON"
+    },
+    {
+        "year": 2020,
+        "make": "AUDI",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "A5 SPORTBACK"
+    },
+    {
+        "year": 2020,
+        "make": "AUDI",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "A6 (WITH REAR SEAT SABS)"
+    },
+    {
+        "year": 2020,
+        "make": "AUDI",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "A7 (WITH REAR SEAT SABS)"
+    },
+    {
+        "year": 2020,
+        "make": "AUDI",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "A7 PHEV"
+    },
+    {
+        "year": 2020,
+        "make": "AUDI",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "A8L"
+    },
+    {
+        "year": 2020,
+        "make": "AUTOCAR",
+        "status": "no_models",
+        "returned": 0
+    },
+    {
+        "year": 2020,
+        "make": "BENTLEY",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "FLYING SPUR W12"
+    },
+    {
+        "year": 2020,
+        "make": "BLUE BIRD",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "ALL AMERICAN SCHOOL BUS"
+    },
+    {
+        "year": 2020,
+        "make": "BMW",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "2 SERIES"
+    },
+    {
+        "year": 2020,
+        "make": "BMW",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "2 SERIES GRAN"
+    },
+    {
+        "year": 2020,
+        "make": "BMW",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "3 SERIES"
+    },
+    {
+        "year": 2020,
+        "make": "BMW",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "4 SERIES"
+    },
+    {
+        "year": 2020,
+        "make": "BMW",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "4 SERIES GRAN"
+    },
+    {
+        "year": 2020,
+        "make": "BMW",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "5 SERIES"
+    },
+    {
+        "year": 2020,
+        "make": "BUICK",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "ENVISION"
+    },
+    {
+        "year": 2020,
+        "make": "BUICK",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "REGAL TOURX"
+    },
+    {
+        "year": 2020,
+        "make": "CADILLAC",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "CT5-V"
+    },
+    {
+        "year": 2020,
+        "make": "CADILLAC",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "CT6-V"
+    },
+    {
+        "year": 2020,
+        "make": "CAN-AM",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "COMMANDER"
+    },
+    {
+        "year": 2020,
+        "make": "CAN-AM",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "SPYDER F3"
+    },
+    {
+        "year": 2020,
+        "make": "CHEVROLET",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "CAMARO SS"
+    },
+    {
+        "year": 2020,
+        "make": "CHEVROLET",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "CAMARO ZL1"
+    },
+    {
+        "year": 2020,
+        "make": "CHEVROLET",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "COLORADO"
+    },
+    {
+        "year": 2020,
+        "make": "COACH HOUSE",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "PLATINUM III"
+    },
+    {
+        "year": 2020,
+        "make": "COACHMEN",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "APEX"
+    },
+    {
+        "year": 2020,
+        "make": "COACHMEN",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "ENCORE"
+    },
+    {
+        "year": 2020,
+        "make": "COACHMEN",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "FREEDOM EXPRESS"
+    },
+    {
+        "year": 2020,
+        "make": "DODGE",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "CHALLENGER SRT"
+    },
+    {
+        "year": 2020,
+        "make": "DODGE",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "CHARGER PURSUIT"
+    },
+    {
+        "year": 2020,
+        "make": "DODGE",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "CHARGER SRT"
+    },
+    {
+        "year": 2020,
+        "make": "DODGE",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "DURANGO SRT"
+    },
+    {
+        "year": 2020,
+        "make": "DRV",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "FULL HOUSE"
+    },
+    {
+        "year": 2020,
+        "make": "DUCATI",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "DIAVEL"
+    },
+    {
+        "year": 2020,
+        "make": "DUCATI",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "MULTISTRADA"
+    },
+    {
+        "year": 2020,
+        "make": "DUCATI",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "PANIGALE"
+    },
+    {
+        "year": 2020,
+        "make": "DUTCHMEN",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "ASTORIA"
+    },
+    {
+        "year": 2020,
+        "make": "ESCAPE",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "ESCAPE"
+    },
+    {
+        "year": 2020,
+        "make": "FORD",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "E-350"
+    },
+    {
+        "year": 2020,
+        "make": "FORD",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "ESCAPE HEV"
+    },
+    {
+        "year": 2020,
+        "make": "FORD",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "EXPEDITION EL"
+    },
+    {
+        "year": 2020,
+        "make": "FOREST RIVER",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "AVENGER"
+    },
+    {
+        "year": 2020,
+        "make": "FOREST RIVER",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "CHEROKEE GREY WOLF"
+    },
+    {
+        "year": 2020,
+        "make": "FOREST RIVER",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "DYNAMAX"
+    },
+    {
+        "year": 2020,
+        "make": "FREIGHTLINER",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "SPRINTER 2500 12 PASSENGER VAN"
+    },
+    {
+        "year": 2020,
+        "make": "FREIGHTLINER",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "SPRINTER 2500 15 PASSENGER VAN"
+    },
+    {
+        "year": 2020,
+        "make": "FREIGHTLINER",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "SPRINTER 2500 CARGO VAN"
+    },
+    {
+        "year": 2020,
+        "make": "GENESIS",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "G80 SPORT"
+    },
+    {
+        "year": 2020,
+        "make": "GENESIS SUPREME",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "FIFTH WHEEL"
+    },
+    {
+        "year": 2020,
+        "make": "GMC",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "CANYON"
+    },
+    {
+        "year": 2020,
+        "make": "GULF STREAM",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "VISTA CRUISER"
+    },
+    {
+        "year": 2020,
+        "make": "HARLEY-DAVIDSON",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "FLDE"
+    },
+    {
+        "year": 2020,
+        "make": "HINO",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "195"
+    },
+    {
+        "year": 2020,
+        "make": "HONDA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "CBF300"
+    },
+    {
+        "year": 2020,
+        "make": "HONDA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "CIVIC HATCH"
+    },
+    {
+        "year": 2020,
+        "make": "HONDA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "CIVIC HATCH TYPE-R"
+    },
+    {
+        "year": 2020,
+        "make": "HONDA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "CIVIC SI"
+    },
+    {
+        "year": 2020,
+        "make": "HONDA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "CLARITY ELECTRIC"
+    },
+    {
+        "year": 2020,
+        "make": "HONDA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "CLARITY PLUG-IN HYBRID"
+    },
+    {
+        "year": 2020,
+        "make": "HYUNDAI",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "ELANTRA GT"
+    },
+    {
+        "year": 2020,
+        "make": "HYUNDAI",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "IONIQ"
+    },
+    {
+        "year": 2020,
+        "make": "HYUNDAI",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "IONIQ HYBRID"
+    },
+    {
+        "year": 2020,
+        "make": "HYUNDAI",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "IONIQ PLUG-IN HYBRID"
+    },
+    {
+        "year": 2020,
+        "make": "INDIAN",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "CHIEFTAIN DARK HORSE"
+    },
+    {
+        "year": 2020,
+        "make": "INDIAN",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "SCOUT BOBBER"
+    },
+    {
+        "year": 2020,
+        "make": "INFINITI",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "Q50"
+    },
+    {
+        "year": 2020,
+        "make": "INTERNATIONAL MOTORS",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "CHEVY SILVERADO MEDIUM DUTY"
+    },
+    {
+        "year": 2020,
+        "make": "ISUZU",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "NPR"
+    },
+    {
+        "year": 2020,
+        "make": "JAGUAR",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "E-PACE"
+    },
+    {
+        "year": 2020,
+        "make": "JAGUAR",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "F- PACE"
+    },
+    {
+        "year": 2020,
+        "make": "JAGUAR",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "F-TYPE CONVERTIBLE"
+    },
+    {
+        "year": 2020,
+        "make": "JAYCO",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "ALL TRAVEL TRAILERS"
+    },
+    {
+        "year": 2020,
+        "make": "JEEP",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "GRAND CHEROKEE SRT"
+    },
+    {
+        "year": 2020,
+        "make": "JEEP",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "GRAND CHEROKEE TRACKHAWK"
+    },
+    {
+        "year": 2020,
+        "make": "JEEP",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "WRANGLER UNLIMITED"
+    },
+    {
+        "year": 2020,
+        "make": "JEEP",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "WRANGLER UNLIMITED DIESEL"
+    },
+    {
+        "year": 2020,
+        "make": "KAWASAKI",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "KLX230"
+    },
+    {
+        "year": 2020,
+        "make": "KEYSTONE",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "ASPEN TRAIL"
+    },
+    {
+        "year": 2020,
+        "make": "KEYSTONE",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "ATLAS"
+    },
+    {
+        "year": 2020,
+        "make": "KEYSTONE",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "KEYSTONE"
+    },
+    {
+        "year": 2020,
+        "make": "KIA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "FORTE"
+    },
+    {
+        "year": 2020,
+        "make": "KIA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "NIRO ELECTRIC"
+    },
+    {
+        "year": 2020,
+        "make": "KIA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "NIRO HYBRID"
+    },
+    {
+        "year": 2020,
+        "make": "KIA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "NIRO PLUG-IN HYBRID"
+    },
+    {
+        "year": 2020,
+        "make": "KIA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "OPTIMA"
+    },
+    {
+        "year": 2020,
+        "make": "KIA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "OPTIMA HYBRID"
+    },
+    {
+        "year": 2020,
+        "make": "KIA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "OPTIMA PLUG-IN HYBRID"
+    },
+    {
+        "year": 2020,
+        "make": "KTM",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "1090 ADVENTURE R"
+    },
+    {
+        "year": 2020,
+        "make": "KTM",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "1290 SUPER ADVENTURE S"
+    },
+    {
+        "year": 2020,
+        "make": "KTM",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "390 ADVENTURE"
+    },
+    {
+        "year": 2020,
+        "make": "LAND ROVER",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "RANGE ROVER EVOQUE (5 DOOR)"
+    },
+    {
+        "year": 2020,
+        "make": "LAND ROVER",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "RANGE ROVER LWB"
+    },
+    {
+        "year": 2020,
+        "make": "LAND ROVER",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "RANGE ROVER SWB"
+    },
+    {
+        "year": 2020,
+        "make": "LEXUS",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "ES 300H"
+    },
+    {
+        "year": 2020,
+        "make": "LEXUS",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "ES 350"
+    },
+    {
+        "year": 2020,
+        "make": "LEXUS",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "GX 460"
+    },
+    {
+        "year": 2020,
+        "make": "LEXUS",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "IS"
+    },
+    {
+        "year": 2020,
+        "make": "LEXUS",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "IS 300"
+    },
+    {
+        "year": 2020,
+        "make": "LEXUS",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "IS 350"
+    },
+    {
+        "year": 2020,
+        "make": "LEXUS",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "LC 500"
+    },
+    {
+        "year": 2020,
+        "make": "LGS INDUSTRIES",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "LOOK"
+    },
+    {
+        "year": 2020,
+        "make": "LINCOLN",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "AVIATOR PHEV"
+    },
+    {
+        "year": 2020,
+        "make": "LINCOLN",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "MKZ HEV"
+    },
+    {
+        "year": 2020,
+        "make": "LINCOLN",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "NAVIGATOR EL"
+    },
+    {
+        "year": 2020,
+        "make": "MAZDA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "CX-5"
+    },
+    {
+        "year": 2020,
+        "make": "MAZDA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "MAZDA6"
+    },
+    {
+        "year": 2020,
+        "make": "MERCEDES-BENZ",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "A-CLASS"
+    },
+    {
+        "year": 2020,
+        "make": "MERCEDES-BENZ",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "C-CLASS"
+    },
+    {
+        "year": 2020,
+        "make": "MERCEDES-BENZ",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "C-CLASS CABRIOLET"
+    },
+    {
+        "year": 2020,
+        "make": "MERCEDES-BENZ",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "CLA-CLASS"
+    },
+    {
+        "year": 2020,
+        "make": "MERCEDES-BENZ",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "CLS-CLASS"
+    },
+    {
+        "year": 2020,
+        "make": "MERCEDES-BENZ",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "E-CLASS"
+    },
+    {
+        "year": 2020,
+        "make": "MINI",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "COUNTRYMAN SE"
+    },
+    {
+        "year": 2020,
+        "make": "MITSUBISHI",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "ECLIPSE CROSS"
+    },
+    {
+        "year": 2020,
+        "make": "MITSUBISHI",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "MIRAGE"
+    },
+    {
+        "year": 2020,
+        "make": "MITSUBISHI",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "MIRAGE G4"
+    },
+    {
+        "year": 2020,
+        "make": "NISSAN",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "370Z"
+    },
+    {
+        "year": 2020,
+        "make": "NISSAN",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "FRONTIER CREW CAB"
+    },
+    {
+        "year": 2020,
+        "make": "NISSAN",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "FRONTIER KING CAB"
+    },
+    {
+        "year": 2020,
+        "make": "NISSAN",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "KICKS"
+    },
+    {
+        "year": 2020,
+        "make": "NISSAN",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "LEAF PLUS"
+    },
+    {
+        "year": 2020,
+        "make": "NISSAN",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "NV1500, NV2500, NV3500"
+    },
+    {
+        "year": 2020,
+        "make": "NISSAN",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "NV200 CARGO"
+    },
+    {
+        "year": 2020,
+        "make": "PALOMINO",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "COLUMBUS COMPASS"
+    },
+    {
+        "year": 2020,
+        "make": "PORSCHE",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "911 CARRERA 4"
+    },
+    {
+        "year": 2020,
+        "make": "PORSCHE",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "911 CARRERA 4 CABRIOLET"
+    },
+    {
+        "year": 2020,
+        "make": "PORSCHE",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "911 CARRERA 4S"
+    },
+    {
+        "year": 2020,
+        "make": "PORSCHE",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "911 CARRERA 4S CABRIOLET"
+    },
+    {
+        "year": 2020,
+        "make": "PORSCHE",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "911 CARRERA CABRIOLET"
+    },
+    {
+        "year": 2020,
+        "make": "PORSCHE",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "911 CARRERA S CABRIOLET"
+    },
+    {
+        "year": 2020,
+        "make": "RAM",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "1500 CLASSIC"
+    },
+    {
+        "year": 2020,
+        "make": "ROYAL ENFIELD",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "INT 650"
+    },
+    {
+        "year": 2020,
+        "make": "SUBARU",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "BRZ"
+    },
+    {
+        "year": 2020,
+        "make": "SUBARU",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "CROSSTREK"
+    },
+    {
+        "year": 2020,
+        "make": "SUBARU",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "FORESTER"
+    },
+    {
+        "year": 2020,
+        "make": "SUZUKI",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "V-STROM 1050"
+    },
+    {
+        "year": 2020,
+        "make": "TESLA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "MODEL S (ALL VARIANTS)"
+    },
+    {
+        "year": 2020,
+        "make": "TESLA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "MODEL X (ALL VARIANTS 5-SEAT)"
+    },
+    {
+        "year": 2020,
+        "make": "TESLA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "MODEL X (ALL VARIANTS 6-SEAT)"
+    },
+    {
+        "year": 2020,
+        "make": "TESLA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "MODEL X (ALL VARIANTS 7PSGR)"
+    },
+    {
+        "year": 2020,
+        "make": "TOYOTA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "86"
+    },
+    {
+        "year": 2020,
+        "make": "TOYOTA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "MIRAI"
+    },
+    {
+        "year": 2020,
+        "make": "TOYOTA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "PRIUS"
+    },
+    {
+        "year": 2020,
+        "make": "VOLKSWAGEN",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "ARTEON"
+    },
+    {
+        "year": 2020,
+        "make": "VOLKSWAGEN",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "GOLF GTI"
+    },
+    {
+        "year": 2020,
+        "make": "VOLKSWAGEN",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "JETTA GLI"
+    },
+    {
+        "year": 2020,
+        "make": "VOLVO",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "S60 T5"
+    },
+    {
+        "year": 2020,
+        "make": "VOLVO",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "S60 T6"
+    },
+    {
+        "year": 2020,
+        "make": "VOLVO",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "S60 T8"
+    },
+    {
+        "year": 2020,
+        "make": "VOLVO",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "S60 T8 POLESTAR ENGINEERED"
+    },
+    {
+        "year": 2020,
+        "make": "VOLVO",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "S90 T6"
+    },
+    {
+        "year": 2020,
+        "make": "VOLVO",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "S90 T8"
+    },
+    {
+        "year": 2020,
+        "make": "VOLVO",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "V60 CC T5"
+    },
+    {
+        "year": 2020,
+        "make": "VOLVO",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "V60 T5"
+    },
+    {
+        "year": 2020,
+        "make": "VOLVO",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "V60 T8 POLESTAR ENGINEERED"
+    },
+    {
+        "year": 2020,
+        "make": "VOLVO",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "V90 CC T6"
+    },
+    {
+        "year": 2020,
+        "make": "WINNEBAGO",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "BOLDT"
+    },
+    {
+        "year": 2020,
+        "make": "YAMAHA",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "STAR VENTURE"
+    },
+    {
+        "year": 2020,
+        "make": "ZERO",
+        "status": "no_matching_recalls",
+        "returned": 0,
+        "added": 0,
+        "model": "FX"
+    }
+]
