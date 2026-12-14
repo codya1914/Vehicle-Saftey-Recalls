@@ -1,98 +1,129 @@
-
 import requests
 import json
 import os
 import time
 
 BASE_URL = "https://api.nhtsa.gov"
+YEAR = 2020
 
 
-# Get all makes for a specific year
-def get_makes(year):
-    url = BASE_URL + "/products/vehicle/makes"
+# Send a request to the NHTSA API
+def get_data(endpoint, params):
 
-    response = requests.get(url, params={
-        "modelYear": year,
-        "issueType": "r"
-    }, timeout=30)
+    response = requests.get(
+        BASE_URL + endpoint,
+        params=params,
+        timeout=30
+    )
 
     response.raise_for_status()
 
     data = response.json()
 
+    # Make sure the response contains results
+    if "results" not in data or not isinstance(data["results"], list):
+        raise ValueError("Invalid API response")
+
     return data["results"]
 
 
-# Get all models for a specific make and year
-def get_models(year, make):
-    url = BASE_URL + "/products/vehicle/models"
+# Get all unique makes for a year
+def get_makes(year):
 
-    response = requests.get(url, params={
+    results = get_data("/products/vehicle/makes", {
+        "modelYear": year,
+        "issueType": "r"
+    })
+
+    return sorted({
+        vehicle["make"] for vehicle in results
+    })
+
+
+# Get all unique models for a make
+def get_models(year, make):
+
+    results = get_data("/products/vehicle/models", {
         "modelYear": year,
         "make": make,
         "issueType": "r"
-    }, timeout=30)
+    })
 
-    response.raise_for_status()
-
-    data = response.json()
-
-    return data["results"]
+    return sorted({
+        vehicle["model"] for vehicle in results
+    })
 
 
 # Get all recalls for a specific vehicle
 def get_recalls(year, make, model):
-    url = BASE_URL + "/recalls/recallsByVehicle"
 
-    response = requests.get(url, params={
+    return get_data("/recalls/recallsByVehicle", {
         "modelYear": year,
         "make": make,
         "model": model
-    }, timeout=30)
-
-    response.raise_for_status()
-
-    data = response.json()
-
-    return data["results"]
+    })
 
 
-# Collect and save recall data for an entire year
+# Save information into a JSON file
+def save_json(filename, data):
+
+    with open(filename, "w", encoding="utf-8") as file:
+        json.dump(data, file, indent=4)
+
+
+# Collect all recalls for one year
 def collect_year(year):
+
     yearly_recalls = []
     errors = []
 
     makes = get_makes(year)
 
-    for make_data in makes:
-        make = make_data["make"]
+    print(f"Collecting data for {year}")
+    print(f"Total makes: {len(makes)}")
 
+    for index, make in enumerate(makes, start=1):
+
+        print(f"\n[{index}/{len(makes)}] {make}")
+
+        # Retrieve models
         try:
             models = get_models(year, make)
-        except requests.RequestException as error:
-            errors.append({"make": make, "error": str(error)})
-            continue
 
-        for model_data in models:
-            model = model_data["model"]
+        except (requests.RequestException, ValueError, KeyError) as error:
 
-            print(f"Collecting: {year} {make} {model}")
+            print(f"ERROR: {error}")
+
+            errors.append({
+                "year": year,
+                "make": make,
+                "error": str(error)
+            })
+
+            models = []
+
+        time.sleep(0.5)
+
+        # Retrieve recalls for every model
+        for model in models:
 
             try:
+
                 recalls = get_recalls(year, make, model)
 
-                for recall in recalls:
-                    record = {
-                        "model_year": year,
-                        "make": make,
-                        "model": model,
-                        **recall
-                    }
+                yearly_recalls.extend(recalls)
 
-                    yearly_recalls.append(record)
+                print(
+                    f"  {year} {make} {model}: "
+                    f"{len(recalls)} recalls"
+                )
 
-            except requests.RequestException as error:
+            except (requests.RequestException, ValueError, KeyError) as error:
+
+                print(f"  ERROR: {error}")
+
                 errors.append({
+                    "year": year,
                     "make": make,
                     "model": model,
                     "error": str(error)
@@ -100,20 +131,30 @@ def collect_year(year):
 
             time.sleep(0.5)
 
-    # Save yearly data
-    file_name = f"data/raw/recalls_{year}.json"
+        # Save progress after every make
+        save_json(
+            f"data/recalls_{year}.json",
+            yearly_recalls
+        )
 
-    with open(file_name, "w", encoding="utf-8") as file:
-        json.dump(yearly_recalls, file, indent=4)
+        save_json(
+            f"data/errors_{year}.json",
+            errors
+        )
 
-    # Record any failed requests
-    if errors:
-        with open(f"data/failed/errors_{year}.json", "w") as file:
-            json.dump(errors, file, indent=4)
+        print(f"Total records collected: {len(yearly_recalls)}")
 
-    print(f"Finished collecting {year}")
-    print(f"Total recall records: {len(yearly_recalls)}")
-    print(f"Failed requests: {len(errors)}")
+    # Final save
+    save_json(f"data/recalls_{year}.json", yearly_recalls)
+    save_json(f"data/errors_{year}.json", errors)
+
+    print("\n==============================")
+    print("COLLECTION FINISHED")
+    print("==============================")
+    print(f"Model Year: {year}")
+    print(f"Total Makes: {len(makes)}")
+    print(f"Total Recall Records: {len(yearly_recalls)}")
+    print(f"Failed Requests: {len(errors)}")
 
 
 # Main program
@@ -121,5 +162,4 @@ if __name__ == "__main__":
 
     os.makedirs("data", exist_ok=True)
 
-    for year in range(2015, 2026):
-        collect_year(year)
+    collect_year(YEAR)
