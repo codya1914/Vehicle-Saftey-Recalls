@@ -1,0 +1,973 @@
+[
+    {
+        "year": 2020,
+        "make": "AIRSTREAM",
+        "model": "MERCEDES-BENZ SPRINTER",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=AIRSTREAM&model=MERCEDES-BENZ+SPRINTER"
+    },
+    {
+        "year": 2020,
+        "make": "AMERICAN COACH",
+        "model": "AMERICAN DREAM",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=AMERICAN+COACH&model=AMERICAN+DREAM"
+    },
+    {
+        "year": 2020,
+        "make": "AUDI",
+        "model": "A3 CABRIOLET",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=AUDI&model=A3+CABRIOLET"
+    },
+    {
+        "year": 2020,
+        "make": "AUDI",
+        "model": "A3 ETRON",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=AUDI&model=A3+ETRON"
+    },
+    {
+        "year": 2020,
+        "make": "AUDI",
+        "model": "A5 SPORTBACK",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=AUDI&model=A5+SPORTBACK"
+    },
+    {
+        "year": 2020,
+        "make": "AUDI",
+        "model": "A6 (WITH REAR SEAT SABS)",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=AUDI&model=A6+%28WITH+REAR+SEAT+SABS%29"
+    },
+    {
+        "year": 2020,
+        "make": "AUDI",
+        "model": "A7 (WITH REAR SEAT SABS)",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=AUDI&model=A7+%28WITH+REAR+SEAT+SABS%29"
+    },
+    {
+        "year": 2020,
+        "make": "AUDI",
+        "model": "A7 PHEV",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=AUDI&model=A7+PHEV"
+    },
+    {
+        "year": 2020,
+        "make": "AUDI",
+        "model": "A8L",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=AUDI&model=A8L"
+    },
+    {
+        "year": 2020,
+        "make": "AUTOCAR",
+        "error": "504 Server Error: Gateway Time-out for url: https://api.nhtsa.gov/products/vehicle/models?modelYear=2020&make=AUTOCAR&issueType=r"
+    },
+    {
+        "year": 2020,
+        "make": "BENTLEY",
+        "model": "FLYING SPUR W12",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=BENTLEY&model=FLYING+SPUR+W12"
+    },
+    {
+        "year": 2020,
+        "make": "BLUE BIRD",
+        "model": "ALL AMERICAN SCHOOL BUS",
+        "error": "504 Server Error: Gateway Time-out for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=BLUE+BIRD&model=ALL+AMERICAN+SCHOOL+BUS"
+    },
+    {
+        "year": 2020,
+        "make": "BMW",
+        "model": "2 SERIES",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=BMW&model=2+SERIES"
+    },
+    {
+        "year": 2020,
+        "make": "BMW",
+        "model": "2 SERIES GRAN",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=BMW&model=2+SERIES+GRAN"
+    },
+    {
+        "year": 2020,
+        "make": "BMW",
+        "model": "3 SERIES",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=BMW&model=3+SERIES"
+    },
+    {
+        "year": 2020,
+        "make": "BMW",
+        "model": "4 SERIES",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=BMW&model=4+SERIES"
+    },
+    {
+        "year": 2020,
+        "make": "BMW",
+        "model": "4 SERIES GRAN",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=BMW&model=4+SERIES+GRAN"
+    },
+    {
+        "year": 2020,
+        "make": "BMW",
+        "model": "5 SERIES",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=BMW&model=5+SERIES"
+    },
+    {
+        "year": 2020,
+        "make": "BUICK",
+        "model": "ENVISION",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=BUICK&model=ENVISION"
+    },
+    {
+        "year": 2020,
+        "make": "BUICK",
+        "model": "REGAL TOURX",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=BUICK&model=REGAL+TOURX"
+    },
+    {
+        "year": 2020,
+        "make": "CADILLAC",
+        "model": "CT5-V",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=CADILLAC&model=CT5-V"
+    },
+    {
+        "year": 2020,
+        "make": "CADILLAC",
+        "model": "CT6-V",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=CADILLAC&model=CT6-V"
+    },
+    {
+        "year": 2020,
+        "make": "CAN-AM",
+        "model": "COMMANDER",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=CAN-AM&model=COMMANDER"
+    },
+    {
+        "year": 2020,
+        "make": "CAN-AM",
+        "model": "SPYDER F3",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=CAN-AM&model=SPYDER+F3"
+    },
+    {
+        "year": 2020,
+        "make": "CHEVROLET",
+        "model": "CAMARO SS",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=CHEVROLET&model=CAMARO+SS"
+    },
+    {
+        "year": 2020,
+        "make": "CHEVROLET",
+        "model": "CAMARO ZL1",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=CHEVROLET&model=CAMARO+ZL1"
+    },
+    {
+        "year": 2020,
+        "make": "CHEVROLET",
+        "model": "COLORADO",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=CHEVROLET&model=COLORADO"
+    },
+    {
+        "year": 2020,
+        "make": "COACH HOUSE",
+        "model": "PLATINUM III",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=COACH+HOUSE&model=PLATINUM+III"
+    },
+    {
+        "year": 2020,
+        "make": "COACHMEN",
+        "model": "APEX",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=COACHMEN&model=APEX"
+    },
+    {
+        "year": 2020,
+        "make": "COACHMEN",
+        "model": "ENCORE",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=COACHMEN&model=ENCORE"
+    },
+    {
+        "year": 2020,
+        "make": "COACHMEN",
+        "model": "FREEDOM EXPRESS",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=COACHMEN&model=FREEDOM+EXPRESS"
+    },
+    {
+        "year": 2020,
+        "make": "DODGE",
+        "model": "CHALLENGER SRT",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=DODGE&model=CHALLENGER+SRT"
+    },
+    {
+        "year": 2020,
+        "make": "DODGE",
+        "model": "CHARGER PURSUIT",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=DODGE&model=CHARGER+PURSUIT"
+    },
+    {
+        "year": 2020,
+        "make": "DODGE",
+        "model": "CHARGER SRT",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=DODGE&model=CHARGER+SRT"
+    },
+    {
+        "year": 2020,
+        "make": "DODGE",
+        "model": "DURANGO SRT",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=DODGE&model=DURANGO+SRT"
+    },
+    {
+        "year": 2020,
+        "make": "DRV",
+        "model": "FULL HOUSE",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=DRV&model=FULL+HOUSE"
+    },
+    {
+        "year": 2020,
+        "make": "DUCATI",
+        "model": "DIAVEL",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=DUCATI&model=DIAVEL"
+    },
+    {
+        "year": 2020,
+        "make": "DUCATI",
+        "model": "MULTISTRADA",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=DUCATI&model=MULTISTRADA"
+    },
+    {
+        "year": 2020,
+        "make": "DUCATI",
+        "model": "PANIGALE",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=DUCATI&model=PANIGALE"
+    },
+    {
+        "year": 2020,
+        "make": "DUTCHMEN",
+        "model": "ASTORIA",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=DUTCHMEN&model=ASTORIA"
+    },
+    {
+        "year": 2020,
+        "make": "ESCAPE",
+        "model": "ESCAPE",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=ESCAPE&model=ESCAPE"
+    },
+    {
+        "year": 2020,
+        "make": "FORD",
+        "model": "E-350",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=FORD&model=E-350"
+    },
+    {
+        "year": 2020,
+        "make": "FORD",
+        "model": "ESCAPE HEV",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=FORD&model=ESCAPE+HEV"
+    },
+    {
+        "year": 2020,
+        "make": "FORD",
+        "model": "EXPEDITION EL",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=FORD&model=EXPEDITION+EL"
+    },
+    {
+        "year": 2020,
+        "make": "FOREST RIVER",
+        "model": "AVENGER",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=FOREST+RIVER&model=AVENGER"
+    },
+    {
+        "year": 2020,
+        "make": "FOREST RIVER",
+        "model": "CHEROKEE GREY WOLF",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=FOREST+RIVER&model=CHEROKEE+GREY+WOLF"
+    },
+    {
+        "year": 2020,
+        "make": "FOREST RIVER",
+        "model": "DYNAMAX",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=FOREST+RIVER&model=DYNAMAX"
+    },
+    {
+        "year": 2020,
+        "make": "FREIGHTLINER",
+        "model": "SPRINTER 2500 12 PASSENGER VAN",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=FREIGHTLINER&model=SPRINTER+2500+12+PASSENGER+VAN"
+    },
+    {
+        "year": 2020,
+        "make": "FREIGHTLINER",
+        "model": "SPRINTER 2500 15 PASSENGER VAN",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=FREIGHTLINER&model=SPRINTER+2500+15+PASSENGER+VAN"
+    },
+    {
+        "year": 2020,
+        "make": "FREIGHTLINER",
+        "model": "SPRINTER 2500 CARGO VAN",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=FREIGHTLINER&model=SPRINTER+2500+CARGO+VAN"
+    },
+    {
+        "year": 2020,
+        "make": "GENESIS",
+        "model": "G80 SPORT",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=GENESIS&model=G80+SPORT"
+    },
+    {
+        "year": 2020,
+        "make": "GENESIS SUPREME",
+        "model": "FIFTH WHEEL",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=GENESIS+SUPREME&model=FIFTH+WHEEL"
+    },
+    {
+        "year": 2020,
+        "make": "GMC",
+        "model": "CANYON",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=GMC&model=CANYON"
+    },
+    {
+        "year": 2020,
+        "make": "GULF STREAM",
+        "model": "VISTA CRUISER",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=GULF+STREAM&model=VISTA+CRUISER"
+    },
+    {
+        "year": 2020,
+        "make": "HARLEY-DAVIDSON",
+        "model": "FLDE",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=HARLEY-DAVIDSON&model=FLDE"
+    },
+    {
+        "year": 2020,
+        "make": "HINO",
+        "model": "195",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=HINO&model=195"
+    },
+    {
+        "year": 2020,
+        "make": "HONDA",
+        "model": "CBF300",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=HONDA&model=CBF300"
+    },
+    {
+        "year": 2020,
+        "make": "HONDA",
+        "model": "CIVIC HATCH",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=HONDA&model=CIVIC+HATCH"
+    },
+    {
+        "year": 2020,
+        "make": "HONDA",
+        "model": "CIVIC HATCH TYPE-R",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=HONDA&model=CIVIC+HATCH+TYPE-R"
+    },
+    {
+        "year": 2020,
+        "make": "HONDA",
+        "model": "CIVIC SI",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=HONDA&model=CIVIC+SI"
+    },
+    {
+        "year": 2020,
+        "make": "HONDA",
+        "model": "CLARITY ELECTRIC",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=HONDA&model=CLARITY+ELECTRIC"
+    },
+    {
+        "year": 2020,
+        "make": "HONDA",
+        "model": "CLARITY PLUG-IN HYBRID",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=HONDA&model=CLARITY+PLUG-IN+HYBRID"
+    },
+    {
+        "year": 2020,
+        "make": "HYUNDAI",
+        "model": "ELANTRA GT",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=HYUNDAI&model=ELANTRA+GT"
+    },
+    {
+        "year": 2020,
+        "make": "HYUNDAI",
+        "model": "IONIQ",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=HYUNDAI&model=IONIQ"
+    },
+    {
+        "year": 2020,
+        "make": "HYUNDAI",
+        "model": "IONIQ HYBRID",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=HYUNDAI&model=IONIQ+HYBRID"
+    },
+    {
+        "year": 2020,
+        "make": "HYUNDAI",
+        "model": "IONIQ PLUG-IN HYBRID",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=HYUNDAI&model=IONIQ+PLUG-IN+HYBRID"
+    },
+    {
+        "year": 2020,
+        "make": "INDIAN",
+        "model": "CHIEFTAIN DARK HORSE",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=INDIAN&model=CHIEFTAIN+DARK+HORSE"
+    },
+    {
+        "year": 2020,
+        "make": "INDIAN",
+        "model": "SCOUT BOBBER",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=INDIAN&model=SCOUT+BOBBER"
+    },
+    {
+        "year": 2020,
+        "make": "INFINITI",
+        "model": "Q50",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=INFINITI&model=Q50"
+    },
+    {
+        "year": 2020,
+        "make": "INTERNATIONAL MOTORS",
+        "model": "CHEVY SILVERADO MEDIUM DUTY",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=INTERNATIONAL+MOTORS&model=CHEVY+SILVERADO+MEDIUM+DUTY"
+    },
+    {
+        "year": 2020,
+        "make": "ISUZU",
+        "model": "NPR",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=ISUZU&model=NPR"
+    },
+    {
+        "year": 2020,
+        "make": "JAGUAR",
+        "model": "E-PACE",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=JAGUAR&model=E-PACE"
+    },
+    {
+        "year": 2020,
+        "make": "JAGUAR",
+        "model": "F- PACE",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=JAGUAR&model=F-+PACE"
+    },
+    {
+        "year": 2020,
+        "make": "JAGUAR",
+        "model": "F-TYPE CONVERTIBLE",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=JAGUAR&model=F-TYPE+CONVERTIBLE"
+    },
+    {
+        "year": 2020,
+        "make": "JAYCO",
+        "model": "ALL TRAVEL TRAILERS",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=JAYCO&model=ALL+TRAVEL+TRAILERS"
+    },
+    {
+        "year": 2020,
+        "make": "JEEP",
+        "model": "GRAND CHEROKEE SRT",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=JEEP&model=GRAND+CHEROKEE+SRT"
+    },
+    {
+        "year": 2020,
+        "make": "JEEP",
+        "model": "GRAND CHEROKEE TRACKHAWK",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=JEEP&model=GRAND+CHEROKEE+TRACKHAWK"
+    },
+    {
+        "year": 2020,
+        "make": "JEEP",
+        "model": "WRANGLER UNLIMITED",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=JEEP&model=WRANGLER+UNLIMITED"
+    },
+    {
+        "year": 2020,
+        "make": "JEEP",
+        "model": "WRANGLER UNLIMITED DIESEL",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=JEEP&model=WRANGLER+UNLIMITED+DIESEL"
+    },
+    {
+        "year": 2020,
+        "make": "KAWASAKI",
+        "model": "KLX230",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=KAWASAKI&model=KLX230"
+    },
+    {
+        "year": 2020,
+        "make": "KEYSTONE",
+        "model": "ASPEN TRAIL",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=KEYSTONE&model=ASPEN+TRAIL"
+    },
+    {
+        "year": 2020,
+        "make": "KEYSTONE",
+        "model": "ATLAS",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=KEYSTONE&model=ATLAS"
+    },
+    {
+        "year": 2020,
+        "make": "KEYSTONE",
+        "model": "KEYSTONE",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=KEYSTONE&model=KEYSTONE"
+    },
+    {
+        "year": 2020,
+        "make": "KIA",
+        "model": "FORTE",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=KIA&model=FORTE"
+    },
+    {
+        "year": 2020,
+        "make": "KIA",
+        "model": "NIRO ELECTRIC",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=KIA&model=NIRO+ELECTRIC"
+    },
+    {
+        "year": 2020,
+        "make": "KIA",
+        "model": "NIRO HYBRID",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=KIA&model=NIRO+HYBRID"
+    },
+    {
+        "year": 2020,
+        "make": "KIA",
+        "model": "NIRO PLUG-IN HYBRID",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=KIA&model=NIRO+PLUG-IN+HYBRID"
+    },
+    {
+        "year": 2020,
+        "make": "KIA",
+        "model": "OPTIMA",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=KIA&model=OPTIMA"
+    },
+    {
+        "year": 2020,
+        "make": "KIA",
+        "model": "OPTIMA HYBRID",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=KIA&model=OPTIMA+HYBRID"
+    },
+    {
+        "year": 2020,
+        "make": "KIA",
+        "model": "OPTIMA PLUG-IN HYBRID",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=KIA&model=OPTIMA+PLUG-IN+HYBRID"
+    },
+    {
+        "year": 2020,
+        "make": "KTM",
+        "model": "1090 ADVENTURE R",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=KTM&model=1090+ADVENTURE+R"
+    },
+    {
+        "year": 2020,
+        "make": "KTM",
+        "model": "1290 SUPER ADVENTURE S",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=KTM&model=1290+SUPER+ADVENTURE+S"
+    },
+    {
+        "year": 2020,
+        "make": "KTM",
+        "model": "390 ADVENTURE",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=KTM&model=390+ADVENTURE"
+    },
+    {
+        "year": 2020,
+        "make": "LAND ROVER",
+        "model": "RANGE ROVER EVOQUE (5 DOOR)",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=LAND+ROVER&model=RANGE+ROVER+EVOQUE+%285+DOOR%29"
+    },
+    {
+        "year": 2020,
+        "make": "LAND ROVER",
+        "model": "RANGE ROVER LWB",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=LAND+ROVER&model=RANGE+ROVER+LWB"
+    },
+    {
+        "year": 2020,
+        "make": "LAND ROVER",
+        "model": "RANGE ROVER SWB",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=LAND+ROVER&model=RANGE+ROVER+SWB"
+    },
+    {
+        "year": 2020,
+        "make": "LEXUS",
+        "model": "ES 300H",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=LEXUS&model=ES+300H"
+    },
+    {
+        "year": 2020,
+        "make": "LEXUS",
+        "model": "ES 350",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=LEXUS&model=ES+350"
+    },
+    {
+        "year": 2020,
+        "make": "LEXUS",
+        "model": "GX 460",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=LEXUS&model=GX+460"
+    },
+    {
+        "year": 2020,
+        "make": "LEXUS",
+        "model": "IS",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=LEXUS&model=IS"
+    },
+    {
+        "year": 2020,
+        "make": "LEXUS",
+        "model": "IS 300",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=LEXUS&model=IS+300"
+    },
+    {
+        "year": 2020,
+        "make": "LEXUS",
+        "model": "IS 350",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=LEXUS&model=IS+350"
+    },
+    {
+        "year": 2020,
+        "make": "LEXUS",
+        "model": "LC 500",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=LEXUS&model=LC+500"
+    },
+    {
+        "year": 2020,
+        "make": "LGS INDUSTRIES",
+        "model": "LOOK",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=LGS+INDUSTRIES&model=LOOK"
+    },
+    {
+        "year": 2020,
+        "make": "LINCOLN",
+        "model": "AVIATOR PHEV",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=LINCOLN&model=AVIATOR+PHEV"
+    },
+    {
+        "year": 2020,
+        "make": "LINCOLN",
+        "model": "MKZ HEV",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=LINCOLN&model=MKZ+HEV"
+    },
+    {
+        "year": 2020,
+        "make": "LINCOLN",
+        "model": "NAVIGATOR EL",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=LINCOLN&model=NAVIGATOR+EL"
+    },
+    {
+        "year": 2020,
+        "make": "MAZDA",
+        "model": "CX-5",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=MAZDA&model=CX-5"
+    },
+    {
+        "year": 2020,
+        "make": "MAZDA",
+        "model": "MAZDA6",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=MAZDA&model=MAZDA6"
+    },
+    {
+        "year": 2020,
+        "make": "MERCEDES-BENZ",
+        "model": "A-CLASS",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=MERCEDES-BENZ&model=A-CLASS"
+    },
+    {
+        "year": 2020,
+        "make": "MERCEDES-BENZ",
+        "model": "C-CLASS",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=MERCEDES-BENZ&model=C-CLASS"
+    },
+    {
+        "year": 2020,
+        "make": "MERCEDES-BENZ",
+        "model": "C-CLASS CABRIOLET",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=MERCEDES-BENZ&model=C-CLASS+CABRIOLET"
+    },
+    {
+        "year": 2020,
+        "make": "MERCEDES-BENZ",
+        "model": "CLA-CLASS",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=MERCEDES-BENZ&model=CLA-CLASS"
+    },
+    {
+        "year": 2020,
+        "make": "MERCEDES-BENZ",
+        "model": "CLS-CLASS",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=MERCEDES-BENZ&model=CLS-CLASS"
+    },
+    {
+        "year": 2020,
+        "make": "MERCEDES-BENZ",
+        "model": "E-CLASS",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=MERCEDES-BENZ&model=E-CLASS"
+    },
+    {
+        "year": 2020,
+        "make": "MINI",
+        "model": "COUNTRYMAN SE",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=MINI&model=COUNTRYMAN+SE"
+    },
+    {
+        "year": 2020,
+        "make": "MITSUBISHI",
+        "model": "ECLIPSE CROSS",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=MITSUBISHI&model=ECLIPSE+CROSS"
+    },
+    {
+        "year": 2020,
+        "make": "MITSUBISHI",
+        "model": "MIRAGE",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=MITSUBISHI&model=MIRAGE"
+    },
+    {
+        "year": 2020,
+        "make": "MITSUBISHI",
+        "model": "MIRAGE G4",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=MITSUBISHI&model=MIRAGE+G4"
+    },
+    {
+        "year": 2020,
+        "make": "NISSAN",
+        "model": "370Z",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=NISSAN&model=370Z"
+    },
+    {
+        "year": 2020,
+        "make": "NISSAN",
+        "model": "FRONTIER CREW CAB",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=NISSAN&model=FRONTIER+CREW+CAB"
+    },
+    {
+        "year": 2020,
+        "make": "NISSAN",
+        "model": "FRONTIER KING CAB",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=NISSAN&model=FRONTIER+KING+CAB"
+    },
+    {
+        "year": 2020,
+        "make": "NISSAN",
+        "model": "KICKS",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=NISSAN&model=KICKS"
+    },
+    {
+        "year": 2020,
+        "make": "NISSAN",
+        "model": "LEAF PLUS",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=NISSAN&model=LEAF+PLUS"
+    },
+    {
+        "year": 2020,
+        "make": "NISSAN",
+        "model": "NV1500, NV2500, NV3500",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=NISSAN&model=NV1500%2C+NV2500%2C+NV3500"
+    },
+    {
+        "year": 2020,
+        "make": "NISSAN",
+        "model": "NV200 CARGO",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=NISSAN&model=NV200+CARGO"
+    },
+    {
+        "year": 2020,
+        "make": "PALOMINO",
+        "model": "COLUMBUS COMPASS",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=PALOMINO&model=COLUMBUS+COMPASS"
+    },
+    {
+        "year": 2020,
+        "make": "PORSCHE",
+        "model": "911 CARRERA 4",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=PORSCHE&model=911+CARRERA+4"
+    },
+    {
+        "year": 2020,
+        "make": "PORSCHE",
+        "model": "911 CARRERA 4 CABRIOLET",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=PORSCHE&model=911+CARRERA+4+CABRIOLET"
+    },
+    {
+        "year": 2020,
+        "make": "PORSCHE",
+        "model": "911 CARRERA 4S",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=PORSCHE&model=911+CARRERA+4S"
+    },
+    {
+        "year": 2020,
+        "make": "PORSCHE",
+        "model": "911 CARRERA 4S CABRIOLET",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=PORSCHE&model=911+CARRERA+4S+CABRIOLET"
+    },
+    {
+        "year": 2020,
+        "make": "PORSCHE",
+        "model": "911 CARRERA CABRIOLET",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=PORSCHE&model=911+CARRERA+CABRIOLET"
+    },
+    {
+        "year": 2020,
+        "make": "PORSCHE",
+        "model": "911 CARRERA S CABRIOLET",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=PORSCHE&model=911+CARRERA+S+CABRIOLET"
+    },
+    {
+        "year": 2020,
+        "make": "RAM",
+        "model": "1500 CLASSIC",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=RAM&model=1500+CLASSIC"
+    },
+    {
+        "year": 2020,
+        "make": "ROYAL ENFIELD",
+        "model": "INT 650",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=ROYAL+ENFIELD&model=INT+650"
+    },
+    {
+        "year": 2020,
+        "make": "SUBARU",
+        "model": "BRZ",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=SUBARU&model=BRZ"
+    },
+    {
+        "year": 2020,
+        "make": "SUBARU",
+        "model": "CROSSTREK",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=SUBARU&model=CROSSTREK"
+    },
+    {
+        "year": 2020,
+        "make": "SUBARU",
+        "model": "FORESTER",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=SUBARU&model=FORESTER"
+    },
+    {
+        "year": 2020,
+        "make": "SUZUKI",
+        "model": "V-STROM 1050",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=SUZUKI&model=V-STROM+1050"
+    },
+    {
+        "year": 2020,
+        "make": "TESLA",
+        "model": "MODEL S (ALL VARIANTS)",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=TESLA&model=MODEL+S+%28ALL+VARIANTS%29"
+    },
+    {
+        "year": 2020,
+        "make": "TESLA",
+        "model": "MODEL X (ALL VARIANTS 5-SEAT)",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=TESLA&model=MODEL+X+%28ALL+VARIANTS+5-SEAT%29"
+    },
+    {
+        "year": 2020,
+        "make": "TESLA",
+        "model": "MODEL X (ALL VARIANTS 6-SEAT)",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=TESLA&model=MODEL+X+%28ALL+VARIANTS+6-SEAT%29"
+    },
+    {
+        "year": 2020,
+        "make": "TESLA",
+        "model": "MODEL X (ALL VARIANTS 7PSGR)",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=TESLA&model=MODEL+X+%28ALL+VARIANTS+7PSGR%29"
+    },
+    {
+        "year": 2020,
+        "make": "TOYOTA",
+        "model": "86",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=TOYOTA&model=86"
+    },
+    {
+        "year": 2020,
+        "make": "TOYOTA",
+        "model": "MIRAI",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=TOYOTA&model=MIRAI"
+    },
+    {
+        "year": 2020,
+        "make": "TOYOTA",
+        "model": "PRIUS",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=TOYOTA&model=PRIUS"
+    },
+    {
+        "year": 2020,
+        "make": "VOLKSWAGEN",
+        "model": "ARTEON",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=VOLKSWAGEN&model=ARTEON"
+    },
+    {
+        "year": 2020,
+        "make": "VOLKSWAGEN",
+        "model": "GOLF GTI",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=VOLKSWAGEN&model=GOLF+GTI"
+    },
+    {
+        "year": 2020,
+        "make": "VOLKSWAGEN",
+        "model": "JETTA GLI",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=VOLKSWAGEN&model=JETTA+GLI"
+    },
+    {
+        "year": 2020,
+        "make": "VOLVO",
+        "model": "S60 T5",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=VOLVO&model=S60+T5"
+    },
+    {
+        "year": 2020,
+        "make": "VOLVO",
+        "model": "S60 T6",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=VOLVO&model=S60+T6"
+    },
+    {
+        "year": 2020,
+        "make": "VOLVO",
+        "model": "S60 T8",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=VOLVO&model=S60+T8"
+    },
+    {
+        "year": 2020,
+        "make": "VOLVO",
+        "model": "S60 T8 POLESTAR ENGINEERED",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=VOLVO&model=S60+T8+POLESTAR+ENGINEERED"
+    },
+    {
+        "year": 2020,
+        "make": "VOLVO",
+        "model": "S90 T6",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=VOLVO&model=S90+T6"
+    },
+    {
+        "year": 2020,
+        "make": "VOLVO",
+        "model": "S90 T8",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=VOLVO&model=S90+T8"
+    },
+    {
+        "year": 2020,
+        "make": "VOLVO",
+        "model": "V60 CC T5",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=VOLVO&model=V60+CC+T5"
+    },
+    {
+        "year": 2020,
+        "make": "VOLVO",
+        "model": "V60 T5",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=VOLVO&model=V60+T5"
+    },
+    {
+        "year": 2020,
+        "make": "VOLVO",
+        "model": "V60 T8 POLESTAR ENGINEERED",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=VOLVO&model=V60+T8+POLESTAR+ENGINEERED"
+    },
+    {
+        "year": 2020,
+        "make": "VOLVO",
+        "model": "V90 CC T6",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=VOLVO&model=V90+CC+T6"
+    },
+    {
+        "year": 2020,
+        "make": "WINNEBAGO",
+        "model": "BOLDT",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=WINNEBAGO&model=BOLDT"
+    },
+    {
+        "year": 2020,
+        "make": "YAMAHA",
+        "model": "STAR VENTURE",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=YAMAHA&model=STAR+VENTURE"
+    },
+    {
+        "year": 2020,
+        "make": "ZERO",
+        "model": "FX",
+        "error": "400 Client Error: Bad Request for url: https://api.nhtsa.gov/recalls/recallsByVehicle?modelYear=2020&make=ZERO&model=FX"
+    }
+]
