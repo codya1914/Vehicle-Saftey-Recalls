@@ -1,0 +1,422 @@
+[
+    {
+        "year": 2020,
+        "make": "ALEXANDER DENNIS",
+        "model": "ENVIRO 500"
+    },
+    {
+        "year": 2020,
+        "make": "AUDI",
+        "model": "RS 3"
+    },
+    {
+        "year": 2020,
+        "make": "AUDI",
+        "model": "RS 5"
+    },
+    {
+        "year": 2020,
+        "make": "BENTLEY",
+        "model": "CONTINENTAL GT CABRIO"
+    },
+    {
+        "year": 2020,
+        "make": "BLUE BIRD",
+        "model": "ALL AMERICAN SCHOOL BUS"
+    },
+    {
+        "year": 2020,
+        "make": "BLUE BIRD",
+        "model": "ALL AMERICAN TRANSIT BUS"
+    },
+    {
+        "year": 2020,
+        "make": "BLUE BIRD",
+        "model": "VISION SCHOOL BUS"
+    },
+    {
+        "year": 2020,
+        "make": "BLUE BIRD",
+        "model": "VISION TRANSIT BUS"
+    },
+    {
+        "year": 2020,
+        "make": "CRANE",
+        "model": "LET2"
+    },
+    {
+        "year": 2020,
+        "make": "CRUISER",
+        "model": "REDUNDANT SHADOW CRUISER"
+    },
+    {
+        "year": 2020,
+        "make": "CRUISER RV",
+        "model": "SHADOW CRUISER ULTRA LITE"
+    },
+    {
+        "year": 2020,
+        "make": "ENTEGRA",
+        "model": "REDUNDANT EMBARK"
+    },
+    {
+        "year": 2020,
+        "make": "ESCAPE",
+        "model": "ESCAPE"
+    },
+    {
+        "year": 2020,
+        "make": "FORD",
+        "model": "REDUNDANT  F-250"
+    },
+    {
+        "year": 2020,
+        "make": "FORD",
+        "model": "REDUNDANT F-350"
+    },
+    {
+        "year": 2020,
+        "make": "HARLEY-DAVIDSON/LIVEWIRE",
+        "model": "ELW (LIVEWIRE)"
+    },
+    {
+        "year": 2020,
+        "make": "HIGHLAND RIDGE FW",
+        "model": "HIGHLANDER"
+    },
+    {
+        "year": 2020,
+        "make": "HIGHLAND RIDGE FW",
+        "model": "SILVERSTAR"
+    },
+    {
+        "year": 2020,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "MESA RIDGE"
+    },
+    {
+        "year": 2020,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "OPEN RANGE"
+    },
+    {
+        "year": 2020,
+        "make": "HONDA",
+        "model": "GOLD WING TOUR"
+    },
+    {
+        "year": 2020,
+        "make": "HONDA",
+        "model": "SUPER CUB C125"
+    },
+    {
+        "year": 2020,
+        "make": "INTERNATIONAL MOTORS",
+        "model": "CHEVY 6500HD"
+    },
+    {
+        "year": 2020,
+        "make": "INTERNATIONAL MOTORS",
+        "model": "CHEVY SILVERADO MEDIUM DUTY"
+    },
+    {
+        "year": 2020,
+        "make": "JAYCO",
+        "model": "REDUNDANT SEISMIC"
+    },
+    {
+        "year": 2020,
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "EAGLE"
+    },
+    {
+        "year": 2020,
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "EAGLE HT"
+    },
+    {
+        "year": 2020,
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "NORTH POINT"
+    },
+    {
+        "year": 2020,
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "PINNACLE"
+    },
+    {
+        "year": 2020,
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "SEISMIC"
+    },
+    {
+        "year": 2020,
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "TALON"
+    },
+    {
+        "year": 2020,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "JAY FEATHER"
+    },
+    {
+        "year": 2020,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "JAY FLIGHT"
+    },
+    {
+        "year": 2020,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "JAY FLIGHT SLX"
+    },
+    {
+        "year": 2020,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "OCTANE"
+    },
+    {
+        "year": 2020,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "OCTANE SUPER LITE"
+    },
+    {
+        "year": 2020,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "WHITE HAWK"
+    },
+    {
+        "year": 2020,
+        "make": "KAWASAKI",
+        "model": "NINJA H2"
+    },
+    {
+        "year": 2020,
+        "make": "KAWASAKI",
+        "model": "W800"
+    },
+    {
+        "year": 2020,
+        "make": "KAWASAKI",
+        "model": "Z H2"
+    },
+    {
+        "year": 2020,
+        "make": "MACK",
+        "model": "LRBE (ELECTRIC)"
+    },
+    {
+        "year": 2020,
+        "make": "MERCEDES-BENZ",
+        "model": "GLS 580 4MATIC"
+    },
+    {
+        "year": 2020,
+        "make": "MOTIV",
+        "model": "E-450 BEV CHASSIS"
+    },
+    {
+        "year": 2020,
+        "make": "MOTIV",
+        "model": "E-450 BEV CHASSIS SCHOOL BUS"
+    },
+    {
+        "year": 2020,
+        "make": "MOTIV",
+        "model": "F-53 BEV CHASSIS"
+    },
+    {
+        "year": 2020,
+        "make": "MOTIV",
+        "model": "F-59 BEV CHASSIS"
+    },
+    {
+        "year": 2020,
+        "make": "MOTIV",
+        "model": "F-59 BEV CHASSIS SCHOOL BUS"
+    },
+    {
+        "year": 2020,
+        "make": "PALFINGER",
+        "model": "FHS 55 FORKLIFT"
+    },
+    {
+        "year": 2020,
+        "make": "PALFINGER",
+        "model": "GLS 55 FORKLIFT"
+    },
+    {
+        "year": 2020,
+        "make": "PORSCHE",
+        "model": "CAYENNE S E-HYBRID"
+    },
+    {
+        "year": 2020,
+        "make": "ROAD RESCUE",
+        "model": "TYPE III"
+    },
+    {
+        "year": 2020,
+        "make": "ROYAL ENFIELD",
+        "model": "INT 650"
+    },
+    {
+        "year": 2020,
+        "make": "STARCRAFT RV FW",
+        "model": "TELLURIDE"
+    },
+    {
+        "year": 2020,
+        "make": "STARCRAFT RV TT",
+        "model": "AUTUMN RIDGE"
+    },
+    {
+        "year": 2020,
+        "make": "STARCRAFT RV TT",
+        "model": "AUTUMN RIDGE OUTFITTER"
+    },
+    {
+        "year": 2020,
+        "make": "STARCRAFT RV TT",
+        "model": "GPS"
+    },
+    {
+        "year": 2020,
+        "make": "STARCRAFT RV TT",
+        "model": "LAUNCH OUTFITTER"
+    },
+    {
+        "year": 2020,
+        "make": "STARCRAFT RV TT",
+        "model": "MOSSY OAK"
+    },
+    {
+        "year": 2020,
+        "make": "STARCRAFT RV TT",
+        "model": "MOSSY OAK LITE"
+    },
+    {
+        "year": 2020,
+        "make": "STARCRAFT RV TT",
+        "model": "MOSSY OAK ULTRA LITE"
+    },
+    {
+        "year": 2020,
+        "make": "STARCRAFT RV TT",
+        "model": "SUPER LITE"
+    },
+    {
+        "year": 2020,
+        "make": "SUZUKI",
+        "model": "BURGMAN 200"
+    },
+    {
+        "year": 2020,
+        "make": "SUZUKI",
+        "model": "GSX-S1000"
+    },
+    {
+        "year": 2020,
+        "make": "SUZUKI",
+        "model": "V-STROM 1050"
+    },
+    {
+        "year": 2020,
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT CHATEAU"
+    },
+    {
+        "year": 2020,
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT FOUR WINDS"
+    },
+    {
+        "year": 2020,
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT MAGNITUDE"
+    },
+    {
+        "year": 2020,
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT MIRAMAR"
+    },
+    {
+        "year": 2020,
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT OMNI"
+    },
+    {
+        "year": 2020,
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT OUTLAW"
+    },
+    {
+        "year": 2020,
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT PALAZZO"
+    },
+    {
+        "year": 2020,
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT QUANTUM"
+    },
+    {
+        "year": 2020,
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT SYNERGY"
+    },
+    {
+        "year": 2020,
+        "make": "VESPA",
+        "model": "GTS 300"
+    },
+    {
+        "year": 2020,
+        "make": "VESPA",
+        "model": "GTS 300 HPE"
+    },
+    {
+        "year": 2020,
+        "make": "VESPA",
+        "model": "GTV 300"
+    },
+    {
+        "year": 2020,
+        "make": "WHEELED COACH",
+        "model": "TYPE III"
+    },
+    {
+        "year": 2020,
+        "make": "WHEELED COACH",
+        "model": "TYPE IX"
+    },
+    {
+        "year": 2020,
+        "make": "WORKHORSE MOTOR WORKS",
+        "model": "C1000M"
+    },
+    {
+        "year": 2020,
+        "make": "WORKHORSE MOTOR WORKS",
+        "model": "C1000S"
+    },
+    {
+        "year": 2020,
+        "make": "WORKHORSE MOTOR WORKS",
+        "model": "C650"
+    },
+    {
+        "year": 2020,
+        "make": "YAMAHA",
+        "model": "BOLT R-SPEC XVS950"
+    },
+    {
+        "year": 2020,
+        "make": "YAMAHA",
+        "model": "SMAX"
+    },
+    {
+        "year": 2020,
+        "make": "YAMAHA",
+        "model": "STAR VENTURE"
+    }
+]
