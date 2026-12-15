@@ -1,0 +1,327 @@
+[
+    {
+        "year": 2017,
+        "make": "ALEXANDER DENNIS",
+        "model": "ENVIRO 500"
+    },
+    {
+        "year": 2017,
+        "make": "AUDI",
+        "model": "RS 7"
+    },
+    {
+        "year": 2017,
+        "make": "CADILLAC",
+        "model": "CT6 PLUG-IN HYBRID"
+    },
+    {
+        "year": 2017,
+        "make": "CHEVROLET",
+        "model": "CHEVEROLET SS"
+    },
+    {
+        "year": 2017,
+        "make": "FCCC",
+        "model": "REDUNDANT S2G"
+    },
+    {
+        "year": 2017,
+        "make": "FORD",
+        "model": "REDUNDANT F-250"
+    },
+    {
+        "year": 2017,
+        "make": "FORD",
+        "model": "REDUNDANT F-350"
+    },
+    {
+        "year": 2017,
+        "make": "FOREST RIVER",
+        "model": "AVENGER"
+    },
+    {
+        "year": 2017,
+        "make": "FREIGHTLINER",
+        "model": "REDUNDANT FORD F550"
+    },
+    {
+        "year": 2017,
+        "make": "GREAT DANE",
+        "model": "REFRIGERATED TRAILER"
+    },
+    {
+        "year": 2017,
+        "make": "HIGHLAND RIDGE FW",
+        "model": "HIGHLANDER"
+    },
+    {
+        "year": 2017,
+        "make": "HIGHLAND RIDGE FW",
+        "model": "LIGHT"
+    },
+    {
+        "year": 2017,
+        "make": "HIGHLAND RIDGE FW",
+        "model": "OPEN RANGE"
+    },
+    {
+        "year": 2017,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "MESA RIDGE"
+    },
+    {
+        "year": 2017,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "ROAMER"
+    },
+    {
+        "year": 2017,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "ULTRA LITE"
+    },
+    {
+        "year": 2017,
+        "make": "HONDA",
+        "model": "VT1300CX FURY"
+    },
+    {
+        "year": 2017,
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "DESIGNER"
+    },
+    {
+        "year": 2017,
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "NORTH POINT"
+    },
+    {
+        "year": 2017,
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "PINNACLE"
+    },
+    {
+        "year": 2017,
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "SEISMIC"
+    },
+    {
+        "year": 2017,
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "SEISMIC WAVE"
+    },
+    {
+        "year": 2017,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "EAGLE"
+    },
+    {
+        "year": 2017,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "HUMMINGBIRD"
+    },
+    {
+        "year": 2017,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "JAY FEATHER"
+    },
+    {
+        "year": 2017,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "JAY FEATHER 7"
+    },
+    {
+        "year": 2017,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "JAY FLIGHT"
+    },
+    {
+        "year": 2017,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "JAY FLIGHT BUNGALOW"
+    },
+    {
+        "year": 2017,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "JAY FLIGHT SLX"
+    },
+    {
+        "year": 2017,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "JAY SERIES SPORT"
+    },
+    {
+        "year": 2017,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "OCTANE"
+    },
+    {
+        "year": 2017,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "WHITE HAWK"
+    },
+    {
+        "year": 2017,
+        "make": "KAWASAKI",
+        "model": "NINJA 1000"
+    },
+    {
+        "year": 2017,
+        "make": "KAWASAKI",
+        "model": "VERSYS 650"
+    },
+    {
+        "year": 2017,
+        "make": "KZRV",
+        "model": "SPORTTREK TOURING"
+    },
+    {
+        "year": 2017,
+        "make": "MERCEDES ROYALE",
+        "model": "SPRINTER COACH"
+    },
+    {
+        "year": 2017,
+        "make": "MERCEDES-BENZ",
+        "model": "AMG C63S"
+    },
+    {
+        "year": 2017,
+        "make": "MERCEDES-BENZ",
+        "model": "AMG GT C ROADSTER"
+    },
+    {
+        "year": 2017,
+        "make": "MERCEDES-BENZ",
+        "model": "C 300"
+    },
+    {
+        "year": 2017,
+        "make": "MERCEDES-BENZ",
+        "model": "G63"
+    },
+    {
+        "year": 2017,
+        "make": "MERCEDES-BENZ",
+        "model": "GL350"
+    },
+    {
+        "year": 2017,
+        "make": "MERCEDES-BENZ",
+        "model": "GL450"
+    },
+    {
+        "year": 2017,
+        "make": "MERCEDES-BENZ",
+        "model": "GL550"
+    },
+    {
+        "year": 2017,
+        "make": "MERCEDES-BENZ",
+        "model": "GLE550"
+    },
+    {
+        "year": 2017,
+        "make": "MERCEDES-BENZ",
+        "model": "GLS350D"
+    },
+    {
+        "year": 2017,
+        "make": "MOBILITY SPECIALISTS",
+        "model": "FORD E-150"
+    },
+    {
+        "year": 2017,
+        "make": "NORTH CENTRAL EMERGENCY",
+        "model": "CHEVY G4500"
+    },
+    {
+        "year": 2017,
+        "make": "NORTH CENTRAL EMERGENCY",
+        "model": "FORD E-350"
+    },
+    {
+        "year": 2017,
+        "make": "NORTH CENTRAL EMERGENCY",
+        "model": "FORD E-450"
+    },
+    {
+        "year": 2017,
+        "make": "PALFINGER",
+        "model": "FHS 55 FORKLIFT"
+    },
+    {
+        "year": 2017,
+        "make": "PALFINGER",
+        "model": "GLS 55 FORKLIFT"
+    },
+    {
+        "year": 2017,
+        "make": "STARCRAFT RV FW",
+        "model": "SOLSTICE"
+    },
+    {
+        "year": 2017,
+        "make": "STARCRAFT RV TT",
+        "model": "AR-ONE"
+    },
+    {
+        "year": 2017,
+        "make": "STARCRAFT RV TT",
+        "model": "AR-ONE MAXX"
+    },
+    {
+        "year": 2017,
+        "make": "STARCRAFT RV TT",
+        "model": "AUTUMN RIDGE"
+    },
+    {
+        "year": 2017,
+        "make": "STARCRAFT RV TT",
+        "model": "COMET MINI"
+    },
+    {
+        "year": 2017,
+        "make": "STARCRAFT RV TT",
+        "model": "LAUNCH"
+    },
+    {
+        "year": 2017,
+        "make": "STARCRAFT RV TT",
+        "model": "LAUNCH ULTRA LITE"
+    },
+    {
+        "year": 2017,
+        "make": "STARCRAFT RV TT",
+        "model": "SATELLITE"
+    },
+    {
+        "year": 2017,
+        "make": "STARCRAFT RV TT",
+        "model": "TRAVEL STAR"
+    },
+    {
+        "year": 2017,
+        "make": "THOR MOTOR COACH",
+        "model": "ROAD BEAR RENTAL"
+    },
+    {
+        "year": 2017,
+        "make": "TOYOTA",
+        "model": "RAV4 HYBRID"
+    },
+    {
+        "year": 2017,
+        "make": "TRIUMPH",
+        "model": "BONNEVILLE T100 BLACK"
+    },
+    {
+        "year": 2017,
+        "make": "YAMAHA",
+        "model": "REDUNDANT YZF-R3"
+    },
+    {
+        "year": 2017,
+        "make": "YAMAHA",
+        "model": "SMAX"
+    }
+]

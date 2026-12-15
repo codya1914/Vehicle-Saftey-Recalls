@@ -1,0 +1,342 @@
+[
+    {
+        "year": 2022,
+        "make": "AUDI",
+        "model": "RS 5"
+    },
+    {
+        "year": 2022,
+        "make": "BLUE BIRD",
+        "model": "ALL AMERICAN SCHOOL BUS"
+    },
+    {
+        "year": 2022,
+        "make": "BLUE BIRD",
+        "model": "ALL AMERICAN TRANSIT BUS"
+    },
+    {
+        "year": 2022,
+        "make": "BUELL",
+        "model": "1190 RX HAMMERHEAD"
+    },
+    {
+        "year": 2022,
+        "make": "CRANE",
+        "model": "LET2"
+    },
+    {
+        "year": 2022,
+        "make": "CRUISER RV",
+        "model": "SHADOW CRUISER"
+    },
+    {
+        "year": 2022,
+        "make": "EAST TO WEST",
+        "model": "AHARA TRAVEL TRAILER"
+    },
+    {
+        "year": 2022,
+        "make": "FOREST RIVER",
+        "model": "AVENGER"
+    },
+    {
+        "year": 2022,
+        "make": "HIGHLAND RIDGE FW",
+        "model": "MESA RIDGE XLT"
+    },
+    {
+        "year": 2022,
+        "make": "HIGHLAND RIDGE FW",
+        "model": "OPEN RANGE ROAMER"
+    },
+    {
+        "year": 2022,
+        "make": "HIGHLAND RIDGE FW",
+        "model": "SILVERSTAR"
+    },
+    {
+        "year": 2022,
+        "make": "HIGHLAND RIDGE FW",
+        "model": "SILVERSTAR XLT"
+    },
+    {
+        "year": 2022,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "MESA RIDGE"
+    },
+    {
+        "year": 2022,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "MESA RIDGE LITE"
+    },
+    {
+        "year": 2022,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "MESA RIDGE S LITE"
+    },
+    {
+        "year": 2022,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "OLYMPIA"
+    },
+    {
+        "year": 2022,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "OLYMPIA LITE"
+    },
+    {
+        "year": 2022,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "OLYMPIA SPORT"
+    },
+    {
+        "year": 2022,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "OPEN RANGE"
+    },
+    {
+        "year": 2022,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "RANGE LITE"
+    },
+    {
+        "year": 2022,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "REDUNDANT OPEN RANGE LIGHT"
+    },
+    {
+        "year": 2022,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "SILVERSTAR S LITE"
+    },
+    {
+        "year": 2022,
+        "make": "HONDA",
+        "model": "GOLD WING TOUR"
+    },
+    {
+        "year": 2022,
+        "make": "HONDA",
+        "model": "NAVI"
+    },
+    {
+        "year": 2022,
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "EAGLE"
+    },
+    {
+        "year": 2022,
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "NORTH POINT"
+    },
+    {
+        "year": 2022,
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "PINNACLE"
+    },
+    {
+        "year": 2022,
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "SEISMIC"
+    },
+    {
+        "year": 2022,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "EAGLE"
+    },
+    {
+        "year": 2022,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "EAGLE HT"
+    },
+    {
+        "year": 2022,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "JAY FEATHER"
+    },
+    {
+        "year": 2022,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "JAY FLIGHT"
+    },
+    {
+        "year": 2022,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "JAY FLIGHT BUNGALOW"
+    },
+    {
+        "year": 2022,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "JAY FLIGHT SLX"
+    },
+    {
+        "year": 2022,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "WHITE HAWK"
+    },
+    {
+        "year": 2022,
+        "make": "KAWASAKI",
+        "model": "REDUNDANT ZR1000L"
+    },
+    {
+        "year": 2022,
+        "make": "KAWASAKI",
+        "model": "W800"
+    },
+    {
+        "year": 2022,
+        "make": "KAWASAKI",
+        "model": "Z H2"
+    },
+    {
+        "year": 2022,
+        "make": "KME",
+        "model": "REDUNDANT PANTHER"
+    },
+    {
+        "year": 2022,
+        "make": "KME",
+        "model": "REDUNDANT PREDATOR"
+    },
+    {
+        "year": 2022,
+        "make": "MERCEDES-BENZ",
+        "model": "AMG EQS 53"
+    },
+    {
+        "year": 2022,
+        "make": "MERCEDES-BENZ",
+        "model": "GLE 580 4MATIC"
+    },
+    {
+        "year": 2022,
+        "make": "MERCEDES-BENZ",
+        "model": "GLS 450 4MATIC"
+    },
+    {
+        "year": 2022,
+        "make": "MERCEDES-BENZ",
+        "model": "GLS 580 4MATIC"
+    },
+    {
+        "year": 2022,
+        "make": "MERCEDES-MAYBACH",
+        "model": "GLS 600 4MATIC"
+    },
+    {
+        "year": 2022,
+        "make": "MOTIV",
+        "model": "E-450 BEV CHASSIS"
+    },
+    {
+        "year": 2022,
+        "make": "MOTIV",
+        "model": "E-450 BEV CHASSIS SCHOOL BUS"
+    },
+    {
+        "year": 2022,
+        "make": "MOTIV",
+        "model": "F-53 BEV CHASSIS"
+    },
+    {
+        "year": 2022,
+        "make": "MOTIV",
+        "model": "F-53 BEV CHASSIS SCHOOL BUS"
+    },
+    {
+        "year": 2022,
+        "make": "MOTIV",
+        "model": "F-59 BEV CHASSIS SCHOOL BUS"
+    },
+    {
+        "year": 2022,
+        "make": "NISSAN",
+        "model": "REDUNDANT ROGUE"
+    },
+    {
+        "year": 2022,
+        "make": "NORTHERN LITE",
+        "model": "TRUCK CAMPER"
+    },
+    {
+        "year": 2022,
+        "make": "PALFINGER",
+        "model": "FHS 55 FORKLIFT"
+    },
+    {
+        "year": 2022,
+        "make": "PALFINGER",
+        "model": "GLS 55 FORKLIFT"
+    },
+    {
+        "year": 2022,
+        "make": "ROSENBAUER",
+        "model": "COMMERCIAL HV507"
+    },
+    {
+        "year": 2022,
+        "make": "STARCRAFT RV TT",
+        "model": "SUPER LITE"
+    },
+    {
+        "year": 2022,
+        "make": "SUZUKI",
+        "model": "V-STROM 1050"
+    },
+    {
+        "year": 2022,
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT RIZE"
+    },
+    {
+        "year": 2022,
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT SEQUENCE"
+    },
+    {
+        "year": 2022,
+        "make": "TRIUMPH",
+        "model": "STREET SCRAMBLER SANDSTORM"
+    },
+    {
+        "year": 2022,
+        "make": "VINFAST",
+        "model": "VF 8"
+    },
+    {
+        "year": 2022,
+        "make": "VOLVO",
+        "model": "XC40BEV"
+    },
+    {
+        "year": 2022,
+        "make": "WHEELED COACH",
+        "model": "TYPE I"
+    },
+    {
+        "year": 2022,
+        "make": "WHEELED COACH",
+        "model": "TYPE III"
+    },
+    {
+        "year": 2022,
+        "make": "WHEELED COACH",
+        "model": "TYPE IX"
+    },
+    {
+        "year": 2022,
+        "make": "YAMAHA",
+        "model": "MT-10"
+    },
+    {
+        "year": 2022,
+        "make": "YAMAHA",
+        "model": "MT-10 SP"
+    },
+    {
+        "year": 2022,
+        "make": "YAMAHA",
+        "model": "TRACER 9"
+    }
+]

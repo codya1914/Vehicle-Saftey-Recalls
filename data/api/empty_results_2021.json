@@ -1,0 +1,402 @@
+[
+    {
+        "year": 2021,
+        "make": "AUDI",
+        "model": "RS 5"
+    },
+    {
+        "year": 2021,
+        "make": "BENTLEY",
+        "model": "CONTINENTAL GT CABRIO"
+    },
+    {
+        "year": 2021,
+        "make": "BLUE BIRD",
+        "model": "ALL AMERICAN SCHOOL BUS"
+    },
+    {
+        "year": 2021,
+        "make": "BLUE BIRD",
+        "model": "ALL AMERICAN TRANSIT BUS"
+    },
+    {
+        "year": 2021,
+        "make": "BLUE BIRD",
+        "model": "VISION SCHOOL BUS"
+    },
+    {
+        "year": 2021,
+        "make": "BUELL",
+        "model": "1190 RX HAMMERHEAD"
+    },
+    {
+        "year": 2021,
+        "make": "CRUISER RV",
+        "model": "SHADOW CRUISER"
+    },
+    {
+        "year": 2021,
+        "make": "ENTEGRA",
+        "model": "REDUNDANT EMBARK"
+    },
+    {
+        "year": 2021,
+        "make": "FARBER SPECIALTY",
+        "model": "FCCC XC"
+    },
+    {
+        "year": 2021,
+        "make": "FOREST RIVER",
+        "model": "AVENGER"
+    },
+    {
+        "year": 2021,
+        "make": "HARLEY-DAVIDSON",
+        "model": "PAN AMERICA (RA1250)"
+    },
+    {
+        "year": 2021,
+        "make": "HIGHLAND RIDGE FW",
+        "model": "MESA RIDGE XLT"
+    },
+    {
+        "year": 2021,
+        "make": "HIGHLAND RIDGE FW",
+        "model": "OPEN RANGE ROAMER"
+    },
+    {
+        "year": 2021,
+        "make": "HIGHLAND RIDGE FW",
+        "model": "SILVERSTAR LIMITED"
+    },
+    {
+        "year": 2021,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "MESA RIDGE"
+    },
+    {
+        "year": 2021,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "MESA RIDGE LITE"
+    },
+    {
+        "year": 2021,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "OLYMPIA"
+    },
+    {
+        "year": 2021,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "OLYMPIA SPORT"
+    },
+    {
+        "year": 2021,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "OPEN RANGE"
+    },
+    {
+        "year": 2021,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "OPEN RANGE LIGHT"
+    },
+    {
+        "year": 2021,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "OPEN RANGE ULTRA LITE"
+    },
+    {
+        "year": 2021,
+        "make": "HIGHLAND RIDGE TT",
+        "model": "SILVERSTAR LITE"
+    },
+    {
+        "year": 2021,
+        "make": "HONDA",
+        "model": "GOLD WING TOUR"
+    },
+    {
+        "year": 2021,
+        "make": "HONDA",
+        "model": "NC750X"
+    },
+    {
+        "year": 2021,
+        "make": "HONDA",
+        "model": "SUPER CUB C125"
+    },
+    {
+        "year": 2021,
+        "make": "HONDA",
+        "model": "TRAIL125"
+    },
+    {
+        "year": 2021,
+        "make": "JAYCO",
+        "model": "REDUNDANT SEISMIC"
+    },
+    {
+        "year": 2021,
+        "make": "JAYCO",
+        "model": "REDUNDANT VISION"
+    },
+    {
+        "year": 2021,
+        "make": "JAYCO",
+        "model": "REDUNDANT VISION XL"
+    },
+    {
+        "year": 2021,
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "EAGLE"
+    },
+    {
+        "year": 2021,
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "NORTH POINT"
+    },
+    {
+        "year": 2021,
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "PINNACLE"
+    },
+    {
+        "year": 2021,
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "SEISMIC"
+    },
+    {
+        "year": 2021,
+        "make": "JAYCO FIFTH WHEEL",
+        "model": "TALON"
+    },
+    {
+        "year": 2021,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "JAY FEATHER"
+    },
+    {
+        "year": 2021,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "JAY FEATHER MICRO"
+    },
+    {
+        "year": 2021,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "JAY FLIGHT"
+    },
+    {
+        "year": 2021,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "JAY FLIGHT OCTANE"
+    },
+    {
+        "year": 2021,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "JAY FLIGHT SLX"
+    },
+    {
+        "year": 2021,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "OCTANE"
+    },
+    {
+        "year": 2021,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "OCTANE SUPER LITE"
+    },
+    {
+        "year": 2021,
+        "make": "JAYCO TRAVEL TRAILER",
+        "model": "WHITE HAWK"
+    },
+    {
+        "year": 2021,
+        "make": "KAWASAKI",
+        "model": "NINJA 400"
+    },
+    {
+        "year": 2021,
+        "make": "KAWASAKI",
+        "model": "NINJA H2"
+    },
+    {
+        "year": 2021,
+        "make": "KAWASAKI",
+        "model": "NINJA H2 SX"
+    },
+    {
+        "year": 2021,
+        "make": "KAWASAKI",
+        "model": "REDUNDANT ZR1000L"
+    },
+    {
+        "year": 2021,
+        "make": "KAWASAKI",
+        "model": "W800"
+    },
+    {
+        "year": 2021,
+        "make": "KAWASAKI",
+        "model": "Z H2"
+    },
+    {
+        "year": 2021,
+        "make": "KAWASAKI",
+        "model": "Z400"
+    },
+    {
+        "year": 2021,
+        "make": "MACK",
+        "model": "LRBE (ELECTRIC)"
+    },
+    {
+        "year": 2021,
+        "make": "MERCEDES-BENZ",
+        "model": "GLS580 4MATIC"
+    },
+    {
+        "year": 2021,
+        "make": "MINI",
+        "model": "JCW CONVERTIBLE"
+    },
+    {
+        "year": 2021,
+        "make": "MOTIV",
+        "model": "E-450 BEV CHASSIS"
+    },
+    {
+        "year": 2021,
+        "make": "MOTIV",
+        "model": "E-450 BEV CHASSIS SCHOOL BUS"
+    },
+    {
+        "year": 2021,
+        "make": "MOTIV",
+        "model": "F-53 BEV CHASSIS"
+    },
+    {
+        "year": 2021,
+        "make": "MOTIV",
+        "model": "F-53 BEV CHASSIS SCHOOL BUS"
+    },
+    {
+        "year": 2021,
+        "make": "NISSAN",
+        "model": "REDUNDANT ROGUE SPORT"
+    },
+    {
+        "year": 2021,
+        "make": "NORTH CENTRAL EMERGENCY",
+        "model": "FORD E-450"
+    },
+    {
+        "year": 2021,
+        "make": "PALFINGER",
+        "model": "FHS 55 FORKLIFT"
+    },
+    {
+        "year": 2021,
+        "make": "PALFINGER",
+        "model": "GLS 55 FORKLIFT"
+    },
+    {
+        "year": 2021,
+        "make": "PORSCHE",
+        "model": "REDUNDANT BOXSTER"
+    },
+    {
+        "year": 2021,
+        "make": "PORSCHE",
+        "model": "REDUNDANT CAYMAN"
+    },
+    {
+        "year": 2021,
+        "make": "STARCRAFT RV FW",
+        "model": "TELLURIDE"
+    },
+    {
+        "year": 2021,
+        "make": "STARCRAFT RV TT",
+        "model": "AUTUMN RIDGE OUTFITTER"
+    },
+    {
+        "year": 2021,
+        "make": "STARCRAFT RV TT",
+        "model": "SUPER LITE"
+    },
+    {
+        "year": 2021,
+        "make": "SUZUKI",
+        "model": "V-STROM 1050"
+    },
+    {
+        "year": 2021,
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT CHATEAU"
+    },
+    {
+        "year": 2021,
+        "make": "THOR MOTOR COACH",
+        "model": "REDUNDANT MAGNITUDE"
+    },
+    {
+        "year": 2021,
+        "make": "TRIUMPH",
+        "model": "REDUNDANT ROCKET 3 GT"
+    },
+    {
+        "year": 2021,
+        "make": "VESPA",
+        "model": "GTS 300"
+    },
+    {
+        "year": 2021,
+        "make": "VESPA",
+        "model": "GTV 300"
+    },
+    {
+        "year": 2021,
+        "make": "VOLVO",
+        "model": "XC40BEV"
+    },
+    {
+        "year": 2021,
+        "make": "WHEELED COACH",
+        "model": "TYPE I"
+    },
+    {
+        "year": 2021,
+        "make": "WHEELED COACH",
+        "model": "TYPE III"
+    },
+    {
+        "year": 2021,
+        "make": "WHEELED COACH",
+        "model": "TYPE IX"
+    },
+    {
+        "year": 2021,
+        "make": "WORKHORSE MOTOR WORKS",
+        "model": "C1000M"
+    },
+    {
+        "year": 2021,
+        "make": "WORKHORSE MOTOR WORKS",
+        "model": "C1000S"
+    },
+    {
+        "year": 2021,
+        "make": "YAMAHA",
+        "model": "BOLT R-SPEC XVS950"
+    },
+    {
+        "year": 2021,
+        "make": "YAMAHA",
+        "model": "STER VENTURE"
+    },
+    {
+        "year": 2021,
+        "make": "YAMAHA",
+        "model": "TRACER 9"
+    }
+]
