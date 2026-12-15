@@ -1,0 +1,18 @@
+{
+    "model_year": 2019,
+    "original_records": 5017,
+    "cleaned_records": 5017,
+    "duplicates_removed": 0,
+    "rejected_records": 0,
+    "invalid_dates": 0,
+    "unique_campaigns": 2092,
+    "unique_vehicles": 1762,
+    "missing_values": {
+        "action_number": 4921,
+        "notes": 307,
+        "park_it": 21,
+        "park_outside": 21,
+        "over_the_air_update": 21,
+        "component": 1
+    }
+}

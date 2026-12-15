@@ -1,0 +1,17 @@
+{
+    "model_year": 2017,
+    "original_records": 4467,
+    "cleaned_records": 4467,
+    "duplicates_removed": 0,
+    "rejected_records": 0,
+    "invalid_dates": 0,
+    "unique_campaigns": 1981,
+    "unique_vehicles": 1777,
+    "missing_values": {
+        "action_number": 4324,
+        "notes": 156,
+        "park_it": 33,
+        "park_outside": 33,
+        "over_the_air_update": 33
+    }
+}

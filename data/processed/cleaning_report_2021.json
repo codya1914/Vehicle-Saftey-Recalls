@@ -1,0 +1,17 @@
+{
+    "model_year": 2021,
+    "original_records": 4816,
+    "cleaned_records": 4816,
+    "duplicates_removed": 0,
+    "rejected_records": 0,
+    "invalid_dates": 0,
+    "unique_campaigns": 2010,
+    "unique_vehicles": 1687,
+    "missing_values": {
+        "action_number": 4710,
+        "notes": 498,
+        "park_it": 6,
+        "park_outside": 6,
+        "over_the_air_update": 6
+    }
+}

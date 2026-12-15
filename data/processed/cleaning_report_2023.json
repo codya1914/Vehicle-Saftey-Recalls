@@ -1,0 +1,17 @@
+{
+    "model_year": 2023,
+    "original_records": 3880,
+    "cleaned_records": 3880,
+    "duplicates_removed": 0,
+    "rejected_records": 0,
+    "invalid_dates": 0,
+    "unique_campaigns": 1690,
+    "unique_vehicles": 1452,
+    "missing_values": {
+        "action_number": 3793,
+        "notes": 871,
+        "park_it": 4,
+        "park_outside": 4,
+        "over_the_air_update": 4
+    }
+}

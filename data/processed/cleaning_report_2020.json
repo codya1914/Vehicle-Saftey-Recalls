@@ -1,0 +1,18 @@
+{
+    "model_year": 2020,
+    "original_records": 4747,
+    "cleaned_records": 4747,
+    "duplicates_removed": 0,
+    "rejected_records": 0,
+    "invalid_dates": 0,
+    "unique_campaigns": 1972,
+    "unique_vehicles": 1753,
+    "missing_values": {
+        "action_number": 4648,
+        "notes": 397,
+        "park_it": 17,
+        "park_outside": 17,
+        "over_the_air_update": 17,
+        "component": 1
+    }
+}

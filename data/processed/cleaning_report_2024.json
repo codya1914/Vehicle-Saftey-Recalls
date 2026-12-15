@@ -1,0 +1,18 @@
+{
+    "model_year": 2024,
+    "original_records": 3217,
+    "cleaned_records": 3217,
+    "duplicates_removed": 0,
+    "rejected_records": 0,
+    "invalid_dates": 0,
+    "unique_campaigns": 1450,
+    "unique_vehicles": 1388,
+    "missing_values": {
+        "notes": 1173,
+        "action_number": 3167,
+        "park_it": 1,
+        "park_outside": 1,
+        "over_the_air_update": 1,
+        "component": 2
+    }
+}
