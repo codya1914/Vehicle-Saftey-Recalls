@@ -8,39 +8,174 @@
 
 This project focuses on collecting and analyzing vehicle safety recall data from the National Highway Traffic Safety Administration (NHTSA) for vehicle model years between 2015 and 2025.
 
-I chose this project because of my personal experience with vehicle safety recalls and my familiarity with parts of the recall process. I am interested in exploring the data behind recalls to better understand why they occur, how frequently they occur, and whether there are noticeable trends over time.
+I chose this project because of my personal experience with vehicle safety recalls and my familiarity with parts of the recall process. I wanted to better understand the data behind recalls, why they occur, and whether there are noticeable patterns across manufacturers, components, and model years.
 
 ## Guiding Question
 
 What trends can be identified in vehicle safety recalls for model years between 2015 and 2025?
 
-### Additional Research Questions
+### Research Questions
 
-- Which vehicle brands have the most recalls?
-- Which vehicle brands have the fewest recorded recalls?
+- Which vehicle brands have the most and fewest recorded recalls?
+- Which manufacturers have the most recall campaigns?
+- How have recall counts changed over time?
 - What vehicle components are recalled most frequently?
-- Are certain manufacturers more prone to specific types of recalls?
-- How has the number of recalls changed over time?
-- What is the percentage increase or decrease in recalls between years?
+- What types of defects are most common?
+- Are certain manufacturers associated with specific types of defects?
 
 ## Data Source
 
-The data for this project will be collected using the National Highway Traffic Safety Administration (NHTSA) API.
+The data was collected using the National Highway Traffic Safety Administration (NHTSA) API.
 
 - Website: https://www.nhtsa.gov/
 - API: https://api.nhtsa.gov/
 
-The data will include vehicle makes, models, model years, recall campaign numbers, affected components, recall descriptions, consequences, and recommended remedies.
+The collected information includes vehicle makes, models, model years, recall campaign numbers, manufacturers, affected components, recall descriptions, consequences, and recommended remedies.
 
-## Project Approach
+## Project Development
 
-The project will be divided into several stages:
+### 1. Data Acquisition
 
-1. **Data Acquisition** – Collect vehicle recall information through the NHTSA API and store the results in separate JSON files for each model year.
-2. **Data Cleaning** – Remove duplicate records, handle missing information, and use regular expressions to organize and categorize recall data.
-3. **Database Development** – Design and populate a relational SQLite database to organize the collected information.
-4. **Data Analysis** – Use SQL and Pandas to explore the data and answer the research questions.
-5. **Data Visualization** – Create graphs and charts to display trends and communicate findings.
+Vehicle recall information was collected through the NHTSA API.
+
+The acquisition process initially focused on the 2020 model year. After validating the results and recovering incomplete requests, the process was expanded to cover model years from 2015 through 2025.
+
+A SQLite progress database was implemented to track completed requests and allow interrupted collection processes to resume.
+
+The raw data was stored in separate JSON files for each model year.
+
+### 2. Data Cleaning and Validation
+
+The collected records were cleaned and standardized before being imported into the database.
+
+The cleaning process included:
+
+- Standardizing vehicle names.
+- Removing unnecessary whitespace.
+- Converting dates.
+- Handling missing values.
+- Standardizing Boolean values.
+- Removing duplicate records.
+- Validating recall campaign information.
+
+Cleaning and validation reports were generated to verify the consistency of the collected data.
+
+### 3. Database Development
+
+A relational SQLite database was created to organize the cleaned data.
+
+The database contains six tables:
+
+| Table | Records |
+|---|---:|
+| Makes | 675 |
+| Models | 5,136 |
+| Vehicles | 18,226 |
+| Recalls | 9,343 |
+| Components | 562 |
+| Recall_Vehicles | 47,411 |
+
+Primary keys, foreign keys, and unique constraints were implemented to maintain database integrity.
+
+The validation process identified no repeated recall–vehicle–component relationships or conflicting recall campaign information.
+
+### 4. Data Analysis
+
+SQL and Pandas were used to retrieve, aggregate, compare, and analyze the collected information.
+
+The analysis includes vehicle make rankings, manufacturer rankings, recall trends, percentage changes, component frequencies, and manufacturer defect comparisons.
+
+Regular expressions were used to validate campaign identifier formats, demonstrate text normalization, and categorize recall summaries.
+
+### 5. Data Visualization
+
+Matplotlib was used to create visualizations that help communicate the findings.
+
+These include:
+
+- Horizontal bar charts.
+- Historical trend line charts.
+- Annual percentage change charts.
+- Manufacturer defect category heatmaps.
+
+The analysis and findings are documented in the Jupyter Notebook.
+
+## Project Structure
+
+    Vehicle-Saftey-Recalls/
+    |
+    |-- acquisition/
+    |   |-- data_acquisition_v2.py
+    |   |-- data_aquisition.py
+    |   |-- data_recovery.py
+    |   |-- data_validation.py
+    |   |-- test_API.py
+    |
+    |-- cleaning/
+    |   |-- data_cleaning.py
+    |   |-- data_quality.py
+    |
+    |-- data/
+    |   |-- raw/
+    |   |-- processed/
+    |   |-- api/
+    |   |-- source/
+    |   |-- validation/
+    |
+    |-- database/
+    |   |-- schema.sql
+    |
+    |-- database_import.py
+    |-- analysis.ipynb
+    |-- requirements.txt
+    |-- README.md
+    |-- .gitignore
+
+## Running the Project
+
+### Install Dependencies
+
+Run the following command from the project root:
+
+    python3 -m pip install -r requirements.txt
+
+### Run the Data Analysis
+
+The collected data, cleaned data, and SQLite database are already included within the repository.
+
+There is no need to collect the data again to perform the analysis.
+
+    python3 -m jupyter notebook analysis.ipynb
+
+Open the notebook and run all cells from beginning to end.
+
+### Reproduce the Data Pipeline (Optional)
+
+The data acquisition process may take a significant amount of time. Live API results may differ from the original collected data.
+
+Back up the existing data before reproducing the pipeline.
+
+#### Data Acquisition
+
+    python3 acquisition/data_acquisition_v2.py
+
+#### Data Cleaning
+
+    python3 cleaning/data_cleaning.py
+
+#### Data Validation
+
+    python3 cleaning/data_quality.py
+
+#### Database Creation
+
+Back up or move the existing processed database before creating a new database.
+
+    python3 -c "import sqlite3; from pathlib import Path; c=sqlite3.connect('data/processed/recalls.db'); c.executescript(Path('database/schema.sql').read_text()); c.close()"
+
+#### Database Import
+
+    python3 database_import.py
 
 ## Technologies
 
@@ -55,24 +190,28 @@ The project will be divided into several stages:
 - Jupyter Notebook
 - Git and GitHub
 
-## Running the Project
+## Challenges and Improvements
 
-Install the Python Requests library:
+One of the main challenges was collecting a large amount of information through an API while handling failed requests and incomplete results.
 
-```bash
-python3 -m pip install requests
-```
+The acquisition process was improved by implementing automatic retries, request tracking, and recovery functionality.
 
-Run the data acquisition script:
+Additional validation was implemented to identify missing information, duplicate relationships, and conflicting campaign information before importing the records into the database.
 
-```bash
-python3 data_aquisition.py
-```
+## Limitations
 
-Additional instructions will be added as the project develops.
+The dataset does not include actual vehicle production or sales quantities. Therefore, the results cannot determine which vehicle manufacturer is the safest or most reliable.
 
-## Project Goals
+A single campaign may also affect multiple vehicle models and model years.
 
-The goal of this project is to gain a better understanding of vehicle safety recalls while applying the data collection, processing, storage, and analysis concepts learned throughout DS 230.
+Newer vehicles have had less time to accumulate recalls, and regular expression classifications may overlap or identify keywords that are not the exact cause of a defect.
 
-This documentation will be updated throughout development to reflect improvements, challenges, and findings.
+The analysis focuses on identifying descriptive trends rather than determining individual vehicle failure rates.
+
+## Conclusion
+
+This project demonstrates the complete data processing workflow, including API acquisition, JSON parsing, data cleaning, regular expressions, relational database development, SQL querying, data analysis, and visualization.
+
+The project provided an opportunity to apply the concepts learned throughout DS 230 to a real-world dataset while developing a better understanding of vehicle safety recall information.
+
+The final research findings are included within analysis.ipynb.
